@@ -356,19 +356,18 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 
 ---
 
-## 7. Points ouverts (à poser à l'auteur au moment du lot concerné)
+## 7. Points ouverts (à poser à l'auteur au moment du lot concerné si la decision n'est pas indiquee plus bas)
 
-1. **08, bhastrikā** : la correction est décidée, mais comment ? Deux possibilités : (a) remplacer le nom par *sukha-pūrvaka*, qui correspond à la description en respiration alternée ; (b) garder « la *bhastrikā* » et corriger la description. Proposer (a).
-2. **17, « roi des āsanas »** : le passage appelle le *sarvāngāsana* « roi des āsanas » et le *shīrshāsana* « troisième āsana par ordre d'importance ». Proposer « que les yogins appellent « reine des āsanas » » pour le sarvāngāsana, et laisser la phrase sur le shīrshāsana.
-3. **11, noms des chakras en gras capitales** : faut-il garder les capitales avec diacritiques (**MŪLĀDHĀRA**) ou passer en gras bas de casse (**Mūlādhāra**) ?
-4. **Laboratoire de Lonavala** : faut-il unifier le libellé dans tous les fichiers, ou seulement les majuscules ?
-5. **04, phrase obscure** non reformulée : « L'homme porte en soi les caractères de son être qui envoient du positif et en même temps reçoivent le négatif et lui résistent. » En attente de la réponse de l'auteur.
+1. **08, bhastrikā** : la correction est décidée : remplacer le nom par *sukha-pūrvaka*, qui correspond à la description en respiration alternée
+2. **17, « roi des āsanas »** : le passage appelle le *sarvāngāsana* « roi des āsanas » et le *shīrshāsana* « troisième āsana par ordre d'importance ». Corriger par : Voir, à ce sujet, les effets thérapeutiques du sarvāngāsana, similaires au shīrshāsana que les yogins appellent « roi des āsanas ».
+3. **11, noms des chakras en gras capitales** : faut-il garder les capitales avec diacritiques (**MŪLĀDHĀRA**) ou passer en gras bas de casse (**Mūlādhāra**) ? Il faut garder l'existant.
+4. **Laboratoire de Lonavala** : faut-il unifier le libellé dans tous les fichiers, ou seulement les majuscules ? Le libelle dans tous les fichiers.
+5. **04, phrase obscure** non reformulée : « L'homme porte en soi les caractères de son être qui envoient du positif et en même temps reçoivent le négatif et lui résistent. » Ne rien changer, la phrase est claire dans le contexte.
 6. **Points de fond signalés et laissés tels quels**, sauf avis contraire :
    - 04 : l'étoile à six pointes « dans toutes les religions » ;
    - 05 : les « 6 000 ans » de connaissance des microbes ;
    - 05 : le café noir administré au malade ;
-   - Ardha-bhujangāsana : le nom ne correspond pas à la description ;
-   - 17 : *karanī* traduit par « effet ».
+   - 17 : *karanī* traduit par « effet ». Corrige par : signifie « action », « pratique » ou « ce qui est fait ».
 
 ---
 
