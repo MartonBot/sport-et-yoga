@@ -323,3 +323,9 @@ Non appliquée pour l'instant : la suppression de l'accent circonflexe sur *i* e
 
 - Préface (00) : « si l'on ne dépasse pas le minimum de secondes prescrit » est laissé tel quel.
 - Avant-propos (01) : « Soyez conscient » reste au singulier.
+
+**Conventions additionnelles
+
+- Titres de chapitre : majuscule au premier mot seulement (« L’histoire véridique… », « Le pouvoir constructeur de la conscience »). La table des matières (22) sera alignée.
+- Nombres : en lettres pour les âges, les durées et les petites quantités dans le récit (« quatre-vingts ans », « trente ou quarante ») ; en chiffres pour les mesures, les dates, les pourcentages chiffrés, les grandes quantités et les tableaux (« 10 centimètres », « 38 degrés », « 1879 », « 6 000 ans »).
+- *Imparfait du subjonctif* : a garder.
