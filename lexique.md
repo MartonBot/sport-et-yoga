@@ -1,10 +1,44 @@
-# Lexique de référence — *Sport et Yoga* (passe 1, à valider)
+# Lexique de référence — *Sport et Yoga* (validé, référence pour la passe 2)
 
 Les numéros renvoient aux préfixes des fichiers de `chapters/` (00 = Préface… 22 = Table des matières). « 17:12 » veut dire 12 occurrences dans le fichier 17. Les variantes ont été relevées automatiquement sur l'ensemble du corpus, puis vérifiées en contexte.
 
 ---
 
-## 0. Conventions proposées (à valider en premier)
+## Décisions de l'auteur (récapitulatif, prioritaire sur le reste du document)
+
+| Sujet | Décision |
+|---|---|
+| Translittération | Option C : *sh*, *ch*, voyelles longues ā ī ū conservées, sans points souscrits. |
+| Hatha-yoga | **Hatha-yoga** avec majuscule, partout (le Hatha-yoga, du Hatha-yoga). De même **Rāja-yoga**, **Jnāna-yoga**, **Karma-yoga**. En revanche : hatha-yogin, hatha-yoguique en minuscules. |
+| MOI / SUR-MOI | En capitales partout : **MOI**, **SUR-MOI**. |
+| Kundalinī | Majuscule pour la déesse personnifiée (**Kundalinī**), minuscule pour l'énergie (**la kundalinī**). |
+| Kuvalayānanda | **Shrīmat Kuvalayānanda**. |
+| Lonavala | **Lonavala**. |
+| Hindou / Esquimau | On garde « hindou » au sens de l'auteur et « Esquimau ». |
+| Chakras (11) | Graphies du lexique, y compris dans le texte alternatif de l'image. |
+| Rubriques techniques (16, 17) | *Effet thérapeutique* (et rubriques analogues) sur leur propre ligne, sans deux-points. |
+| Titres | **Pas de point final** dans les titres (tous niveaux). |
+| Orthographe | **Orthographe rectifiée de 1990** (voir ci-dessous). |
+| Espaces | **Espace fine insécable** là où la règle la demande (voir ci-dessous). |
+
+### Orthographe rectifiée (1990) : application retenue
+
+Appliquée : accent grave au futur et au conditionnel des verbes du type *céder* (*révèlera*, *cèderait*) et dans *évènement*, *règlementaire* ; soudure des composés en *auto-*, *contre-*, *entre-*, *extra-*, *intra-*, *sur-* (*autoéducation*, *entretemps*), sauf rencontre de deux voyelles qui gênerait la lecture (*intra-abdominal* garde son trait d'union) ; pluriels réguliers des noms composés (*des après-midis*) ; verbes en *-eler* et *-eter* conjugués comme *peler* et *acheter* (*il ruissèle*), sauf *appeler*, *jeter* et leurs composés ; tréma déplacé (*aigüe*, *ambigüe*) ; numéraux composés reliés par des traits d'union (*vingt-et-un*, *trois-cents*).
+Non appliquée pour l'instant : la suppression de l'accent circonflexe sur *i* et *u* (*maîtrise*, *connaître*, *paraître* restent). C'est une rectification facultative qui toucherait plusieurs centaines de mots ; à appliquer seulement sur demande explicite.
+
+### Espaces (typographie française)
+
+| Contexte | Espace |
+|---|---|
+| Avant ; ! ? | espace fine insécable (U+202F) |
+| Avant : | espace insécable normale (U+00A0) |
+| À l'intérieur des guillemets « » | espace insécable normale (U+00A0) |
+| Séparateur de milliers (84 000) | espace fine insécable (U+202F) |
+| Entre un nombre et son unité (10 centimètres, 5 min), après n° | espace insécable normale (U+00A0) |
+
+---
+
+## 0. Conventions (validées)
 
 | Point | Proposition | Justification |
 |---|---|---|
@@ -24,7 +58,7 @@ Les numéros renvoient aux préfixes des fichiers de `chapters/` (00 = Préface�
 | Terme | Variantes trouvées (fichiers) | Canonique proposée | Sans diacritiques | Remarque |
 |---|---|---|---|---|
 | yoga | yoga (presque tous) ; Yoga 03, 04, 05, 08, 09, 20 | **yoga**, pl. yogas | yoga | Romain, minuscule. « Yoga » avec majuscule seulement s'il commence une phrase. |
-| hatha-yoga | Hatha-Yoga 01, 03, 04×12, 05×8, 06, 07, 08 ; Hatha-yoga 13–22 ; Hatha yoga 08, 09, 10×6, 11, 13, 17 ; Hatha Yoga 08, 09 ; HATHA-YOGA 12 | **Hatha-yoga** (le Hatha-yoga, du Hatha-yoga) | Hatha-yoga | Graphie du *Larousse* et du *Robert* (nom de discipline, donc minuscule, comme « le judo »). Le *h* est aspiré, d'où « le » et « du » (déjà l'usage du livre). Si tu tiens à la majuscule de l'auteur : **Hatha-yoga**, mais alors partout. |
+| hatha-yoga | Hatha-Yoga 01, 03, 04×12, 05×8, 06, 07, 08 ; Hatha-yoga 13–22 ; Hatha yoga 08, 09, 10×6, 11, 13, 17 ; Hatha Yoga 08, 09 ; HATHA-YOGA 12 | **Hatha-yoga** (le Hatha-yoga, du Hatha-yoga) | Hatha-yoga | Décision de l'auteur : majuscule partout. Le *h* est aspiré, d'où « le » et « du ». |
 | hatha-yogin | Hatha-Yogin 04 ; hatha-yogin 04×5 ; Hatha-yogin 09, 13 ; hatha-yogins 05, 07, 16, 17 | **hatha-yogin**, pl. hatha-yogins | hatha-yogin | Voir aussi 09 : « Hatha-yogin Pradipika » est un titre d'ouvrage (§ 8). |
 | hatha-yoguique | hatha-yoguiques 05, 17×4 ; Hatha yoguiques 11 | **hatha-yoguique** | — | |
 | rāja-yoga | Raja-Yoga 03 ; Rāja yoga 11 ; Rāja-yoga 14 ; Rāja-Yoga 16 | **Rāja-yoga** | raja-yoga | |
@@ -122,7 +156,7 @@ Les numéros renvoient aux préfixes des fichiers de `chapters/` (00 = Préface�
 | rishi | rishis 10, 14 | **rishi**, pl. rishis | rishi | Romain (*Larousse*). |
 | maharshi | maharshis 14 ; Maharshi 20 (titre de Ramana) | ***maharshi*** (nom commun) ; **Maharshi** (titre) | maharshi | |
 | yama, niyama | *yama*, *niyama* 14 | ***yama***, ***niyama*** | yama, niyama | |
-| jīvan-mukta | **« Jivan-mukti » 05** | ***jīvan-mukta*** (à confirmer) | jivan-mukta | Voir D8. |
+| jīvan-mukta | **« Jivan-mukti » 05** | ***jīvan-mukta*** | jivan-mukta | Voir D8. |
 | ayurvéda | **Ayurvéda 05** | **l'ayurvéda** | ayurvéda | Le mot est au *Larousse* ; minuscule, comme nom de discipline. |
 | brahmane | brahmanes 10 | **brahmane** | — | Mot français. |
 | fakir | **faquirs 03 ; fakirs 13** | **fakir** | — | « Faquir » est vieilli. |
@@ -148,7 +182,7 @@ Les numéros renvoient aux préfixes des fichiers de `chapters/` (00 = Préface�
 | Jésus-Christ, Salomon, Adam, Éden, Paradis, le Seigneur | 05, 06, 10, 20 | inchangés | |
 | Homme-Dieu | 04×3, 05 | **Homme-Dieu** | Concept de l'auteur. |
 | Moi / MOI | **Moi 04×11, 05×18, 07, 13×2 ; MOI 01, 08, 10×2, 11, 13×11, 17, 19×2, 20×2, 21×2** | **MOI** | Concept clé de l'auteur. Voir D27. |
-| Sur-Moi | **Sur-moi 01×2 ; Sur-Moi 05 ; SUR-MOI 07, 11×2** | **SUR-MOI** (à valider) | Le trait d'union et la majuscule à *Moi* le distinguent du *surmoi* freudien. Voir D27. |
+| Sur-Moi | **Sur-moi 01×2 ; Sur-Moi 05 ; SUR-MOI 07, 11×2** | **SUR-MOI** | Le trait d'union et la majuscule à *Moi* le distinguent du *surmoi* freudien. Voir D27. |
 | Vie, Être, Conscience (concepts) | Vie 04×12, 05×4… ; Être 04 ; Conscience 04, 07, 13 | à vérifier en passe 2 | Majuscules de style à garder quand elles désignent le principe et non la vie biologique ; à rendre cohérentes dans un même passage. |
 
 ## 8. Textes et ouvrages
@@ -166,7 +200,7 @@ Les numéros renvoient aux préfixes des fichiers de `chapters/` (00 = Préface�
 | Nom | Variantes trouvées | Canonique proposée | Remarque |
 |---|---|---|---|
 | Selvarajan Yesudian | 01, 09, 22 | **Selvarajan Yesudian** | |
-| Elisabeth Haich | **Elizabeth Haich 01** | **Elisabeth Haich** (à confirmer) | C'est le prénom sous lequel elle a publié (*Initiation*, etc.). Voir D13. |
+| Elisabeth Haich | **Elizabeth Haich 01** | **Elisabeth Haich** | C'est le prénom sous lequel elle a publié (*Initiation*, etc.). Voir D13. |
 | Jean Herbert | 00, 22 | **Jean Herbert** | |
 | Mohan Singh | 09×2 | **Mohan Singh** | |
 | Ramacharaka | 05×2 | **Ramacharaka** | Pseudonyme (« Yogi Ramacharaka ») de W. W. Atkinson. Rien à changer. |
@@ -179,7 +213,7 @@ Les numéros renvoient aux préfixes des fichiers de `chapters/` (00 = Préface�
 | Paracelse, Épicure, Archimède, Pestalozzi | 05, 10, 09, 20 | inchangés | Formes françaises. |
 | Bircher-Benner | 10 | **Bircher-Benner** | |
 | Kahanamoku | « le prince hawaïen Kahanamoku » 09 | **Kahanamoku** | Voir D15. |
-| John Kennedy | **John Kennedy 09×2 ; John E. Kennedy 09 ; Kennedy 09** | **John Kennedy** (à confirmer) | Voir D14. |
+| John Kennedy | **John Kennedy 09×2 ; John E. Kennedy 09 ; Kennedy 09** | **John Kennedy** | Voir D14. |
 | Madame Potter | 09×9 | **Madame Potter** | En toutes lettres, dans un récit dialogué. |
 | W. G. Anderson | 19×4 | **W. G. Anderson** | |
 | Eugène Sandow | 19 | **Eugène Sandow** | Voir D16. |
@@ -214,7 +248,7 @@ Les numéros renvoient aux préfixes des fichiers de `chapters/` (00 = Préface�
 | goitre | goitre 05 ; **goître 17** | **goitre** |
 | au-delà / par-delà | au-delà 03, 05, 13, 17 ; **au delà 17** ; **par delà 01** (poème) | **au-delà**, **par-delà** |
 | par-dessus | par-dessus 05, 06, 17×3 ; **par dessus 17×3** | **par-dessus** |
-| entre-temps | entretemps 17 | **entre-temps** (orthographe traditionnelle) ou *entretemps* (1990), selon ton choix |
+| entre-temps | entretemps 17 | **entretemps** (orthographe 1990) |
 | psyché | **psyché 18×3 ; psychée 18** | **miroir** (ton README) |
 | cf. | « (cf. *viparītā-karanī*.) » 17 | **voir** (ton README) |
 | etc. | « etc… » 16 | **etc.** |
@@ -225,7 +259,7 @@ Les numéros renvoient aux préfixes des fichiers de `chapters/` (00 = Préface�
 
 ---
 
-## 12. Cas douteux et questions (je n'ai rien tranché ici)
+## 12. Cas douteux et décisions
 
 **Noms sanskrits ou techniques**
 
@@ -276,7 +310,7 @@ Les numéros renvoient aux préfixes des fichiers de `chapters/` (00 = Préface�
 
 - **D20. Noms de chakras (11).** Faut-il les garder en gras capitales, avec diacritiques (**MŪLĀDHĀRA**), ou passer en gras bas de casse (**Mūlādhāra**) ? Le texte alternatif de l'image reprend des graphies allemandes (*Adschna*, *Vischuda*, *Svadischtana*, *Muladara*), sans doute copiées des étiquettes du schéma. Il faut les aligner sur le lexique.
 - **D26. Kundalinī.** Il faut réserver la majuscule à la déesse et écrire « la kundalinī » pour l'énergie.
-- **D27. Moi / MOI, Sur-moi / SUR-MOI.** Les capitales ont-elles valeur d'emphase voulue dans les derniers chapitres (13, 19, 20, 21) ? Je propose **Moi** et **Sur-Moi** partout, mais je peux garder MOI là où l'emphase est manifeste.
+- **D27. Moi / MOI, Sur-moi / SUR-MOI.** Les capitales ont-elles valeur d'emphase voulue dans les derniers chapitres (13, 19, 20, 21) ? Décision : **MOI** et **SUR-MOI** en capitales partout.
 - **D28. Vocabulaire daté.**
   - « hindou » au sens d'« indien » (environ 25 occurrences) : faut-il remplacer par « indien » quand il s'agit des habitants et non de la religion ? Non.
   - « Esquimau » : faut-il garder (contexte de 1949) ou écrire « Inuit » ? GArde.
@@ -284,3 +318,8 @@ Les numéros renvoient aux préfixes des fichiers de `chapters/` (00 = Préface�
 **Question de structure**
 
 - **Q-structure.** Faut-il appliquer en passe 2 ta note du README : « *Effet thérapeutique :* mettre sur sa propre ligne, enlever le : » ? Cela modifie la mise en page de 16 et 17, ce que les contraintes interdisent sans ton accord. Oui on applique.
+
+**Décisions complémentaires (lot 1)**
+
+- Préface (00) : « si l'on ne dépasse pas le minimum de secondes prescrit » est laissé tel quel.
+- Avant-propos (01) : « Soyez conscient » reste au singulier.
