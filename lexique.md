@@ -14,7 +14,7 @@ Numérotation des fichiers : 00 Préface · 01 Avant-propos · 02 Première part
 |---|---|
 | Translittération du sanskrit | *sh*, *ch*, voyelles longues ā ī ū conservées, sans points souscrits (détail au § 4). |
 | Hatha-yoga | **Hatha-yoga** avec majuscule, partout (« le Hatha-yoga », « du Hatha-yoga »). De même **Rāja-yoga**, **Jnāna-yoga**, **Karma-yoga**. Mais **hatha-yogin** et **hatha-yoguique** en minuscules. |
-| MOI / SUR-MOI | En capitales partout : **MOI**, **SUR-MOI** (y compris là où l'original a « Moi », « Sur-moi », « Sur-Moi »). |
+| Moi / Sur-Moi | Partout : **Moi**, **Sur-Moi** |
 | Kundalinī | Majuscule pour la déesse personnifiée (**Kundalinī**), minuscule pour l'énergie (**la kundalinī**). |
 | Kuvalayānanda | **Shrīmat Kuvalayānanda**. |
 | Lonavala | **Lonavala** (au lieu de Lonavla). |
