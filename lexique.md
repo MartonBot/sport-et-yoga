@@ -26,6 +26,9 @@ Numérotation des fichiers : 00 Préface · 01 Avant-propos · 02 Première part
 | Rubriques techniques (16, 17) | *Effet thérapeutique* et les rubriques analogues vont sur leur propre ligne, sans deux-points (§ 3.4). |
 | Préface (00) | « si l'on ne dépasse pas le minimum de secondes prescrit » : laissé tel quel. |
 | Avant-propos (01) | « Soyez conscient » reste au singulier. |
+| Vocabulaire d'époque (07) | « médium » (personne hypnotisée) est gardé. |
+| Consignes techniques (08) | Les formulations des consignes de la respiration complète restent celles de l'auteur (« nous respirons ; en ce faisant », « encore au moins autant qu'on ne l'avait fait »). |
+| « la race » (06) | « régénérer toute la race » est gardé (voix de l'auteur). |
 
 ---
 
@@ -212,7 +215,7 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 | *pūraka*, *rechaka* | | inspiration, expiration |
 | *ujjāyī* | | « Ujjāyī « SSS » » (21) gardé |
 | *kapālabhāti* (masc.) | « La kapālabhāti » 16 | |
-| *bhastrikā* (fém.) | « le *Bhastrika* » 08 | Voir § 6 (08) et § 7. |
+| *bhastrikā* (fém.) | | Dans le 08, « le *Bhastrika* » est remplacé par *sukha-pūrvaka* (§ 7.1). |
 | *sukha-pūrvaka* | Sukha Purvak 16 ; Sukha Pūrvak 21×5, 22 | sous-titre : « le prānāyāma confortable » |
 | souffle « HA » | « Ha » 21×6 | Le son est en capitales. Les lettres *ha* et *tha* (04) sont en italique minuscule. |
 | prānique | | |
@@ -278,8 +281,8 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 | Vishnou (« le dieu Vishnou ») | « le Dieu Vishnou » 11 |
 | Bouddha, Allah, Dieu, Jésus-Christ, Salomon, Adam, Éden, Paradis, le Seigneur | |
 | Homme-Dieu | |
-| MOI | Moi (07, 13, et partout) |
-| SUR-MOI | Sur-moi, Sur-Moi |
+| Moi | MOI (08, 13 et partout) |
+| Sur-Moi | SUR-MOI (07), Sur-moi |
 
 ### 5.8 Textes et ouvrages
 
@@ -314,7 +317,7 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 |---|---|
 | en Inde | dans l'Inde, aux Indes (voir § 2.4) |
 | Lonavala | Lonavla (05, 06, 08, 17×3) |
-| Laboratoire scientifique de recherches yoguiques de Lonavala | Capitales internes supprimées partout. Le libellé varie selon les fichiers et on garde celui de chaque fichier (voir § 7). |
+| Laboratoire scientifique de recherches yoguiques de Lonavala | Libellé unifié dans tous les fichiers, sans capitales internes (§ 7.4). Après « dans la ville de Lonavala », on écrit seulement « le Laboratoire scientifique de recherches yoguiques » (06). |
 | Madras, Calcutta, Poona, Porbandar, Chittoor | inchangés (noms d'époque) |
 | l'université de Yale | Université de Yale (19) |
 | Australie, Tibet, États-Unis, Newark, Waikiki, Hawaï, Esquimau | inchangés |
@@ -327,11 +330,14 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 
 | Fichier | Correction | État |
 |---|---|---|
-| 00–05 | Lots 1 et 2 corrigés. | ✅ |
-| 06 | Remplacer « grâce à l'aide financière de Sir Natawarsinhaji Bahadur, Maharaja, et de Rana Sahib de Porbandar » par « grâce à l'aide financière de Sir Natwarsinhji, maharaja Rana Sahib de Porbandar » (une seule personne). | ⏳ |
-| 06 | Lonavla → Lonavala ; laboratoire (§ 5.10). | ⏳ |
-| 07 | *ākāśa* → *ākāsha*. | ⏳ |
-| 08 | Apostrophes droites (328) ; « le *Bhastrika* » → « la *bhastrikā* ». La description (respiration alternée par les narines) contredit 16 : **correction décidée, mais sa forme est à confirmer** (§ 7). | ⏳ |
+| 00–08 | Lots 1 à 3 corrigés. | ✅ |
+| 06 | Remplacer « grâce à l'aide financière de Sir Natawarsinhaji Bahadur, Maharaja, et de Rana Sahib de Porbandar » par « grâce à l'aide financière de Sir Natwarsinhji, maharaja Rana Sahib de Porbandar » (une seule personne). | ✅ |
+| 06 | Lonavla → Lonavala ; laboratoire (§ 5.10). | ✅ |
+| 06 | Guillemet fermant orphelin (fin du paragraphe « *L'homme civilisé ne sait pas respirer !* ») supprimé. | ✅ |
+| 06 | « jusqu'à deux fois et demie [… dix, vingt fois] la capacité des poumons » : laissé tel quel. | — |
+| 07 | *ākāśa* → *ākāsha*. | ✅ |
+| 07 | Titre : ajout de la marque `## ` manquante (« ## V. Qu'est-ce que le « prāna » ? »). | ✅ |
+| 08 | Apostrophes droites (328) ; « le *Bhastrika* » → « le *sukha-pūrvaka* » (confirmé, § 7.1). « aflachi » → « affaibli ». | ✅ |
 | 09 | « le Hatha-yogin Pradipika » → « la *Hatha-yoga-pradīpikā* » ; « John E. Kennedy » → « John Kennedy » ; « le prince hawaïen Kahanamoku » → « le champion hawaïen Kahanamoku ». | ⏳ |
 | 11 | « Dans le premier chapitre » → « Dans le chapitre II » ; noms des chakras et texte alternatif de l'image (§ 5.5) ; Kundalinī / kundalinī selon le sens ; *nādī* ; « le Dieu Vishnou » → « le dieu Vishnou » ; « Rāja yoga » → « Rāja-yoga » ; « Hatha yoguiques » → « hatha-yoguiques » ; *chela*. On garde « Sahasrāra : c'est Vishnou ». | ⏳ |
 | 12 | Titre en capitales gardé : « ## HATHA-YOGA PRATIQUE ». | ⏳ |
@@ -358,15 +364,17 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 
 ## 7. Points ouverts (à poser à l'auteur au moment du lot concerné si la decision n'est pas indiquee plus bas)
 
-1. **08, bhastrikā** : la correction est décidée : remplacer le nom par *sukha-pūrvaka*, qui correspond à la description en respiration alternée
+1. **08, bhastrikā** : la correction est décidée : remplacer le nom par *sukha-pūrvaka*, qui correspond à la description en respiration alternée. Confirmé par l'auteur (lot 3) et appliqué.
 2. **17, « roi des āsanas »** : le passage appelle le *sarvāngāsana* « roi des āsanas » et le *shīrshāsana* « troisième āsana par ordre d'importance ». Corriger par : Voir, à ce sujet, les effets thérapeutiques du sarvāngāsana, similaires au shīrshāsana que les yogins appellent « roi des āsanas ».
 3. **11, noms des chakras en gras capitales** : faut-il garder les capitales avec diacritiques (**MŪLĀDHĀRA**) ou passer en gras bas de casse (**Mūlādhāra**) ? Il faut garder l'existant.
-4. **Laboratoire de Lonavala** : faut-il unifier le libellé dans tous les fichiers, ou seulement les majuscules ? Le libelle dans tous les fichiers.
+4. **Laboratoire de Lonavala** : faut-il unifier le libellé dans tous les fichiers, ou seulement les majuscules ? Le libelle dans tous les fichiers. Appliqué dans 06 et 08 ; § 5.10 mis à jour.
 5. **04, phrase obscure** non reformulée : « L'homme porte en soi les caractères de son être qui envoient du positif et en même temps reçoivent le négatif et lui résistent. » Ne rien changer, la phrase est claire dans le contexte.
 6. **Points de fond signalés et laissés tels quels**, sauf avis contraire :
    - 04 : l'étoile à six pointes « dans toutes les religions » ;
    - 05 : les « 6 000 ans » de connaissance des microbes ;
    - 05 : le café noir administré au malade ;
+   - 06 : les volumes d'air « jusqu'à deux fois et demie [… vingt fois] la capacité des poumons » ;
+   - 08 : la tuberculose définie comme un manque de vitalité ; la masturbation « dangereuse » menant à la tuberculose ; l'oxydation de la nourriture « avant » la digestion ; « ni asthmatiques ni sclérotiques » ;
    - 17 : *karanī* traduit par « effet ». Corrige par : signifie « action », « pratique » ou « ce qui est fait ».
 
 ---
@@ -378,7 +386,7 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
   - `git diff --word-diff=plain FICHIER`, pour vérifier qu'aucune suppression n'est involontaire ;
   - le nombre de lignes doit être inchangé, sauf pour les rubriques techniques (§ 3.4).
 - **Avancement** :
-  - lots 1 (00–02) et 2 (03–05) corrigés ;
-  - prochain lot : **06, 07, 08** ;
-  - lots suivants : 09–11, 12–14, 15–17, 18–20, 21–22 ;
+  - lots 1 (00–02), 2 (03–05) et 3 (06–08) corrigés ;
+  - prochain lot : **09, 10, 11** ;
+  - lots suivants : 12–14, 15–17, 18–20, 21–22 ;
   - puis passe 3 : vérification transversale de tout le corpus (variantes résiduelles du lexique, typographie, structure markdown).
