@@ -14,7 +14,7 @@ Numérotation des fichiers : 00 Préface · 01 Avant-propos · 02 Première part
 |---|---|
 | Translittération du sanskrit | *sh*, *ch*, voyelles longues ā ī ū conservées, sans points souscrits (détail au § 4). |
 | Hatha-yoga | **Hatha-yoga** avec majuscule, partout (« le Hatha-yoga », « du Hatha-yoga »). De même **Rāja-yoga**, **Jnāna-yoga**, **Karma-yoga**. Mais **hatha-yogin** et **hatha-yoguique** en minuscules. |
-| Moi / Sur-Moi | Partout : **Moi**, **Sur-Moi** |
+| MOI / SUR-MOI | Partout, en capitales : **MOI**, **SUR-MOI** (décision de la passe 3 ; remplace « Moi », « Sur-Moi » dans tout le corpus). |
 | Kundalinī | Majuscule pour la déesse personnifiée (**Kundalinī**), minuscule pour l'énergie (**la kundalinī**). |
 | Kuvalayānanda | **Shrīmat Kuvalayānanda**. |
 | Lonavala | **Lonavala** (au lieu de Lonavla). |
@@ -30,7 +30,9 @@ Numérotation des fichiers : 00 Préface · 01 Avant-propos · 02 Première part
 | Consignes techniques (08) | Les formulations des consignes de la respiration complète restent celles de l'auteur (« nous respirons ; en ce faisant », « encore au moins autant qu'on ne l'avait fait »). |
 | « la race » (06) | « régénérer toute la race » est gardé (voix de l'auteur). |
 | Niveaux de titres | Titres de chapitre en `## ` (« ## IX. … ») ; titres de partie en `# ` (« # PREMIÈRE PARTIE »). Dans les chapitres, les sous-titres descendent d'un niveau : `## ` → `### `, `### ` → `#### ` (appliqué en 15–17 ; à appliquer aux chapitres 18 à 21). |
-| Nombres dans les mesures | Les mesures d'expérience ou chiffrées (poids, forces) s'écrivent en chiffres (19 : « 55 kilos », « 3,5 kilos ») ; les poids racontés dans un récit ou un dialogue (09) restent en lettres. À vérifier en passe 3. |
+| Nombres dans les mesures | Les mesures d'expérience ou chiffrées (poids, forces) s'écrivent en chiffres (19 : « 55 kilos », « 3,5 kilos ») ; les poids racontés dans un récit ou un dialogue (09) restent en lettres. Vérifié en passe 3 : volumes pulmonaires du 06 passés en chiffres (0,5 litre, 1,5 litre, 3,5 litres, 5 litres) ; pourcentages en lettres (05, 06, 08) gardés. |
+| Ponctuation et italiques | La ponctuation qui suit un terme ou un segment en italique commencé en cours de phrase reste en romain, hors de l'italique (*sarvāngāsana*, ; *une fin en soi*.). Elle reste dans l'italique quand l'italique couvre toute la phrase (poèmes, maximes, phrases soulignées entières). (Passe 3.) |
+| Rubriques du 18 | Les intitulés d'exercices du 18 (*Escrime*, *Boxe*, *Lancement du javelot*…) suivent le modèle du § 3.4 : sur leur propre ligne, sans deux-points, suivis d'une ligne vide puis du texte. (Passe 3.) |
 | « races primitives » (10) | → « peuples primitifs ». |
 | « canaque » (09) | → « surfeur » (« un surfeur de la plage de Waikiki »). |
 
@@ -148,6 +150,8 @@ Magnifique détente pour le cœur. Réduit…
 
 Même traitement pour *Exécution*, *Effet psychique*, *Description* et *Variante*. Les autres paragraphes ne bougent pas. Ici seulement, le nombre de lignes du fichier augmente ; le script affichera donc un avertissement, qui est attendu.
 
+Même modèle, depuis la passe 3, pour les intitulés d'exercices du chapitre XV (fichier 18 : *Lancement du javelot*, *Escrime*, *Poids et haltères*, *Refente des bûches*, *Course*, *Boxe*, *Natation*, *Fauchage*, *Se hisser à la force des bras*, *Marche à quatre pattes*, *Puiser de l'eau*, *Tirer sur une corde*, *Grimper à la corde*, *Lutte*) : 14 rubriques, 28 lignes de plus.
+
 ---
 
 ## 4. Conventions pour le sanskrit
@@ -172,7 +176,7 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 
 | Canonique | Variantes à corriger | Remarque |
 |---|---|---|
-| yoga, pl. yogas | Yoga (hors début de phrase) 03, 04, 05, 08, 09, 20 | « le yoga du corps ». |
+| yoga, pl. yogas | Yoga (hors début de phrase) 03, 04, 05, 08, 09, 20 | « le yoga du corps ». Exception gardée (passe 3) : 04, « Le nom générique de tous ces systèmes est : Yoga. » |
 | Hatha-yoga | Hatha-Yoga, Hatha yoga, Hatha Yoga, hatha-yoga | Dans un titre entièrement en capitales : HATHA-YOGA. |
 | hatha-yogin, pl. hatha-yogins | Hatha-Yogin, Hatha-yogin | |
 | hatha-yoguique | Hatha yoguique(s) 11 | |
@@ -270,9 +274,9 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 | *maharshi* (nom commun) ; Maharshi (titre) | | |
 | *yama*, *niyama* | | |
 | *jīvan-mukta* | « Jivan-mukti » 05 | |
-| l'ayurvéda | Ayurvéda 05 | |
+| l'ayurvéda | Ayurvéda 05 | « connue sous le nom d'Ayurvéda » (05) gardé tel quel (passe 3). |
 | brahmane, fakir, hindou, hindouisme, sanskrit | faquirs 03 | |
-| maharaja | Maharaja 06 | |
+| maharaja | Maharaja 06 | Le 06 garde « Sir Natwarsinhji Sahib Bahadur, Maharaja Rana de Porbandar » (passe 3). |
 | Shrī, Bhagavān | | |
 | *dhandal*, *bhasky* | | Inchangés : non identifiés avec certitude. |
 | *Indian crawling* | « Indian crawling » 18 | italique, sans guillemets |
@@ -285,14 +289,14 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 | Vishnou (« le dieu Vishnou ») | « le Dieu Vishnou » 11 |
 | Bouddha, Allah, Dieu, Jésus-Christ, Salomon, Adam, Éden, Paradis, le Seigneur | |
 | Homme-Dieu | |
-| MOI | Moi (partout ou approprie) |
-| SUR-MOI | SUR-MOI (07), Sur-moi |
+| MOI | Moi (décision de la passe 3, § 1) |
+| SUR-MOI | Sur-Moi, Sur-moi (décision de la passe 3, § 1) |
 
 ### 5.8 Textes et ouvrages
 
 | Canonique | Variantes à corriger |
 |---|---|
-| la *Hatha-yoga-pradīpikā* | « le Hatha-yogin Pradipika » 09 |
+| la *Hatha-yoga-pradīpikā* | « le Hatha-yogin Pradipika » 09 ; la graphie actuelle du 09, *Hatha Yoga Pradīpikā*, est gardée (passe 3) |
 | la Bible ; l'Évangile selon saint Jean | |
 | *L'esprit est tout* (Völgyesi) | |
 
@@ -321,7 +325,7 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 |---|---|
 | en Inde | dans l'Inde, aux Indes (voir § 2.4) |
 | Lonavala | Lonavla (05, 06, 08, 17×3) |
-| Laboratoire scientifique de recherches yoguiques de Lonavala | Libellé unifié dans tous les fichiers, sans capitales internes (§ 7.4). Après « dans la ville de Lonavala », on écrit seulement « le Laboratoire scientifique de recherches yoguiques » (06). |
+| Laboratoire scientifique de recherches yoguiques de Lonavala | Libellé unifié dans tous les fichiers, sans capitales internes (§ 7.4) : 05, 08, 17×2. Le 06 garde sa formulation : « dans la ville de Lonavala (Poona) l'institut Kaivalyadhama, un laboratoire de recherche scientifique sur le yoga » (passe 3). |
 | Madras, Calcutta, Poona, Porbandar, Chittoor | inchangés (noms d'époque) |
 | l'université de Yale | Université de Yale (19) |
 | Australie, Tibet, États-Unis, Newark, Waikiki, Hawaï, Esquimau | inchangés |
@@ -335,8 +339,8 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 | Fichier | Correction | État |
 |---|---|---|
 | 00–22 | Lots 1 à 8 corrigés (passe 2 terminée). | ✅ |
-| 06 | Remplacer « grâce à l'aide financière de Sir Natawarsinhaji Bahadur, Maharaja, et de Rana Sahib de Porbandar » par « grâce à l'aide financière de Sir Natwarsinhji, maharaja Rana Sahib de Porbandar » (une seule personne). | ✅ |
-| 06 | Lonavla → Lonavala ; laboratoire (§ 5.10). | ✅ |
+| 06 | Mécène : une seule personne. Texte retenu (passe 3) : « grâce à l'aide financière de Sir Natwarsinhji Sahib Bahadur, Maharaja Rana de Porbandar ». | ✅ |
+| 06 | Lonavla → Lonavala ; laboratoire : formulation actuelle gardée (§ 5.10). | ✅ |
 | 06 | Guillemet fermant orphelin (fin du paragraphe « *L'homme civilisé ne sait pas respirer !* ») supprimé. | ✅ |
 | 06 | « jusqu'à deux fois et demie [… dix, vingt fois] la capacité des poumons » : laissé tel quel. | — |
 | 07 | *ākāśa* → *ākāsha*. | ✅ |
@@ -374,6 +378,11 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 | 21 | Ne pas corriger : le nombre de répétitions manquant en 17e semaine, le « Kapālabhāti 3 » de la 2e semaine et les pages de renvoi incohérentes. | — |
 | 22 | Aligner la table des matières sur les titres corrigés (majuscule au premier mot, pas de point final) ; format `Padmāsana (pose du lotus)` ; graphies du lexique ; légendes « a. ? » des figures 53 et 55 laissées telles quelles. | ✅ |
 | 21 | Sous-titres « ### Première semaine » … ; « 10 - 20 secondes » → « 10 à 20 secondes » ; « secondes » ajouté en 21ᵉ semaine ; « min. » → « min » ; « Vakrāsana, premier stade ». | ✅ |
+| 00–22 | **Passe 3** : « Moi » → « MOI » (58) et « Sur-Moi » → « SUR-MOI » (4) dans 04, 05, 07, 08, 10, 11, 13, 17, 19, 20, 21 ; ponctuation sortie des italiques (94 cas, § 1) ; 11 : double espace ; 21 : « rétention du souffle, 10 à 20 secondes » → « rétention du souffle — 10 à 20 secondes » (semaine 1, comme les autres semaines). | ✅ |
+| 15, 16, 17 | Passe 3 : sous-titres en bas de casse : « ### Le secret de la longévité », « ### Exercices respiratoires », « ### 1. Respiration yoguique complète », « ### Postures du corps » (comme la table des matières). | ✅ |
+| 06 | Passe 3 : volumes pulmonaires en chiffres (« que 0,5 litre d'air », « encore 1,5 litre », « Un autre volume de 1,5 litre passe », « 3,5 litres », « encore 1,5 litre d'air résiduel », « environ 5 litres ») ; « notre Mère, la Nature » → « notre mère la Nature » (comme le 14). | ✅ |
+| 18 | Passe 3 : 14 intitulés d'exercices sur leur propre ligne, sans deux-points (§ 3.4) ; 28 lignes de plus. | ✅ |
+| 04, 05, 09, 16 | Passe 3, laissés tels quels sur décision de l'auteur : « est : Yoga. » (04) ; « Ayurvéda » (05) ; *Hatha Yoga Pradīpikā* (09) ; « effet réjuvénateur », « une réjuvénation de l'organisme » (16, 2 occurrences restantes) ; « irradier » transitif (04, 05). | — |
 | 22 | « ## HATHA-YOGA PRATIQUE » en capitales (comme le 12) ; IV : « nous ne savons pas respirer » (aligné sur le chapitre) ; entrée 5 : « Sukha-pūrvaka (le prānāyāma confortable) » ; entrée 23 éclatée en trois lignes (Bhrū-madhya-drishti, Nāsāgra-drishti, Mouvements latéraux…), d'où 2 lignes de plus. | ✅ |
 
 ---
@@ -403,6 +412,17 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
    - 19 : les expériences d'Anderson ; Sandow et Anderson « premiers » à appliquer le système indien ;
    - 20 : la position cosmique de la terre avant minuit ; les rayonnements terrestres absorbés par les pieds ; le lavage du nez au bicarbonate ; le brossage à la branche de chêne.
 7. **Sous-titres des chapitres 13 à 21** : décidé (lot 6) : descendre d'un niveau (`## ` → `### `, `### ` → `#### `). Voir § 1.
+8. **Passe 3, décisions de l'auteur** :
+   - 06 : mécène et laboratoire (« l'institut Kaivalyadhama ») laissés tels quels ; lexique mis à jour (§ 5.6, § 5.10, § 6) ;
+   - 04 : « est : Yoga. » laissé tel quel ;
+   - sous-titres des chapitres XII à XIV en bas de casse ;
+   - ponctuation sortie des italiques quand l'italique commence en cours de phrase, y compris pour les items 1) 2) 3) du 14 ; gardée quand l'italique couvre une ou plusieurs phrases entières ;
+   - 18 : intitulés d'exercices séparés du paragraphe (§ 3.4) ;
+   - 06 : volumes pulmonaires en chiffres ;
+   - « notre mère la Nature » (06, 14) ;
+   - « irradier » transitif (04, 05) gardé ;
+   - MOI, SUR-MOI en capitales partout (§ 1, § 5.7) ;
+   - exclus des corrections mécaniques et laissés tels quels : *Hatha Yoga Pradīpikā* (09), « Ayurvéda » (05), « réjuvénateur », « réjuvénation » (16).
 
 ---
 
@@ -414,6 +434,6 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
   - le nombre de lignes doit être inchangé, sauf pour les rubriques techniques (§ 3.4).
 - **Avancement** :
   - lots 1 (00–02), 2 (03–05), 3 (06–08), 4 (09–11), 5 (12–14), 6 (15–17), 7 (18–20) et 8 (21–22) corrigés ;
-  - prochaine étape : **passe 3** ;
-  - lots suivants : aucun ;
-  - puis passe 3 : vérification transversale de tout le corpus (variantes résiduelles du lexique, typographie, structure markdown).
+  - passe 2 terminée ;
+  - **passe 3 terminée** (vérification transversale de tout le corpus : variantes résiduelles du lexique, typographie, structure markdown, nombres, table des matières, majuscules et genres ; décisions au § 6 et au § 7.8) ;
+  - lots suivants : aucun.
