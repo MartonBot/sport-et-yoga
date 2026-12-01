@@ -7,11 +7,11 @@ La base des exercices respiratoires est la respiration yoguique complète, qui c
 
 ### Respiration abdominale
 
-![Figure 6 — Respiration abdominale, premier stade, 6](../images/figures/fig-06-respiration-yoguique-complete-abdominale.png)
-
 *Description*
 
 Se pratique debout, assis ou couché. Notre conscience est dirigée vers la région ombilicale. Dans l’expiration, nous rentrons la paroi abdominale. Puis, par le nez, nous aspirons lentement tout en faisant descendre le diaphragme ; la paroi abdominale se bombe vers l’extérieur et ainsi la partie inférieure des poumons s’emplit d’air. Dans l’expiration, la paroi abdominale est fortement ramenée vers l’intérieur, ce qui force l’air à sortir des poumons par le nez. Dans la respiration abdominale, seuls les lobes inférieurs des poumons s’emplissent d’air, notre abdomen seul effectue des mouvements ondulatoires et la poitrine reste immobile.
+
+![Figure 6 — Respiration abdominale, premier stade, 6](../images/figures/fig-06-respiration-yoguique-complete-abdominale.png)
 
 *Effet thérapeutique*
 
@@ -19,11 +19,11 @@ Magnifique détente pour le cœur. Réduit l’hypertension artérielle, stimule
 
 ### Respiration médiane
 
-![Figure 7 — Respiration médiane, deuxième stade, 7](../images/figures/fig-07-respiration-yoguique-complete-mediane.png)
-
 *Description*
 
 Se pratique debout, assis ou couché. Notre conscience est dirigée vers les côtés. Après l’expiration, nous inspirons lentement, par le nez, tout en écartant nos côtes des deux côtés. En exhalant, nous contractons les côtes et forçons ainsi l’air à sortir par le nez. Dans la respiration médiane, c’est la partie médiane de nos poumons qui s’emplit d’air, l’abdomen et les épaules restant immobiles.
+
+![Figure 7 — Respiration médiane, deuxième stade, 7](../images/figures/fig-07-respiration-yoguique-complete-mediane.png)
 
 *Effet thérapeutique*
 
@@ -31,11 +31,11 @@ Diminue la pression sur le cœur, rafraîchit la circulation sanguine vers le fo
 
 ### Respiration supérieure
 
-![Figure 8 — Respiration supérieure, troisième stade, 8](../images/figures/fig-08-respiration-yoguique-complete-superieure.png)
-
 *Description*
 
 Se pratique debout, assis ou couché. Notre conscience est dirigée vers le sommet des poumons. Après l’expiration, nous respirons en soulevant lentement les clavicules et les épaules, nous laissons l’air s’écouler par le nez et nous emplissons la partie supérieure des poumons. En exhalant, nous abaissons lentement les épaules et nous chassons l’air des poumons par le nez. Dans la respiration supérieure, l’abdomen et la partie médiane de la poitrine restent immobiles.
+
+![Figure 8 — Respiration supérieure, troisième stade, 8](../images/figures/fig-08-respiration-yoguique-complete-superieure.png)
 
 *Effet thérapeutique*
 

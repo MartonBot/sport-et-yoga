@@ -74,7 +74,7 @@ Le script `tools/normalize.py` applique ces règles (§ 8). Il ne connaît pas l
   - ne pas commencer une phrase par un chiffre ;
   - dans les consignes techniques, garder l'écriture de l'auteur si elle est cohérente dans l'exercice.
 - **Numéro** : « n° 1 », jamais « N° 1 ».
-- **Renvois** : « voir », jamais « cf. » ; figure insérée comme image dans son propre paragraphe, `![Figure 9 — Padmāsana](../images/figures/fig-09-padmasana.png)`, le texte alternatif reprenant le numéro et la légende de la liste des illustrations (22) ; une image regroupant deux figures porte les deux légendes, séparées par un point ; dans une phrase, « la figure 16 ».
+- **Renvois** : « voir », jamais « cf. » ; figure insérée comme image dans son propre paragraphe, `![Figure 9 — Padmāsana](../images/figures/fig-09-padmasana.png)`, le texte alternatif reprenant le numéro et la légende de la liste des illustrations (22) ; une image regroupant deux figures porte les deux légendes, séparées par un point ; dans les chapitres XIII et XIV (16, 17), les images d'une section suivent immédiatement le texte de sa description (*Description*, *Exécution*, *Première variante — Exécution*), et celles d'une variante suivent la rubrique *Variante* (Fig. 33) ou la phrase qui la décrit (Fig. 24, 25) ; dans le chapitre XV (18), l'image d'un exercice suit le texte de sa description (pour le *Lancement du javelot*, avant le paragraphe de commentaire « Beaucoup de sportifs… » ; pour la *Lutte*, avant le paragraphe général qui clôt la série) ; dans une phrase, « la figure 16 ».
 - **Majuscules** :
   - Occident, Orient ; les Occidentaux, l'Occidental, les Orientaux (noms) ; occidental, oriental (adjectifs) ;
   - « le dieu Shiva » (minuscule devant un nom de divinité) ; Dieu (absolu) ;
