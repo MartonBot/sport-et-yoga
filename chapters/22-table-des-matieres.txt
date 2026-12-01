@@ -78,71 +78,71 @@
  
 # Liste des illustrations
  
-| Figure | Légende | Page |
+| Figure | Légende | Référence |
 |---|---|---|
-| 1, 2, 3, 4 | Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an | 129 |
-| 5 | La kundalinī et les sept chakras | 111 |
-| 6 | Respiration abdominale, premier stade, 6 | 130 |
-| 7 | Respiration médiane, deuxième stade, 7 | 130 |
-| 8 | Respiration supérieure, troisième stade, 8 | 130 |
-| 9 | Padmāsana | 147 |
-| 10 | Padmāsana, variante | 147 |
-| 11 | Yoga-mudrā | 148 |
-| 12 | Yoga-mudrā, continuation | 148 |
-| 13 | Yoga-mudrā, variante | 148 |
-| 14 | Supta-vajrāsana | 149 |
-| 15 | Supta-vajrāsana, variante | 149 |
-| 16 | Ardha-matsyendrāsana | 150 |
-| 17 | Ardha-matsyendrāsana, deuxième stade | 150 |
-| 18 | Vakrāsana | 167 |
-| 19 | Vakrāsana, deuxième stade | 167 |
-| 20 | Matsyāsana | 167 |
-| 21 | Pashchimottānāsana | 167 |
-| 22 | Pādahastāsana | 168 |
-| 23 | Uddīyāna-bandha | 168 |
-| 24 | Uddīyāna-bandha, assis | 168 |
-| 25 | Uddīyāna-bandha, assis | 168 |
-| 26 | Nauli | 169 |
-| 27 | Nauli | 169 |
-| 28 | Dakshina-nauli | 169 |
-| 29 | Vāma-nauli | 169 |
-| 30 | Trikonāsana | 170 |
-| 31 | Bhujangāsana | 170 |
-| 32 | Ardha-bhujangāsana | 187 |
-| 33 | Ardha-bhujangāsana, variante | 187 |
-| 34 | Shalabhāsana | 188 |
-| 35 | Ardha-shalabhāsana | 188 |
-| 36 | Dhanurāsana | 188 |
-| 37 | Mayūrāsana | 189 |
-| 38 | Mayūrāsana | 189 |
-| 39 | Sarvāngāsana | 190 |
-| 40 | Sarvāngāsana | 190 |
-| 41 | Viparīta-karanī | 190 |
-| 42 | Shīrshāsana | 199 |
-| 43 | Shīrshāsana, continuation | 199 |
-| 44 | Shīrshāsana, continuation | 199 |
-| 45 | Shīrshāsana, fin | 199 |
-| 46 | Shīrshāsana, fin | 200 |
-| 47 | Shīrshāsana, variante | 209 |
-| 48 | Shīrshāsana, variante II | 200 |
-| 49 | Halāsana, premier stade | 210 |
-| 50 | Halāsana, deuxième stade | 210 |
-| 51 | Halāsana, troisième stade | 210 |
-| 57 | Eka-hasta-bhujāsana, préparation | 213 |
-| 58 | Eka-hasta-bhujāsana | 213 |
-| 59 | Bhujapīdāsana | 214 |
-| 60 | Nāvāsana | 214 |
-| 61 | Bhekāsana | 214 |
-| 62 | Préparation à l’équilibre sur les mains | 214 |
-| 63 | Kukkutāsana | 231 |
-| 64 | Pādāngushthāsana | 231 |
-| 65 | Vrikshāsana | 232 |
-| 66 | Shavāsana | 232 |
-| 67 | Lancement du javelot | 234 |
-| 68 | Tir à l’arc | 233 |
-| 69 | Poids et haltères | 233 |
-| 70 | Course | 233 |
-| 71 | Se hisser à la force des bras | 233 |
-| 72 | Puiser de l’eau | 234 |
-| 73 | Tirer sur une corde | 234 |
-| 74 | Lutte | 235 |
+| 1, 2, 3, 4 | Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an | — |
+| 5 | La kundalinī et les sept chakras | `11-IX-kundalini-et-les-sept-chakras.txt` |
+| 6 | Respiration abdominale, premier stade, 6 | — |
+| 7 | Respiration médiane, deuxième stade, 7 | — |
+| 8 | Respiration supérieure, troisième stade, 8 | — |
+| 9 | Padmāsana | `17-XIV-asanas.txt` (1. Padmāsana (pose du lotus)) |
+| 10 | Padmāsana, variante | `17-XIV-asanas.txt` (1. Padmāsana (pose du lotus)) |
+| 11 | Yoga-mudrā | `17-XIV-asanas.txt` (3. Yoga-mudrā) |
+| 12 | Yoga-mudrā, continuation | `17-XIV-asanas.txt` (3. Yoga-mudrā) |
+| 13 | Yoga-mudrā, variante | `17-XIV-asanas.txt` (3. Yoga-mudrā) |
+| 14 | Supta-vajrāsana | `17-XIV-asanas.txt` (4. Supta-vajrāsana) |
+| 15 | Supta-vajrāsana, variante | `17-XIV-asanas.txt` (4. Supta-vajrāsana) |
+| 16 | Ardha-matsyendrāsana | `17-XIV-asanas.txt` (5. Ardha-matsyendrāsana) |
+| 17 | Ardha-matsyendrāsana, deuxième stade | — |
+| 18 | Vakrāsana | `17-XIV-asanas.txt` (6. Vakrāsanas I et II (posture tordue)) |
+| 19 | Vakrāsana, deuxième stade | `17-XIV-asanas.txt` (6. Vakrāsanas I et II (posture tordue)) |
+| 20 | Matsyāsana | `17-XIV-asanas.txt` (7. Matsyāsana (pose du poisson)) |
+| 21 | Pashchimottānāsana | `17-XIV-asanas.txt` (8. Pashchimottānāsana) |
+| 22 | Pādahastāsana | `17-XIV-asanas.txt` (9. Pādahastāsana (pose de la cigogne)) |
+| 23 | Uddīyāna-bandha | — |
+| 24 | Uddīyāna-bandha, assis | `17-XIV-asanas.txt` (10. Uddīyāna-bandha (retrait de l’abdomen)) |
+| 25 | Uddīyāna-bandha, assis | `17-XIV-asanas.txt` (10. Uddīyāna-bandha (retrait de l’abdomen)) |
+| 26 | Nauli | `17-XIV-asanas.txt` (10. Uddīyāna-bandha (retrait de l’abdomen)) |
+| 27 | Nauli | `17-XIV-asanas.txt` (11. Nauli) |
+| 28 | Dakshina-nauli | `17-XIV-asanas.txt` (11. Nauli) |
+| 29 | Vāma-nauli | `17-XIV-asanas.txt` (11. Nauli) |
+| 30 | Trikonāsana | — |
+| 31 | Bhujangāsana | `17-XIV-asanas.txt` (12. Trikonāsana (pose triangulaire)) |
+| 32 | Ardha-bhujangāsana | `17-XIV-asanas.txt` (13. Bhujangāsana (pose du cobra)) |
+| 33 | Ardha-bhujangāsana, variante | `17-XIV-asanas.txt` (14. Ardha-bhujangāsana) |
+| 34 | Shalabhāsana | `17-XIV-asanas.txt` (14. Ardha-bhujangāsana) ; `17-XIV-asanas.txt` (15. Shalabhāsana (pose de la sauterelle)) |
+| 35 | Ardha-shalabhāsana | `17-XIV-asanas.txt` (16. Ardha-shalabhāsana) |
+| 36 | Dhanurāsana | `17-XIV-asanas.txt` (17. Dhanurāsana (pose de l’arc)) |
+| 37 | Mayūrāsana | `17-XIV-asanas.txt` (18. Mayūrāsana (pose du paon)) |
+| 38 | Mayūrāsana | `17-XIV-asanas.txt` (18. Mayūrāsana (pose du paon)) |
+| 39 | Sarvāngāsana | — |
+| 40 | Sarvāngāsana | `17-XIV-asanas.txt` (19. Sarvāngāsana (pose du corps tout entier)) |
+| 41 | Viparīta-karanī | `17-XIV-asanas.txt` (20. Viparīta-karanī) |
+| 42 | Shīrshāsana | `17-XIV-asanas.txt` (21. Shīrshāsana) |
+| 43 | Shīrshāsana, continuation | `17-XIV-asanas.txt` (21. Shīrshāsana) |
+| 44 | Shīrshāsana, continuation | `17-XIV-asanas.txt` (21. Shīrshāsana) |
+| 45 | Shīrshāsana, fin | `17-XIV-asanas.txt` (21. Shīrshāsana) |
+| 46 | Shīrshāsana, fin | `17-XIV-asanas.txt` (21. Shīrshāsana) |
+| 47 | Shīrshāsana, variante | `17-XIV-asanas.txt` (21. Shīrshāsana) |
+| 48 | Shīrshāsana, variante II | `17-XIV-asanas.txt` (21. Shīrshāsana) |
+| 49 | Halāsana, premier stade | `17-XIV-asanas.txt` (22. Halāsana) |
+| 50 | Halāsana, deuxième stade | — |
+| 51 | Halāsana, troisième stade | — |
+| 57 | Eka-hasta-bhujāsana, préparation | — |
+| 58 | Eka-hasta-bhujāsana | — |
+| 59 | Bhujapīdāsana | — |
+| 60 | Nāvāsana | — |
+| 61 | Bhekāsana | — |
+| 62 | Préparation à l’équilibre sur les mains | — |
+| 63 | Kukkutāsana | — |
+| 64 | Pādāngushthāsana | — |
+| 65 | Vrikshāsana | — |
+| 66 | Shavāsana | `17-XIV-asanas.txt` (25. Shavāsana (pose du cadavre)) |
+| 67 | Lancement du javelot | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
+| 68 | Tir à l’arc | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
+| 69 | Poids et haltères | — |
+| 70 | Course | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
+| 71 | Se hisser à la force des bras | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
+| 72 | Puiser de l’eau | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
+| 73 | Tirer sur une corde | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
+| 74 | Lutte | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
