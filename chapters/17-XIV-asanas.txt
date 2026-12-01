@@ -5,7 +5,7 @@ La bonne pratique des āsanas yoguiques est inséparable de notre expérience me
 
 Les exercices hatha-yoguiques doivent se faire sur un sol dur et non sur un matelas ou un divan. Les hindous les font sur une petite natte ou un petit tapis que personne d’autre n’utilise ; ils commencent ces exercices par une méditation.
 
-### 1. Padmāsana (pose du lotus)
+### 1. Padmāsana (pose du lotus) <a id="padmasana"></a>
 
 *Exécution*
 
@@ -29,7 +29,7 @@ Assis sur le sol, croiser les jambes en tailleur, puis placer le pied droit sur 
 
 Le même que pour le *padmāsana*.
 
-### 3. Yoga-mudrā
+### 3. Yoga-mudrā <a id="yoga-mudra"></a>
 
 En sanskrit, *mudrā* veut dire « symbole », « exemple ». Cet exercice est un symbole du yoga. En le pratiquant, nous acquérons l’expérience de l’impersonnalité.
 
@@ -47,7 +47,7 @@ Assis les jambes croisées en *padmāsana* ou assis sur les talons. En *padmāsa
 
 Cet exercice remet en place les organes de la cavité abdominale qui se sont déplacés par suite de l’inertie du côlon ou d’une détérioration des nerfs stomacaux et intestinaux. L’effet régénérateur est produit par le massage musculaire interne et externe et par la pression intra-abdominale. Le *yoga-mudrā* développe puissamment les muscles abdominaux et renforce la région lombaire. Cet exercice a un grand effet mental ; il est extraordinairement profitable aux gens enclins à l’orgueil, car il les en délivre. Nous apprenons à nous prosterner humblement devant Dieu et à nous tourner vers la source de vie qui est en nous.
 
-### 4. Supta-vajrāsana
+### 4. Supta-vajrāsana <a id="supta-vajrasana"></a>
 
 *Exécution*
 
@@ -61,7 +61,7 @@ Pour prendre cette position, commencer par s’agenouiller sur le sol, les pieds
 
 Cet exercice provoque une tension générale dans les jambes, en particulier dans les genoux et les cuisses, et stimule en outre les nerfs sous-cutanés. Les capillaires sanguins sont rafraîchis et l’activité des pores particulièrement intensifiée. Par la forte flexion des bras et des jambes, la circulation du sang est ralentie dans les membres et le sang est poussé dans le tronc vers le principal centre nerveux, le plexus solaire. Cet exercice, hautement stimulant et régénérateur, a un effet excellent sur les gens dont le système nerveux est alangui et l’activité glandulaire insuffisante. Les personnes hypersensibles ne devraient pratiquer cet exercice qu’avec beaucoup de circonspection et pendant peu de temps.
 
-### 5. Ardha-matsyendrāsana
+### 5. Ardha-matsyendrāsana <a id="ardha-matsyendrasana"></a>
 
 Cet exercice est unique en son genre ; il est probablement le seul au monde qui renforce la colonne vertébrale en lui imprimant un mouvement de torsion à droite et à gauche. Il est ainsi nommé d’après le yogin Bhagavān Matsyendra. Cependant, comme l’exercice original est très difficile, on l’a fait entrer dans le Hatha-yoga sous le nom d’*ardha-matsyendrāsana* (*ardha* signifie « demi »). Il présente d’ailleurs pendant longtemps des difficultés aux débutants. C’est pourquoi Shrīmat Kuvalayānanda, directeur du Laboratoire scientifique de recherches yoguiques de Lonavala, en conseille une variante simplifiée, appelée *vakrāsana*, la « posture tordue », qui a presque le même effet. Voyons d’abord l’*ardha-matsyendrāsana*.
 
@@ -85,7 +85,7 @@ La figure 16 montre une *variante plus facile* de cet āsana. Dans cette positio
 
 Confiance en soi, décision, persévérance.
 
-### 6. Vakrāsanas I et II (posture tordue)
+### 6. Vakrāsanas I et II (posture tordue) <a id="vakrasana"></a>
 
 *Première variante — Exécution*
 
@@ -105,7 +105,7 @@ Même posture que dans la première variante, c’est-à-dire la jambe droite ra
 
 Le même que pour l’*ardha-matsyendrāsana*, mais moins fort. Voir encore une variante à la figure 18.
 
-### 7. Matsyāsana (pose du poisson)
+### 7. Matsyāsana (pose du poisson) <a id="matsyasana"></a>
 
 *Exécution*
 
@@ -117,7 +117,7 @@ En partant du *padmāsana* et en s’aidant des coudes, renverser le tronc en ar
 
 Fait disparaître toute raideur dans la nuque, tandis que la tension en sens opposé fait jouer tous les muscles du cou. Les muscles du dos sont contractés et ceux de la poitrine et de l’abdomen sont tendus, ce qui permet de respirer régulièrement pendant cet exercice. La pression vers l’arrière qu’exerce la tête amène un rapide flot de sang dans tous les organes du cou. Le sang qui arrive du cœur se heurte à de forts obstacles, s’accumule dans le cou et nettoie complètement la glande thyroïde, les amygdales et les végétations adénoïdes. Exercice excellent pour les rhumes et les amygdalites purulentes.
 
-### 8. Pashchimottānāsana
+### 8. Pashchimottānāsana <a id="pashchimottanasana"></a>
 
 *Exécution*
 
@@ -129,7 +129,7 @@ Fait disparaître toute raideur dans la nuque, tandis que la tension en sens opp
 
 Cet exercice est excellent pour les organes abdominaux ; seul le *halāsana* est aussi efficace. Le grand et le petit psoas, le *quadratus lumborum*, les muscles abdominaux latéraux et les grands droits de l’abdomen sont renforcés de manière extraordinairement puissante, car ils sont entièrement contractés et le restent pendant toute la durée de l’āsana. Cet exercice a aussi un effet très puissant sur les nerfs du bas des reins. Les organes des extrémités inférieures, ainsi que la région lombaire et le bassin, sont dirigés par les centres nerveux lombaires et sacrés et par deux plexus mineurs. Or, le *pashchimottānāsana* étend et renforce ces nerfs. En même temps, il prévient les troubles fonctionnels de l’estomac, du foie, de la rate, des reins et des intestins. Cet exercice est inestimable contre la constipation et le catarrhe des intestins. Le manque d’appétit et l’insuffisance hépatique et rénale sont guéris. D’après les constatations des médecins dans les instituts indiens de recherche yoguique, les hémorroïdes et le diabète ont été enrayés et même guéris. S’il est fréquemment répété, cet exercice est un moyen efficace pour réduire la graisse accumulée autour de l’abdomen. Les efforts exigés des muscles latéraux donnent des hanches minces et bien proportionnées. Les organes sexuels, le rectum, la prostate, l’utérus et la vessie, ainsi que leurs nerfs, sont abondamment irrigués de sang et leur état s’améliore grandement. La colonne vertébrale devient plus flexible. Les débutants, et plus particulièrement les hommes, trouvent cette posture difficile, mais en s’exerçant régulièrement on arrive à assouplir la colonne vertébrale la plus raide. En raison du magnifique exercice qu’il donne aux muscles abdominaux, le *pashchimottānāsana* est appelé à juste titre par les yogins « la source d’énergie vitale ».
 
-### 9. Pādahastāsana (pose de la cigogne)
+### 9. Pādahastāsana (pose de la cigogne) <a id="padahastasana"></a>
 
 *Exécution*
 
@@ -141,7 +141,7 @@ Exactement comme le *pashchimottānāsana*, mais debout.
 
 Le même que pour le *pashchimottānāsana*, mais dans cet exercice-ci, le sang est poussé à la tête en un courant plus puissant et l’effet sur le cerveau est donc plus fort.
 
-### 10. Uddīyāna-bandha (retrait de l’abdomen)
+### 10. Uddīyāna-bandha (retrait de l’abdomen) <a id="uddiyana-bandha"></a>
 
 *Uddīyāna* signifie « envol vers le haut », « escalade », et *bandha*, « fait de réunir » ou de « bloquer ».
 
@@ -161,7 +161,7 @@ L’*uddīyāna* peut aussi se pratiquer en *padmāsana*.
 
 ![Figure 25 — Uddīyāna-bandha, assis](../images/figures/fig-25-uddiyana-bandha-assis.png)
 
-### 11. Nauli
+### 11. Nauli <a id="nauli"></a>
 
 Cet exercice est exactement le contraire de l’*uddīyāna-bandha*. On pourrait aussi l’appeler isolement central du *rectus abdominis* ; *dakshina-nauli* désigne l’isolement du *rectus* à droite, *vāma-nauli* l’isolement du *rectus* à gauche, et enfin *nauli-kriyā* la torsion du *rectus abdominis*.
 
@@ -183,7 +183,7 @@ Debout, dans la même position que pour l’*uddīyāna*. Expirer vigoureusement
 
 Analogue à celui de l’*uddīyāna-bandha*, mais les muscles dorsaux profonds qui tiennent en place les muscles abdominaux sont renforcés et régénérés par un abondant apport de sang. Tous les organes de la cavité abdominale reçoivent un massage automatique, leur activité est stimulée et équilibrée. Lorsqu’on les pratique alternativement, l’*uddīyāna* et la *nauli* étirent la colonne vertébrale, surtout dans la région lombaire. En plus de leurs autres avantages, ces deux exercices sont d’un grand secours pour ceux qui concentrent toute leur énergie sur le développement mental et pour cette raison mènent une vie chaste ; ces exercices empêchent en effet les pertes séminales nocturnes.
 
-### 12. Trikonāsana (pose triangulaire)
+### 12. Trikonāsana (pose triangulaire) <a id="trikonasana"></a>
 
 *Exécution*
 
@@ -195,7 +195,7 @@ Debout, les jambes écartées, élever latéralement les bras jusqu’à l’hor
 
 Ce mouvement donne à la colonne vertébrale un exercice latéral. Les muscles latéraux du tronc sont alternativement fléchis et détendus. Le tronc s’infléchit à droite et à gauche, et tous les muscles dorsaux qui tiennent les vertèbres entrent en jeu. Les muscles latéraux et la colonne vertébrale sont animés. Les vertèbres sont soumises à une compression et une tension latérales. La colonne vertébrale est rendue plus docile, les os et les muscles des hanches sont mis en bon ordre. Après les maladies contagieuses, cet exercice accélère la convalescence, car il aide à dissoudre les toxines accumulées dans l’organisme. Il chasse aussi du corps de nombreuses affections qui s’y trouvent à l’état latent.
 
-### 13. Bhujangāsana (pose du cobra)
+### 13. Bhujangāsana (pose du cobra) <a id="bhujangasana"></a>
 
 *Bhujanga* signifie « cobra ». Cet āsana a été nommé ainsi parce qu’il donne au corps une certaine ressemblance avec le cobra qui dresse son capuchon.
 
@@ -211,7 +211,7 @@ Tandis que nous sommes dans la pose du cobra, la pression intra-abdominale augme
 
 Comme les autres āsanas yoguiques, le *bhujangāsana* diffère de la gymnastique occidentale en ce qu’on y conserve pendant un certain temps la position tendue. C’est précisément le secret de ses effets bienfaisants. Cet exercice sert également à développer la confiance en soi et à triompher des complexes d’infériorité.
 
-### 14. Ardha-bhujangāsana
+### 14. Ardha-bhujangāsana <a id="ardha-bhujangasana"></a>
 
 *Exécution*
 
@@ -229,7 +229,7 @@ Comme ci-dessus, mais, au moment où le poids du corps est transféré sur le pi
 
 Tout le squelette est maintenu dans un état de docilité et d’élasticité toujours accrues. Il ne peut pas s’accumuler de graisse autour des hanches. Le sentiment d’équilibre est développé.
 
-### 15. Shalabhāsana (pose de la sauterelle)
+### 15. Shalabhāsana (pose de la sauterelle) <a id="shalabhasana"></a>
 
 En sanskrit, *shalabha* signifie « sauterelle ». Dans cette pose, en effet, nous relevons les jambes comme une sauterelle.
 
@@ -245,7 +245,7 @@ Une des conséquences de la vie antinaturelle que nous menons est qu’une grand
 
 Cette pose tend tous les muscles extenseurs, tandis que les fléchisseurs se détendent ; la pression augmente dans la cavité abdominale, et les nerfs sont renforcés dans le bas des reins, les lombes et les vertèbres inférieures. Cet exercice est l’une des meilleures gymnastiques pour les muscles dorsaux. Les autres effets sont les mêmes que ceux du *bhujangāsana*, surtout en ce qui concerne le nettoyage et la régénération des reins.
 
-### 16. Ardha-shalabhāsana
+### 16. Ardha-shalabhāsana <a id="ardha-shalabhasana"></a>
 
 *Exécution*
 
@@ -257,7 +257,7 @@ Comme pour le *shalabhāsana*, mais en élevant les jambes alternativement au li
 
 Comme pour le *shalabhāsana*, mais moins intense. Demande un effort beaucoup moins important.
 
-### 17. Dhanurāsana (pose de l’arc)
+### 17. Dhanurāsana (pose de l’arc) <a id="dhanurasana"></a>
 
 En sanskrit, *dhanus* signifie « arc ».
 
@@ -271,7 +271,7 @@ Couché à plat ventre sur le sol, inspirer lentement, tendre les bras en arriè
 
 Cet āsana a une action très stimulante sur les glandes endocrines. Depuis la thyroïde, il agit sur le thymus, le hile, le foie, les reins, les capsules surrénales, le pancréas et surtout les glandes sexuelles, qu’il renforce et rend plus actives. Cet exercice est particulièrement utile en cas d’hypothyroïdie et il stimule également les autres glandes endocrines. Il est donc utile dans les cas de diabète, de commencement d’impuissance, de stérilité, etc. Chez les hommes et les femmes, il retarde pendant longtemps l’apparition des symptômes d’affaiblissement sexuel caractéristiques du climatère (ménopause), et la jeunesse est ainsi prolongée jusqu’à un âge avancé. Les enfants qui ont la compréhension lente devraient faire cet exercice tous les jours, car la stimulation constante de la thyroïde favorise son développement et améliore aussi le fonctionnement du cerveau. Pour les femmes, cet exercice est excellent dans le cas de troubles et d’irrégularité des règles. La colonne vertébrale et tous les centres nerveux en sont renforcés, et leur docilité est conservée. L’effet stimulateur sur l’activité glandulaire ainsi que la tension et la contraction musculaires tendent à empêcher la formation d’amas graisseux. Cet exercice est ainsi le meilleur remède à l’obésité morbide. Son effet peut être accentué si on l’accompagne d’un léger balancement longitudinal. Au début, il est souvent fatigant, car la colonne vertébrale n’a pas la flexibilité voulue, mais si l’on s’exerce avec assiduité, on en devient de mieux en mieux capable. Pour les gens qui mènent une vie sédentaire, cet exercice est une bénédiction, car il élimine les douleurs que provoque la fatigue. Le *dhanurāsana* *ne doit pas* être pratiqué par les hyperthyroïdiens ni par les autres personnes souffrant d’une hyperactivité de l’une quelconque des autres glandes à sécrétion interne. Il faut commencer cet exercice avec beaucoup de modération et n’en augmenter que très progressivement la durée. Il recharge le plexus solaire en force vitale.
 
-### 18. Mayūrāsana (pose du paon)
+### 18. Mayūrāsana (pose du paon) <a id="mayurasana"></a>
 
 En sanskrit, *mayūra* signifie « paon ». Cet āsana est ainsi nommé parce qu’il rappelle un paon déployant sa queue.
 
@@ -287,7 +287,7 @@ S’agenouiller sur le sol, les genoux écartés, les paumes appuyées sur le so
 
 Excellent exercice d’équilibre. La maîtrise des énergies positives et négatives doit être soutenue par la concentration mentale. Les nerfs de la partie inférieure du tronc et de la cavité abdominale, nerfs qui ont été arrêtés dans leur croissance, sont régénérés, l’activité du côlon, et de l’intestin en général, est stimulée, et la constipation est guérie. C’est l’un des exercices qui augmentent la pression intra-abdominale. Il a donc un très grand effet thérapeutique sur les organes de la cavité abdominale. Par la pression des coudes sur l’abdomen, l’afflux de sang dans la partie descendante de l’aorte est retardé ; et dès que la pression cesse, à la fin de l’exercice, un flot de sang frais envahit les organes de la digestion. Ainsi, et par l’accroissement de la pression sur la cavité abdominale, les organes de la digestion sont régénérés et nettoyés. Un autre effet important de cet āsana est sa grande influence bienfaisante sur le pancréas. C’est aussi un moyen de prévenir le diabète et de le guérir.
 
-### 19. Sarvāngāsana (pose du corps tout entier)
+### 19. Sarvāngāsana (pose du corps tout entier) <a id="sarvangasana"></a>
 
 En sanskrit, *anga* signifie « corps » et *sarva* « tout entier ». Le *sarvāngāsana* est donc l’āsana du corps tout entier. Il comprend quatre parties et constitue l’un des āsanas les plus importants. Il fait grand bien à tout l’organisme, à tel point que chacun devrait le pratiquer plusieurs fois par jour. Ses effets extraordinairement bénéfiques proviennent en partie de ce que, dans cette pose, nous recevons des courants opposés. Il est bien connu que la terre émet des courants négatifs, alors que l’espace universel nous envoie des courants positifs. Dans la position normale, debout, nous recevons donc des courants négatifs par les pieds et des courants positifs par la tête. Dans les trois āsanas suivants (*sarvāngāsana*, *viparīta-karanī*, *shīrshāsana*), c’est le contraire. Le fait que le corps y est renversé est la raison de leur grande valeur thérapeutique. L’effet de ces exercices est beaucoup plus grand que celui des traitements par ondes courtes et par d’autres rayons.
 
@@ -315,7 +315,7 @@ Si nous voulons que nos enfants jouissent d’une croissance parfaite, mentaleme
 
 On ne connaît pas d’effets nocifs au *sarvāngāsana*. La jeunesse disparue depuis longtemps, la force vitale et l’énergie qui avaient été dissipées reviennent à flot même dans le corps de personnes âgées, qui se sentent renaître. Les glandes endocrines, déréglées par une activité thyroïdienne inadéquate, retrouvent un fonctionnement normal et l’organisme, qui avait commencé à lutter contre les maladies naissantes, retrouve une force nouvelle. Le *sarvāngāsana* est le plus parfait des exercices pour rajeunir et détendre les nerfs.
 
-### 20. Viparīta-karanī
+### 20. Viparīta-karanī <a id="viparita-karani"></a>
 
 *Viparīta* signifie « renversé » en sanskrit, tandis que *karanī* signifie « action », « pratique » ou « ce qui est fait ». Le nom de cet āsana indique donc trois choses : 1) que nous recevons, comme dans le cas de l’āsana mentionné plus haut, des rayonnements terrestres et cosmiques dans une position renversée ; 2) que notre corps est dans une position renversée ; 3) que le temps agit en sens inverse. Debout sur nos pieds, nous vieillissons, tandis que lorsque notre corps est dans la position de la *viparīta-karanī*, nous rajeunissons !
 
@@ -329,7 +329,7 @@ On ne connaît pas d’effets nocifs au *sarvāngāsana*. La jeunesse disparue d
 
 Très semblable à celui du *sarvāngāsana*. Cet exercice est employé avec succès en Inde pour guérir les enfants en retard de développement ; il est efficace contre le goitre et la maladie de Basedow. On évite aussi les maladies des organes respiratoires si on le pratique systématiquement. Amygdalites et rhumes naissants sont, dans beaucoup de cas, guéris ou leur évolution est accélérée. C’est l’exercice favori des femmes parce qu’il empêche et efface les rides du visage. La *viparīta-karanī* amène un flot de sang à la peau et aux muscles du visage — ce qui vaut bien mieux que n’importe quel massage ou traitement par l’électricité. (Voir aussi l’effet thérapeutique du *sarvāngāsana*.)
 
-### 21. Shīrshāsana
+### 21. Shīrshāsana <a id="shirshasana"></a>
 
 Cette position est le troisième āsana par ordre d’importance. En sanskrit, *shīrsha* signifie « tête » ; nous pouvons donc l’appeler « position du yogin sur la tête ».
 
@@ -375,7 +375,7 @@ Pour terminer, je signalerai encore qu’outre les effets miraculeux qu’ils on
 
 *Ces facultés comprennent télépathie, clairvoyance, connaissance du passé et de l’avenir et d’autres pouvoirs que l’on appelle occultes. Quiconque pratique sérieusement le Hatha-yoga y parvient. Le sceptique peut s’en convaincre lui-même dès que le temps et la patience lui auront permis de développer en lui ces centres nerveux au-delà du degré habituel. Voir, à ce sujet, les effets thérapeutiques du sarvāngāsana, similaires au shīrshāsana que les yogins appellent « roi des āsanas ».*
 
-### 22. Halāsana
+### 22. Halāsana <a id="halasana"></a>
 
 *Hala* est le terme sanskrit pour « charrue » ; comme cet āsana ressemble à la charrue indienne, on l’appelle « pose de la charrue ».
 
@@ -423,7 +423,7 @@ Le roulement des yeux s’effectue comme suit : on regarde d’abord droit deva
 
 Il est extrêmement important d’effectuer ces exercices lentement et consciemment en y mettant toute son attention et sa concentration. C’est seulement ainsi que nous pourrons en retirer tout le profit.
 
-### 24. Simhāsana (pose du lion)
+### 24. Simhāsana (pose du lion) <a id="simhasana"></a>
 
 Le Hatha-yoga ne néglige aucun muscle important du corps. Alors, pourquoi oublierions-nous la langue, dont les mouvements particuliers nous immunisent contre de nombreuses maladies de la gorge ? Le *simhāsana* se pratique assis en *padmāsana* ou en *siddhāsana*, tout en respirant régulièrement.
 
@@ -473,7 +473,7 @@ Les exercices illustrés par les figures qui suivent s’adressent aux élèves 
 
 ![Figure 65 — Vrikshāsana](../images/figures/fig-65-vrikshasana.png)
 
-### 26. Shavāsana (pose du cadavre)
+### 26. Shavāsana (pose du cadavre) <a id="shavasana"></a>
 
 En sanskrit, *shava* signifie « cadavre ». On appelle donc cet āsana la « pose du cadavre » parce qu’on le pratique pour se reposer et se détendre après tous les autres.
 

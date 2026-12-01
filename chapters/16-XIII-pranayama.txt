@@ -41,7 +41,7 @@ Se pratique debout, assis ou couché. Notre conscience est dirigée vers le somm
 
 Renforce les ganglions lymphatiques hilaires des poumons, aère complètement le sommet des poumons.
 
-### Respiration yoguique complète
+### Respiration yoguique complète <a id="respiration-yoguique-complete"></a>
 
 Sur les effets thérapeutiques de la respiration yoguique complète, on pourrait écrire des volumes. Par son action sur les poumons et sur la circulation du sang, elle emplit tout le corps d’oxygène et de prāna. Il serait oiseux d’énumérer tous les organes, du cerveau jusqu’aux orteils, qui en sont renforcés, rajeunis et tonifiés, et d’expliquer en détail comment et pourquoi cela s’opère. Il n’est pas une seule partie du corps, si petite soit-elle, qui ne tire profit de cette respiration. Ses effets salutaires atteignent même notre mental, en ce sens que tout notre être s’emplit d’une force nouvelle. L’esprit y puise paix, assurance et confiance en soi. La respiration yoguique débarrasse le sang de ses impuretés, accroît notre force de résistance, stimule le métabolisme et a un effet réjuvénateur particulièrement marqué sur les glandes endocrines. Il en résulte une réjuvénation de l’organisme tout entier. Il arrive souvent dans les écoles yoguiques que des élèves, qui ne sont pas parmi les plus jeunes, signalent avec joie, au bout d’un mois ou deux de pratique, la disparition de symptômes tels que la pyorrhée, des débuts d’hypermétropie, etc., qu’ils avaient considérés comme des signes de vieillissement et qu’ils n’avaient pas mentionnés auparavant parce qu’ils n’attendaient à cet égard aucune amélioration.
 
@@ -69,7 +69,7 @@ Nous éprouvons un grand sentiment de paix. Cet exercice aère complètement les
 
 L’apaisement du système nerveux influe sur notre état mental. Nous sommes emplis d’un sentiment de paix, de calme et de sécurité.
 
-### 2. Kumbhaka
+### 2. Kumbhaka <a id="kumbhaka"></a>
 
 *Exécution*
 
@@ -83,7 +83,7 @@ Se pratique debout, assis ou couché. La conscience est concentrée sur le cœur
 
 Développe le pouvoir de volonté et de décision.
 
-### 3. Ujjāyī
+### 3. Ujjāyī <a id="ujjayi"></a>
 
 *Exécution*
 
@@ -97,7 +97,7 @@ Grâce à l’induction d’un fort courant positif, les glandes endocrines reç
 
 Augmente la vivacité d’esprit.
 
-### 4. Kapālabhāti
+### 4. Kapālabhāti <a id="kapalabhati"></a>
 
 *Exécution*
 
@@ -115,7 +115,7 @@ Développe la faculté de concentration.
 
 *Kapālabhāti par chaque narine séparément.* Appuyer sur le centre du front l’index de la main droite et fermer la narine gauche avec le médius de la même main ; dans cette position, pratiquer un *kapālabhāti* en chassant l’air par la narine droite. L’inspiration se fait toujours par les deux narines simultanément. Puis, en fermant la narine droite avec le pouce, faire un *kapālabhāti* par la narine gauche. Le *kapālabhāti*, ainsi pratiqué alternativement par l’une et l’autre narine, a d’excellents effets quand les deux passages du nez ne sont pas également propres.
 
-### 5. Sukha-pūrvaka (le prānāyāma confortable)
+### 5. Sukha-pūrvaka (le prānāyāma confortable) <a id="sukha-purvaka"></a>
 
 
 
@@ -131,7 +131,7 @@ Les courants positif et négatif sont mis en puissant équilibre. Cet exercice d
 
 Extraordinairement fort. Les facultés mentales et notre vivacité en sont beaucoup accrues. C’est dans le yoga mental (Rāja-yoga) un des exercices les plus importants ; il facilite l’obtention des états d’extase.
 
-### 6. Bhastrikā
+### 6. Bhastrikā <a id="bhastrika"></a>
 
 *Bhastrikā* signifie « soufflet », et les mouvements des poumons sont comparés à un soufflet de forge.
 
@@ -145,7 +145,7 @@ La *bhastrikā* est un exercice très puissant avec lequel il ne faut pas exagé
 
 Certains de ces exercices doivent être modifiés pour les Européens qui s’exercent au yoga.
 
-### 7. Le souffle qui nettoie
+### 7. Le souffle qui nettoie <a id="souffle-qui-nettoie"></a>
 
 *Exécution*
 
@@ -159,7 +159,7 @@ Chasse les toxines qui sont dans le sang, guérit les maladies chroniques, renfo
 
 Accroît la confiance, triomphe de l’hypocondrie.
 
-### 8. La respiration qui renforce les nerfs
+### 8. La respiration qui renforce les nerfs <a id="respiration-qui-renforce-les-nerfs"></a>
 
 *Exécution*
 
@@ -173,7 +173,7 @@ Accroît la force de résistance du système nerveux. Bon remède contre les tre
 
 Nous donne de l’assurance dans nos rapports avec autrui et développe nos facultés mentales. Nous nous sentons capables d’engager n’importe quelle bataille.
 
-### 9. Le souffle « HA » exécuté debout
+### 9. Le souffle « HA » exécuté debout <a id="souffle-ha-debout"></a>
 
 *Exécution*
 
@@ -187,7 +187,7 @@ Rafraîchit la circulation du sang, nettoie complètement les voies respiratoire
 
 On se sent propre. Lorsqu’on est dans un milieu sordide, l’ambiance malpropre s’attache à nous et provoque chez nous, quand nous en sommes sortis, un état de dépression et une sorte de nausée mentale. Dans ce cas, le souffle « HA » élimine effectivement les toxines mentales et chasse rapidement le sentiment de dépression. *Pour les policiers, les détectives, les médecins spécialistes des maladies mentales, et tous ceux dont le métier les met en contact avec des gens déséquilibrés ou de basse moralité, cet exercice est une véritable bénédiction, car il protège leur santé mentale et leur permet de résister aux influences extérieures.*
 
-### 10. Le souffle « HA » exécuté couché
+### 10. Le souffle « HA » exécuté couché <a id="souffle-ha-couche"></a>
 
 *Exécution*
 
@@ -199,43 +199,43 @@ Le même que pour le souffle « HA » exécuté debout.
 
 ### 11. Sept petits exercices de prānāyāma
 
-#### I
+#### I <a id="pranayama-1"></a>
 
 *Exécution*
 
 Debout, les jambes écartées, inspirer lentement en levant les bras jusqu’à ce que les paumes se touchent au-dessus de la tête. Retenir le souffle de sept à douze secondes, puis expirer en abaissant lentement les bras, les paumes tournées vers le sol. Terminer cet exercice par la respiration qui nettoie.
 
-#### II
+#### II <a id="pranayama-2"></a>
 
 *Exécution*
 
 Debout, les jambes écartées, inspirer comme dans la respiration yoguique complète, les bras horizontaux en avant, les paumes tournées vers le sol. Tout en retenant le souffle, balancer les bras rapidement d’avant en arrière et d’arrière en avant, en cadence, de trois à cinq fois, en les maintenant aussi horizontaux que possible ; expirer ensuite vigoureusement par la bouche en abaissant lentement les bras. Terminer cet exercice par la respiration qui nettoie.
 
-#### III
+#### III <a id="pranayama-3"></a>
 
 *Exécution*
 
 Debout, les jambes écartées, inspirer lentement comme dans la respiration yoguique complète en élevant les bras jusqu’à l’horizontale, en avant, les paumes en dedans. Tout en retenant le souffle, faire tourner rapidement les bras comme un moulin à vent, trois fois dans un sens et trois fois dans l’autre. Expirer ensuite vigoureusement par la bouche en abaissant les bras. Terminer cet exercice par la respiration qui nettoie.
 
-#### IV
+#### IV <a id="pranayama-4"></a>
 
 *Exécution*
 
 Couché à plat ventre sur le sol, placer les paumes des mains sur le sol, contre les épaules, les doigts dirigés vers l’avant. Après une inhalation complète, retenir le souffle et soulever lentement le corps sur les mains et les orteils, puis le ramener lentement au sol. Répéter le mouvement de trois à cinq fois. Expirer vigoureusement par la bouche. Terminer cet exercice par la respiration qui nettoie.
 
-#### V
+#### V <a id="pranayama-5"></a>
 
 *Exécution*
 
 Debout, face à un mur, les bras étendus en avant, les paumes appuyées contre le mur à hauteur d’épaule. Après une inspiration yoguique complète, retenir le souffle et se pencher en avant, le corps raide, en pliant les coudes jusqu’à ce que le front touche le mur. Ensuite, en faisant usage de toute sa force, repousser jusqu’à la verticale le corps, qui doit rester raide. Répéter le mouvement de trois à cinq fois, puis expirer vigoureusement par la bouche. Terminer cet exercice par la respiration qui nettoie.
 
-#### VI
+#### VI <a id="pranayama-6"></a>
 
 *Exécution*
 
 Debout, droit comme une flèche, les jambes écartées, les mains aux hanches. Après une inspiration yoguique complète, faire une courte rétention du souffle, puis se pencher lentement en avant, tout en expirant par le nez. Se redresser en inspirant lentement, puis, après une courte rétention du souffle, expirer en se penchant en arrière. Se redresser de nouveau en inspirant. Répéter l’exercice en se penchant à droite et en se redressant, puis en se penchant à gauche et en se redressant. Après encore une courte rétention du souffle, expirer calmement par le nez en abaissant les bras. Terminer cet exercice par la respiration qui nettoie.
 
-#### VII
+#### VII <a id="pranayama-7"></a>
 
 *Exécution*
 
