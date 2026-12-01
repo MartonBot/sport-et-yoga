@@ -134,7 +134,7 @@
 | 59 | Bhujapīdāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
 | 60 | Nāvāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
 | 61 | Bhekāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
-| 62 | Préparation à l’équilibre sur les mains | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
+| 62 | Bakāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
 | 63 | Kukkutāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
 | 64 | Pādāngushthāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
 | 65 | Vrikshāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |

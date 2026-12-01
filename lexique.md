@@ -74,7 +74,7 @@ Le script `tools/normalize.py` applique ces règles (§ 8). Il ne connaît pas l
   - ne pas commencer une phrase par un chiffre ;
   - dans les consignes techniques, garder l'écriture de l'auteur si elle est cohérente dans l'exercice.
 - **Numéro** : « n° 1 », jamais « N° 1 ».
-- **Renvois** : « voir », jamais « cf. » ; renvoi de figure isolé au format *[Fig. 9, 10, p. 147]* ; dans une phrase, « la figure 16 ».
+- **Renvois** : « voir », jamais « cf. » ; figure insérée comme image dans son propre paragraphe, `![Figure 9 — Padmāsana](../images/figures/fig-09-padmasana.png)`, le texte alternatif reprenant le numéro et la légende de la liste des illustrations (22) ; une image regroupant deux figures porte les deux légendes, séparées par un point ; dans une phrase, « la figure 16 ».
 - **Majuscules** :
   - Occident, Orient ; les Occidentaux, l'Occidental, les Orientaux (noms) ; occidental, oriental (adjectifs) ;
   - « le dieu Shiva » (minuscule devant un nom de divinité) ; Dieu (absolu) ;
@@ -210,6 +210,7 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 | bhujapīdāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 59 |
 | nāvāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 60 |
 | bhekāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 61 |
+| bakāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 62 |
 | kukkutāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 63 |
 | pādāngushthāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 64 |
 | vrikshāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 65 |
@@ -327,7 +328,7 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 
 ## 6. Décisions par fichier
 
-Corrections non triviales appliquées (P2 = passe 2, P3 = passe 3) et formes laissées telles quelles sur décision de l'auteur. Toutes les corrections listées sont faites ; les renvois de figures et de pages ne seront corrigés qu'au placement des images.
+Corrections non triviales appliquées (P2 = passe 2, P3 = passe 3) et formes laissées telles quelles sur décision de l'auteur. Toutes les corrections listées sont faites. Les images sont placées : chaque renvoi *[Fig. …]* a été remplacé par l'image correspondante.
 
 | Fichier | Corrections appliquées | Laissé tel quel |
 |---|---|---|
@@ -352,7 +353,7 @@ Corrections non triviales appliquées (P2 = passe 2, P3 = passe 3) et formes lai
 | 19 | P2 : Sandow → « l'athlète d'origine prussienne Eugène Sandow, vedette des années 1890 » ; « Université de Yale » → « université de Yale » ; « Jnāna-Yoga » → « Jnāna-yoga » ; « qu'un seul mental » → « que le mental » ; mesures de l'expérience Anderson en chiffres (55 kilos, 3 kilos, 3,5 kilos) ; titre en `## `. P3 : Moi → MOI. | |
 | 20 | P2 : « Shrī Rāmana Maharshi » → « Shrī Ramana Maharshi ». P3 : Moi → MOI. | Deux espaces de fin de ligne (sauts de ligne markdown) |
 | 21 | P2 : « Ardha-Matsyendrāsana » → « Ardha-matsyendrāsana » ; « āsanas accompagnées » → « accompagnés » ; Sukha-pūrvaka, Uddīyāna, Pashchimottānāsana, Pādahastāsana, Viparīta-karanī ; « N° » → « n° » ; sous-titres « ### Première semaine »… (au lieu de « Première Semaine ») ; souffle « HA » ; « 10 - 20 secondes » → « 10 à 20 secondes » ; « secondes » ajouté en 21ᵉ semaine ; « min. » → « min » ; « Vakrāsana, premier stade ». P3 : Moi → MOI ; semaine 1 : « rétention du souffle, 10 à 20 secondes » → « rétention du souffle — 10 à 20 secondes ». | Répétitions manquantes en 17ᵉ semaine ; « Kapālabhāti 3 » (2ᵉ semaine) ; pages de renvoi incohérentes ; signes « idem » (« 3 » ») |
-| 22 | P2 : table alignée sur les titres corrigés ; format `Padmāsana (pose du lotus)` ; graphies du lexique ; « ## HATHA-YOGA PRATIQUE » en capitales ; IV : « nous ne savons pas respirer » ; entrée 5 : « Sukha-pūrvaka (le prānāyāma confortable) » ; entrée 23 éclatée en trois lignes (Bhrū-madhya-drishti, Nāsāgra-drishti, Mouvements latéraux…), +2 lignes. Liste des illustrations : figures 52 à 56 retirées (images et légendes), car elles prêtaient à confusion ; figures 57 à 65 (« Exercices pour élèves avancés ») éclatées en une ligne par figure, avec le nom de l'exercice. Noms identifiés d'après les photos, l'original ne les donne pas ; 59 (Bhujapīdāsana) incertaine, 62 en légende descriptive faute d'identification. Colonne « Page » remplacée par « Référence » : fichier (et section, pour le chapitre XIV) où la figure est appelée, « — » si aucun renvoi. | « # Liste des illustrations » |
+| 22 | P2 : table alignée sur les titres corrigés ; format `Padmāsana (pose du lotus)` ; graphies du lexique ; « ## HATHA-YOGA PRATIQUE » en capitales ; IV : « nous ne savons pas respirer » ; entrée 5 : « Sukha-pūrvaka (le prānāyāma confortable) » ; entrée 23 éclatée en trois lignes (Bhrū-madhya-drishti, Nāsāgra-drishti, Mouvements latéraux…), +2 lignes. Liste des illustrations : figures 52 à 56 retirées (images et légendes), car elles prêtaient à confusion ; figures 57 à 65 (« Exercices pour élèves avancés ») éclatées en une ligne par figure, avec le nom de l'exercice. Noms identifiés d'après les photos, l'original ne les donne pas ; 59 (Bhujapīdāsana) incertaine, 62 d'abord en légende descriptive, puis nommée Bakāsana (choix de l'auteur). Colonne « Page » remplacée par « Référence » : fichier (et section, pour le chapitre XIV) où la figure est appelée, « — » si aucun renvoi. | « # Liste des illustrations » |
 | Tous | P3 : ponctuation sortie des italiques (94 cas, § 1). | |
 
 ---
@@ -407,4 +408,5 @@ Ne passer `--final-newline` que si le fichier se termine déjà par un saut de l
 
 - **Passe 2** (correction fichier par fichier, lots 1 à 8 : 00–02, 03–05, 06–08, 09–11, 12–14, 15–17, 18–20, 21–22) : terminée.
 - **Passe 3** (vérification transversale : variantes du lexique, typographie, structure markdown, nombres, concordance avec la table des matières, majuscules, genres) : terminée.
-- Étape suivante : aucune prévue. Les renvois de figures seront traités au placement des images.
+- **Placement des images** : terminé. Les 69 images de `images/figures` sont insérées une fois chacune, à l'emplacement des anciens renvois *[Fig. …]* (11, 14, 16, 17, 18) ; chemin de l'image du chapitre IX corrigé.
+- Étape suivante : aucune prévue.

@@ -7,7 +7,7 @@ La base des exercices respiratoires est la respiration yoguique complète, qui c
 
 ### Respiration abdominale
 
-*[Fig. 6]*
+![Figure 6 — Respiration abdominale, premier stade, 6](../images/figures/fig-06-respiration-yoguique-complete-abdominale.png)
 
 *Description*
 
@@ -19,7 +19,7 @@ Magnifique détente pour le cœur. Réduit l’hypertension artérielle, stimule
 
 ### Respiration médiane
 
-*[Fig. 7]*
+![Figure 7 — Respiration médiane, deuxième stade, 7](../images/figures/fig-07-respiration-yoguique-complete-mediane.png)
 
 *Description*
 
@@ -31,7 +31,7 @@ Diminue la pression sur le cœur, rafraîchit la circulation sanguine vers le fo
 
 ### Respiration supérieure
 
-*[Fig. 8]*
+![Figure 8 — Respiration supérieure, troisième stade, 8](../images/figures/fig-08-respiration-yoguique-complete-superieure.png)
 
 *Description*
 
