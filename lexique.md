@@ -1,12 +1,12 @@
 # Lexique et règles de correction — *Sport et Yoga*
 
-Document de référence pour la correction du livre (fichiers `chapters/00-preface.txt` à `chapters/23-liste-des-illustrations.txt`, nommés `xx-[yy-]titre-du-chapitre-ou-partie.txt`, où `yy` est le numéro romain du chapitre : `03-I-l-histoire-veridique-d-un-enfant-souffreteux.txt`). Il remplace toute consigne antérieure.
+Document de référence pour la correction du livre (fichiers `chapters/00-table-des-matieres.txt` à `chapters/23-liste-des-illustrations.txt`, nommés `xx-[yy-]titre-du-chapitre-ou-partie.txt`, où `yy` est le numéro romain du chapitre : `04-I-l-histoire-veridique-d-un-enfant-souffreteux.txt`). Il remplace toute consigne antérieure.
 
 **Ordre de priorité en cas de doute :** § 1 (décisions de l'auteur) > § 6 (décisions par fichier) > § 2 à 4 (règles et conventions) > § 5 (lexique).
 
-**Fichiers :** 00 Préface · 01 Avant-propos · 02 Première partie · 03 I · 04 II · 05 III · 06 IV · 07 V · 08 VI · 09 VII · 10 VIII · 11 IX · 12 Deuxième partie · 13 X · 14 XI · 15 XII · 16 XIII · 17 XIV · 18 XV · 19 XVI · 20 XVII · 21 XVIII · 22 Table des matières · 23 Liste des illustrations.
+**Fichiers :** 00 Table des matières · 01 Préface · 02 Avant-propos · 03 Première partie · 04 I · 05 II · 06 III · 07 IV · 08 V · 09 VI · 10 VII · 11 VIII · 12 IX · 13 Deuxième partie · 14 X · 15 XI · 16 XII · 17 XIII · 18 XIV · 19 XV · 20 XVI · 21 XVII · 22 XVIII · 23 Liste des illustrations.
 
-**Notation :** « 17×12 » = 12 occurrences dans le fichier 17.
+**Notation :** « 18×12 » = 12 occurrences dans le fichier 18.
 
 **Sommaire :** 1. Décisions générales de l'auteur · 2. Orthographe et typographie · 3. Règles de correction · 4. Sanskrit · 5. Lexique · 6. Décisions par fichier · 7. Points de fond laissés tels quels · 8. Outils, méthode et avancement
 
@@ -29,8 +29,8 @@ Ces décisions s'appliquent à tout le livre. Les décisions propres à un fichi
 | « hindou », « Esquimau » | Gardés, au sens de l'auteur. |
 | Titres | Pas de point final ; majuscule au premier mot seulement (§ 2.3). |
 | Niveaux de titres | Partie en `# ` (« # PREMIÈRE PARTIE ») ; chapitre en `## ` (« ## IX. … ») ; sous-titres de chapitre en `### `, puis `#### `. |
-| Rubriques techniques | Sur leur propre ligne, sans deux-points (§ 3.4) : fichiers 16, 17 et 18. |
-| Nombres dans les mesures | Les mesures chiffrées s'écrivent en chiffres (19 : « 55 kilos », « 3,5 kilos » ; 06 : « 1,5 litre », « 5 litres »). Les poids racontés dans un récit ou un dialogue restent en lettres (09). Les pourcentages restent en lettres (05, 06, 08). |
+| Rubriques techniques | Sur leur propre ligne, sans deux-points (§ 3.4) : fichiers 17, 18 et 19. |
+| Nombres dans les mesures | Les mesures chiffrées s'écrivent en chiffres (20 : « 55 kilos », « 3,5 kilos » ; 07 : « 1,5 litre », « 5 litres »). Les poids racontés dans un récit ou un dialogue restent en lettres (10). Les pourcentages restent en lettres (06, 07, 09). |
 | Ponctuation et italique | La ponctuation qui suit un terme ou un segment en italique commencé en cours de phrase reste en romain (*sarvāngāsana*, ; *une fin en soi*.). Elle reste en italique quand l'italique couvre la phrase entière (poèmes, maximes, phrases soulignées). |
 
 ---
@@ -74,10 +74,10 @@ Le script `tools/normalize.py` applique ces règles (§ 8). Il ne connaît pas l
   - ne pas commencer une phrase par un chiffre ;
   - dans les consignes techniques, garder l'écriture de l'auteur si elle est cohérente dans l'exercice.
 - **Numéro** : « n° 1 », jamais « N° 1 ».
-- **Renvois** : « voir », jamais « cf. » ; figure insérée comme image dans son propre paragraphe, `![Figure 9 — Padmāsana](../images/figures/fig-09-padmasana.png)`, le texte alternatif reprenant le numéro et la légende de la liste des illustrations (23) ; une image regroupant deux figures porte les deux légendes, séparées par un point ; dans les chapitres XIII et XIV (16, 17), les images d'une section suivent immédiatement le texte de sa description (*Description*, *Exécution*, *Première variante — Exécution*), et celles d'une variante suivent la rubrique *Variante* (Fig. 33) ou la phrase qui la décrit (Fig. 24, 25) ; dans le chapitre XV (18), l'image d'un exercice suit le texte de sa description (pour le *Lancement du javelot*, avant le paragraphe de commentaire « Beaucoup de sportifs… » ; pour la *Lutte*, avant le paragraphe général qui clôt la série) ; dans une phrase, « la figure 16 ».
-- **Signatures et attributions** : sans point final, alignées à droite par `<div style="text-align: right; margin-right: 40px">Nom</div>` sur leur propre ligne, entourée de lignes vides (00, 01, 20).
-- **Ancres de figure** : chaque image est précédée d'une ligne `<a id="figure-9"></a>` (deux ancres sur la même ligne pour une image regroupant deux figures), puis d'une ligne vide ; cible des liens de la liste des illustrations (23). +2 lignes par image (11, 14, 16, 17, 18).
-- **Liens internes** : vers une section d'un autre chapitre, `[texte](16-XIII-pranayama.txt#kumbhaka)` ; la cible porte une ancre HTML en fin de la rubrique *Exécution* de l'exercice (ou *Première variante — Exécution*), `*Exécution* <a id="kumbhaka"></a>`, à défaut en fin de titre (identifiant en minuscules, sans diacritiques, mots séparés par des traits d'union).
+- **Renvois** : « voir », jamais « cf. » ; figure insérée comme image dans son propre paragraphe, `![Figure 9 — Padmāsana](../images/figures/fig-09-padmasana.png)`, le texte alternatif reprenant le numéro et la légende de la liste des illustrations (23) ; une image regroupant deux figures porte les deux légendes, séparées par un point ; dans les chapitres XIII et XIV (17, 18), les images d'une section suivent immédiatement le texte de sa description (*Description*, *Exécution*, *Première variante — Exécution*), et celles d'une variante suivent la rubrique *Variante* (Fig. 33) ou la phrase qui la décrit (Fig. 24, 25) ; dans le chapitre XV (19), l'image d'un exercice suit le texte de sa description (pour le *Lancement du javelot*, avant le paragraphe de commentaire « Beaucoup de sportifs… » ; pour la *Lutte*, avant le paragraphe général qui clôt la série) ; dans une phrase, « la figure 16 ».
+- **Signatures et attributions** : sans point final, alignées à droite par `<div style="text-align: right; margin-right: 40px">Nom</div>` sur leur propre ligne, entourée de lignes vides (01, 02, 21).
+- **Ancres de figure** : chaque image est précédée d'une ligne `<a id="figure-9"></a>` (deux ancres sur la même ligne pour une image regroupant deux figures), puis d'une ligne vide ; cible des liens de la liste des illustrations (23). +2 lignes par image (12, 15, 17, 18, 19).
+- **Liens internes** : vers une section d'un autre chapitre, `[texte](17-XIII-pranayama.txt#kumbhaka)` ; la cible porte une ancre HTML en fin de la rubrique *Exécution* de l'exercice (ou *Première variante — Exécution*), `*Exécution* <a id="kumbhaka"></a>`, à défaut en fin de titre (identifiant en minuscules, sans diacritiques, mots séparés par des traits d'union).
 - **Majuscules** :
   - Occident, Orient ; les Occidentaux, l'Occidental, les Orientaux (noms) ; occidental, oriental (adjectifs) ;
   - « le dieu Shiva » (minuscule devant un nom de divinité) ; Dieu (absolu) ;
@@ -106,7 +106,7 @@ Le script `tools/normalize.py` applique ces règles (§ 8). Il ne connaît pas l
 ### 3.1 Principes
 
 1. **Ne jamais changer le sens**, ni les consignes techniques (durées, nombres de respirations ou de répétitions, côtés droit et gauche, précautions et contre-indications), sans le signaler dans les questions.
-2. **Structure markdown intacte** : niveaux de titres, listes, tableaux, liens, images (y compris le texte alternatif), balises HTML (`<div style=…>`), lignes vides, nombre de lignes. Seules exceptions : les rubriques techniques (§ 3.4) et les ajouts décidés au § 6 (17, 22).
+2. **Structure markdown intacte** : niveaux de titres, listes, tableaux, liens, images (y compris le texte alternatif), balises HTML (`<div style=…>`), lignes vides, nombre de lignes. Seules exceptions : les rubriques techniques (§ 3.4) et les ajouts décidés au § 6 (18, 00).
 3. **Citations et textes traditionnels** (Bible, Ramacharaka, Gates, Völgyesi, ayurvéda, Paracelse, Vivekānanda, Bouddha, Rukmini Devi, Ramana Maharshi, proverbes, poèmes de l'auteur) : ne pas toucher au fond. On corrige seulement la typographie, l'orthographe et la graphie des noms.
 4. **Aucun ajout ni aucune suppression de substance** (nouveau paragraphe, traduction) sans accord.
 5. **Nom sanskrit douteux** : ne pas l'inventer, le signaler.
@@ -117,20 +117,20 @@ Le script `tools/normalize.py` applique ces règles (§ 8). Il ne connaît pas l
 - **Syntaxe et style** : phrases peu claires, lourdes, ambiguës ou redondantes, avec le moins d'intervention possible. On garde la voix de l'auteur, sans lisser : vouvoiement du lecteur, tutoiement des poèmes et des dialogues avec le maître, ellipses expressives (« Nombreux ceux qui… »).
 - **Ponctuation** : virgules pour la lisibilité (après un complément circonstanciel en tête de phrase, autour des incises) ; points-virgules entre propositions juxtaposées.
 - **Vocabulaire daté**, sauf choix stylistique manifeste ou citation : *dérangement* → *trouble* ; *je puis* → *je peux* ; *commencer de* → *commencer à* ; *atteindre à* → *atteindre* ; *il s'en faut de beaucoup que… ne* → *être loin de*.
-- **Anglicismes et impropriétés** : *radiation* → *rayonnement* ; *convolutions* → *circonvolutions* ; *vortex* → *tourbillon* ; *positif* (au sens de net) → *net* ; *nous frappe comme* → *nous paraît* ; *pour les fins de* → *à* ; *venir à l'existence* → *naître* ; *suppression* (sens psychologique) → *refoulement* ; *pathogénique* → *pathogène* ; *réjuvénation* → *rajeunissement* (sauf au 16, § 6) ; *s'irradier* → *rayonner* (l'emploi transitif d'*irradier* est gardé) ; *émaner quelque chose* → *quelque chose émane de nous*.
+- **Anglicismes et impropriétés** : *radiation* → *rayonnement* ; *convolutions* → *circonvolutions* ; *vortex* → *tourbillon* ; *positif* (au sens de net) → *net* ; *nous frappe comme* → *nous paraît* ; *pour les fins de* → *à* ; *venir à l'existence* → *naître* ; *suppression* (sens psychologique) → *refoulement* ; *pathogénique* → *pathogène* ; *réjuvénation* → *rajeunissement* (sauf au 17, § 6) ; *s'irradier* → *rayonner* (l'emploi transitif d'*irradier* est gardé) ; *émaner quelque chose* → *quelque chose émane de nous*.
 - **Répétitions proches** : un synonyme naturel, sans recherche.
 - **Incohérences factuelles évidentes** (une seule thyroïde, renvoi à un chapitre inexistant) : corrigées et signalées dans le journal. Pour une question de fond, on signale seulement (§ 7).
 
 ### 3.3 Exceptions conservées
 
 Les formes ci-dessous contredisent les règles générales, mais l'auteur a décidé de les garder (détail au § 6) :
-- « est : Yoga. » (04) ;
-- « Ayurvéda » (05) ;
-- *Hatha Yoga Pradīpikā* (09) ;
-- « réjuvénateur », « réjuvénation » (16) ;
-- « Maharaja » et la formulation du laboratoire (06).
+- « est : Yoga. » (05) ;
+- « Ayurvéda » (06) ;
+- *Hatha Yoga Pradīpikā* (10) ;
+- « réjuvénateur », « réjuvénation » (17) ;
+- « Maharaja » et la formulation du laboratoire (07).
 
-### 3.4 Rubriques techniques (16, 17, 18)
+### 3.4 Rubriques techniques (17, 18, 19)
 
 L'original écrit la rubrique en tête de paragraphe, suivie d'un deux-points :
 
@@ -146,8 +146,8 @@ La forme corrigée met la rubrique sur sa propre ligne, sans deux-points, suivie
 Magnifique détente pour le cœur. Réduit…
 ```
 
-- **16 et 17** : *Exécution*, *Effet thérapeutique*, *Effet psychique*, *Description*, *Variante* ; rubriques composées au format « *Première variante — Exécution* ».
-- **18** : les 14 intitulés d'exercices (*Lancement du javelot*, *Escrime*, *Poids et haltères*, *Refente des bûches*, *Course*, *Boxe*, *Natation*, *Fauchage*, *Se hisser à la force des bras*, *Marche à quatre pattes*, *Puiser de l'eau*, *Tirer sur une corde*, *Grimper à la corde*, *Lutte*).
+- **17 et 18** : *Exécution*, *Effet thérapeutique*, *Effet psychique*, *Description*, *Variante* ; rubriques composées au format « *Première variante — Exécution* ».
+- **19** : les 14 intitulés d'exercices (*Lancement du javelot*, *Escrime*, *Poids et haltères*, *Refente des bûches*, *Course*, *Boxe*, *Natation*, *Fauchage*, *Se hisser à la force des bras*, *Marche à quatre pattes*, *Puiser de l'eau*, *Tirer sur une corde*, *Grimper à la corde*, *Lutte*).
 
 Les autres paragraphes ne bougent pas. Le nombre de lignes augmente : l'avertissement du script est attendu.
 
@@ -175,7 +175,7 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 
 | Canonique | Variantes | Remarque |
 |---|---|---|
-| yoga, pl. yogas | Yoga hors début de phrase | « le yoga du corps ». Exception : 04 (§ 3.3). |
+| yoga, pl. yogas | Yoga hors début de phrase | « le yoga du corps ». Exception : 05 (§ 3.3). |
 | Hatha-yoga | Hatha-Yoga, Hatha yoga, Hatha Yoga, hatha-yoga | HATHA-YOGA dans un titre en capitales. |
 | hatha-yogin, pl. hatha-yogins | Hatha-Yogin, Hatha-yogin | |
 | hatha-yoguique | Hatha yoguique(s) | |
@@ -217,7 +217,7 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 | kukkutāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 63 |
 | pādāngushthāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 64 |
 | vrikshāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 65 |
-| *prānāyāma-āsana* | — | autre nom du shalabhāsana (14) |
+| *prānāyāma-āsana* | — | autre nom du shalabhāsana (15) |
 
 ### 5.3 Prānāyāma et respiration
 
@@ -226,11 +226,11 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 | prānāyāma (masc.), pl. prānāyāmas | pranayama | |
 | *kumbhaka* (masc.) | | rétention du souffle |
 | *pūraka*, *rechaka* | | inspiration, expiration |
-| *ujjāyī* | | « Ujjāyī « SSS » » (21) gardé |
+| *ujjāyī* | | « Ujjāyī « SSS » » (22) gardé |
 | *kapālabhāti* (masc.) | « la kapālabhāti » | |
 | *bhastrikā* (fém.) | | |
 | *sukha-pūrvaka* | Sukha Purvak, Sukha Pūrvak | sous-titre : « le prānāyāma confortable » |
-| souffle « HA » | « Ha » | Le son en capitales ; les lettres *ha* et *tha* (04) en italique minuscule. |
+| souffle « HA » | « Ha » | Le son en capitales ; les lettres *ha* et *tha* (05) en italique minuscule. |
 | prānique | | |
 
 ### 5.4 Mudrās, bandhas, kriyās, drishtis
@@ -240,7 +240,7 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 | *mudrā*, pl. *mudrās* | mudra, mudras | |
 | *yoga-mudrā* (masc.), *simha-mudrā* (masc.) | yoga-mudra, Yoga-mudra, simha-mudra | |
 | *bandha* (masc.) | | |
-| *uddīyāna-bandha* ; *uddīyāna* (masc.) | uddiyāna, Uddiyāna, uddiyāna-bandha | Appelé « exercice », pas āsana (14, 17). |
+| *uddīyāna-bandha* ; *uddīyāna* (masc.) | uddiyāna, Uddiyāna, uddiyāna-bandha | Appelé « exercice », pas āsana (15, 18). |
 | *jihvā-bandha* | | contraction de la langue |
 | *nauli* (fém.) ; *dakshina-nauli*, *vāma-nauli* | « le nauli » | Appelée « exercice », pas āsana. |
 | *nauli-kriyā* | nauli-kriya | |
@@ -257,7 +257,7 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 | chakra, pl. chakras | | |
 | *padma*, pl. *padmas* | | lotus |
 | *nādī* (fém.) ; *idā-nādī*, *pingalā-nādī*, *sushumnā-nādī* | nādi, idā-nādi, pingalā-nādi | En italique, sans guillemets. |
-| Mūlādhāra, Svādhishthāna, Manipūra, Anāhata, Vishuddha, Ājnā, Sahasrāra | Muladara, Svadischtana, Manipura, Anahata, Vischuda, Adschna, Sahasrara | Graphies du texte courant et du texte alternatif de l'image (11). Les intitulés en gras capitales du 11 restent sans diacritiques (**MULADHARA**, **SVADHISHTHANA**, **MANIPURA**, **ANAHATA**, **VISHUDDHA**, **AJNA**, **SAHASRARA**). |
+| Mūlādhāra, Svādhishthāna, Manipūra, Anāhata, Vishuddha, Ājnā, Sahasrāra | Muladara, Svadischtana, Manipura, Anahata, Vischuda, Adschna, Sahasrara | Graphies du texte courant et du texte alternatif de l'image (12). Les intitulés en gras capitales du 12 restent sans diacritiques (**MULADHARA**, **SVADHISHTHANA**, **MANIPURA**, **ANAHATA**, **VISHUDDHA**, **AJNA**, **SAHASRARA**). |
 | *samādhi* | | |
 
 ### 5.6 Autres termes
@@ -271,11 +271,11 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 | *maharshi* (nom commun) ; Maharshi (titre) | | |
 | *yama*, *niyama* | | |
 | *jīvan-mukta* | Jivan-mukti | |
-| l'ayurvéda | Ayurvéda | exception au 05 (§ 3.3) |
+| l'ayurvéda | Ayurvéda | exception au 06 (§ 3.3) |
 | brahmane, fakir, hindou, hindouisme, sanskrit | faquir | |
-| maharaja | Maharaja | exception au 06 (§ 3.3) |
+| maharaja | Maharaja | exception au 07 (§ 3.3) |
 | Shrī, Bhagavān | | |
-| *dhandal*, *bhasky* (18) | | Inchangés : non identifiés avec certitude. |
+| *dhandal*, *bhasky* (19) | | Inchangés : non identifiés avec certitude. |
 | *Indian crawling* | « Indian crawling » | italique, sans guillemets |
 
 ### 5.7 Divinités et concepts
@@ -292,7 +292,7 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 
 | Canonique | Variantes |
 |---|---|
-| la *Hatha-yoga-pradīpikā* (fém.) | « le Hatha-yogin Pradipika » ; *Hatha Yoga Pradīpikā* gardé au 09 (§ 3.3) |
+| la *Hatha-yoga-pradīpikā* (fém.) | « le Hatha-yogin Pradipika » ; *Hatha Yoga Pradīpikā* gardé au 10 (§ 3.3) |
 | la Bible ; l'Évangile selon saint Jean | |
 | *L'esprit est tout* (Völgyesi) | |
 
@@ -314,7 +314,7 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 | Shrī Ramana Maharshi | Rāmana |
 | Shrīmat Kuvalayānanda | Shrīmāth, Shrīmad |
 | Matsyendra (« le yogin Bhagavān Matsyendra ») | |
-| Sir Natwarsinhji Sahib Bahadur, Maharaja Rana de Porbandar (06) | Sir Natawarsinhaji ; une seule personne |
+| Sir Natwarsinhji Sahib Bahadur, Maharaja Rana de Porbandar (07) | Sir Natawarsinhaji ; une seule personne |
 
 ### 5.10 Lieux et institutions
 
@@ -322,7 +322,7 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 |---|---|
 | en Inde | dans l'Inde, aux Indes (§ 2.4) |
 | Lonavala | Lonavla |
-| le Laboratoire scientifique de recherches yoguiques de Lonavala | Libellé unique en 05, 08 et 17×2, sans capitales internes. Exception au 06 : « dans la ville de Lonavala (Poona) l'institut Kaivalyadhama, un laboratoire de recherche scientifique sur le yoga ». |
+| le Laboratoire scientifique de recherches yoguiques de Lonavala | Libellé unique en 06, 09 et 18×2, sans capitales internes. Exception au 07 : « dans la ville de Lonavala (Poona) l'institut Kaivalyadhama, un laboratoire de recherche scientifique sur le yoga ». |
 | l'université de Yale | Université de Yale |
 | Madras, Calcutta, Poona, Porbandar, Chittoor | inchangés (noms d'époque) |
 | Australie, Tibet, États-Unis, Newark, Waikiki, Hawaï | inchangés |
@@ -335,29 +335,29 @@ Corrections non triviales appliquées (P2 = passe 2, P3 = passe 3) et formes lai
 
 | Fichier | Corrections appliquées | Laissé tel quel |
 |---|---|---|
-| 00 | | « si l'on ne dépasse pas le minimum de secondes prescrit » |
-| 01 | P2 : Elizabeth → Elisabeth Haich ; par delà → par-delà. | « Soyez conscient » au singulier ; MOI, SUR-MOI déjà en capitales |
-| 03 | P2 : faquir → fakir. | |
-| 04 | P3 : Moi → MOI (×11). | « est : Yoga. » ; « irradier » transitif ; phrase « L'homme porte en soi les caractères de son être qui envoient du positif… » (claire dans son contexte) |
-| 05 | P2 : Hans Holff → Hans Hoff ; Lonavla → Lonavala ; libellé du laboratoire. P3 : Moi → MOI (×19), Sur-Moi → SUR-MOI. | « connue sous le nom d'Ayurvéda » ; « irradier » transitif |
-| 06 | P2 : Lonavla → Lonavala ; guillemet fermant orphelin supprimé (paragraphe « *L'homme civilisé ne sait pas respirer !* »). P3 : volumes pulmonaires en chiffres (« que 0,5 litre d'air », « encore 1,5 litre », « Un autre volume de 1,5 litre passe », « 3,5 litres », « encore 1,5 litre d'air résiduel », « environ 5 litres ») ; « notre Mère, la Nature » → « notre mère la Nature ». | « Sir Natwarsinhji Sahib Bahadur, Maharaja Rana de Porbandar » ; « l'institut Kaivalyadhama, un laboratoire de recherche scientifique sur le yoga » ; « régénérer toute la race » |
-| 07 | P2 : *ākāśa* → *ākāsha* ; titre en `## ` (« ## V. Qu'est-ce que le « prāna » ? »). P3 : Moi → MOI, Sur-Moi → SUR-MOI. | « médium » (personne hypnotisée) |
-| 08 | P2 : apostrophes droites (328) ; « le *Bhastrika* » → « le *sukha-pūrvaka* » (la description est celle d'une respiration alternée) ; « aflachi » → « affaibli » ; Lonavla → Lonavala ; libellé du laboratoire. P3 : Moi → MOI. | Formulations des consignes de la respiration complète (« nous respirons ; en ce faisant », « encore au moins autant qu'on ne l'avait fait ») |
-| 09 | P2 : « le Hatha-yogin Pradipika » → « la *Hatha Yoga Pradīpikā* » ; « John E. Kennedy » → « John Kennedy » ; « le prince hawaïen » → « le champion hawaïen » ; « canaque » → « un surfeur de la plage de Waikiki » ; « Dans l'après-midi, peu après le coucher du soleil » → « En fin de journée, peu après le coucher du soleil » ; règle de natation clarifiée (« nous ne devrions jamais nager plus d'une demi-heure à la fois et, les jours où nous nageons, nous devrions supprimer les exercices de respiration que nous faisons chez nous ») ; titre en `## `. | *Hatha Yoga Pradīpikā* ; « quelques semaines » / « plusieurs mois » à Madras ; poids en lettres (récit) |
-| 10 | P2 : « races primitives » → « peuples primitifs » ; citrons « amers » → « acides » ; titre en `## `. P3 : Moi → MOI. | « régime varié » puis « régime mixte » ; « fruits à noyau » |
-| 11 | P2 : « Dans le premier chapitre » → « Dans le chapitre II » ; noms des chakras et texte alternatif de l'image ; Kundalinī / kundalinī selon le sens (« l'énergie que nous appelons kundalinī », « libère la kundalinī », « le siège de la kundalinī ») ; *nādī* ; « le Dieu Vishnou » → « le dieu Vishnou » ; « Rāja yoga » → « Rāja-yoga » ; « Hatha yoguiques » → « hatha-yoguiques » ; *chela* ; titre en `## `. P3 : Moi → MOI, Sur-Moi → SUR-MOI ; double espace. | « Sahasrāra : c'est Vishnou » ; intitulés des chakras en gras capitales sans diacritiques |
-| 12 | | « ## HATHA-YOGA PRATIQUE » en capitales |
-| 13 | P2 : titre → « X. Le pouvoir constructeur de la conscience » ; *viparīta-karanī* ; côlon ; « gel » → « gelures » ; titre en `## `. P3 : Moi → MOI (×13). | |
-| 14 | P2 : macrons (sarvāngāsana, shīrshāsana, uddīyāna, pādahastāsana, pashchimottānāsana) ; « le nauli » → « la nauli » ; *simha-mudrā* ; « la pituite » → « l'hypophyse » ; « acide carbonique » → « gaz carbonique » ; *uddīyāna*, *nauli*, *jihvā-bandha* appelés « exercices » (« dans les exercices *uddīyāna* et *nauli* », « parmi les exercices les plus difficiles », « Les exercices suivants conviennent… ») ; titre en `## `. Ajout, à la demande de l'auteur, du renvoi *[Fig. 1, 2, 3, 4]* sous le titre. | |
-| 15 | P2 : macrons (sarvāngāsana, shīrshāsana, uddīyāna-bandha, viparīta-karanī). P3 : « ### Le secret de la longévité » (au lieu des capitales). | |
-| 16 | P2 : rubriques techniques (§ 3.4) ; « Sukha Purvak » → « Sukha-pūrvaka » ; kapālabhāti au masculin ; « commençants » → « débutants » ; « etc… » → « etc. » ; « médium » (doigt) → « médius ». P3 : « ### Exercices respiratoires », « ### 1. Respiration yoguique complète » (au lieu des capitales). Ajout, à la demande de l'auteur, des renvois *[Fig. 6]*, *[Fig. 7]*, *[Fig. 8]* sous les titres Respiration abdominale, médiane et supérieure. Ancres `<a id="…"></a>` ajoutées en fin des rubriques *Exécution* des exercices (17 ancres, dont `pranayama-1` à `pranayama-7` pour les sept petits exercices), cibles des liens du 21. | « effet réjuvénateur », « une réjuvénation de l'organisme » (41) |
-| 17 | P2 : rubriques techniques (§ 3.4), dont « *Première variante — Exécution* » ; ardha-matsyendrāsana : « le *matsyendrāsana* » → « le *matsyāsana* » (flexions arrière), et « avec la main gauche saisir la cheville gauche » → « passer le bras gauche derrière le dos et, avec la main gauche, saisir la cuisse droite » ; trikonāsana : « fléchir de même le tronc vers la gauche en expirant » ajouté ; bhrū-madhya-drishti : description de la *nāsāgra-drishti* ajoutée (+2 lignes) ; shīrshāsana : la fin du passage devient « Voir, à ce sujet, les effets thérapeutiques du sarvāngāsana, similaires au shīrshāsana que les yogins appellent « roi des āsanas ». » ; *karanī* : « signifie « action », « pratique » ou « ce qui est fait » » ; Shrīmāth, Shrīmad → Shrīmat Kuvalayānanda ; « au chapitre I sur la colonne vertébrale » → « au chapitre II » ; « (cf. *viparītā-karanī*.) » → « (voir *viparīta-karanī*.) » ; « pour le viparītā-karanī » → « pour la viparīta-karanī » ; colon → côlon ; goître → goitre ; au delà → au-delà ; par dessus → par-dessus ; « aux Indes » → « en Inde » ; Occidentaux, Orientaux (noms) ; Lonavla → Lonavala ; « muscles rectaux » → « grands droits (de l'abdomen) » ; « enfants attardés » → « enfants en retard de développement ». P3 : « ### Postures du corps » (au lieu des capitales) ; Moi → MOI.  Ajout, à la demande de l'auteur, du § « 25. Exercices pour élèves avancés » (figures 57 à 65), rédigé d'après les photos ; Shavāsana renuméroté 26. Renvois de figures recalés sur la liste du 22 : § 10 → Fig. 23 en tête et Fig. 24, 25 après la phrase sur le *padmāsana* ; § 11 → 26 à 29 ; § 12 → 30 ; § 13 → 31 ; § 14 → 32, 33 ; § 19 → 39, 40. Renvois ajoutés : § 5 → Fig. 16, 17 ; § 22 → Fig. 49, 50, 51. Ancres `<a id="…"></a>` ajoutées en fin des rubriques *Exécution* des āsanas cités au 21 (24 ancres, dont `vakrasana-2` sur *Seconde variante — Exécution*). | |
-| 18 | P2 : psyché, psychée → miroir ; *Indian crawling* ; « encore qu'il nous faille voir sous des formes musculaires parfaites » → « encore qu'il nous faille alors imaginer des formes musculaires parfaites » ; « Il n'y a pas de poumons » → « Il n'y a pas de muscles » ; « la pose désaxée du boxeur » → « la garde du boxeur » ; titre en `## `. P3 : 14 rubriques sur leur propre ligne (§ 3.4, +28 lignes). Ajout, à la demande de l'auteur, du renvoi *[Fig. 69, p. 233]* avant *Poids et haltères*. | *dhandal*, *bhasky* |
-| 19 | P2 : Sandow → « l'athlète d'origine prussienne Eugène Sandow, vedette des années 1890 » ; « Université de Yale » → « université de Yale » ; « Jnāna-Yoga » → « Jnāna-yoga » ; « qu'un seul mental » → « que le mental » ; mesures de l'expérience Anderson en chiffres (55 kilos, 3 kilos, 3,5 kilos) ; titre en `## `. P3 : Moi → MOI. | |
-| 20 | P2 : « Shrī Rāmana Maharshi » → « Shrī Ramana Maharshi ». P3 : Moi → MOI. Attributions des citations (Bouddha ×2, Pestalozzi, A. Rukmini Devi, Shrī Ramana Maharshi) sans point final et alignées à droite, au format des signatures de 00 et 01 : `<div style="text-align: right; margin-right: 40px">Bouddha</div>`. | Deux espaces de fin de ligne (sauts de ligne markdown) |
-| 21 | P2 : « Ardha-Matsyendrāsana » → « Ardha-matsyendrāsana » ; « āsanas accompagnées » → « accompagnés » ; Sukha-pūrvaka, Uddīyāna, Pashchimottānāsana, Pādahastāsana, Viparīta-karanī ; « N° » → « n° » ; sous-titres « ### Première semaine »… (au lieu de « Première Semaine ») ; souffle « HA » ; « 10 - 20 secondes » → « 10 à 20 secondes » ; « secondes » ajouté en 21ᵉ semaine ; « min. » → « min » ; « Vakrāsana, premier stade ». P3 : Moi → MOI ; semaine 1 : « rétention du souffle, 10 à 20 secondes » → « rétention du souffle — 10 à 20 secondes ». Tableaux d'exercices : signe de répétition « » » remplacé par l'unité qu'il répète (145 « fois », 21 « minutes » pour le *shavāsana*, qui suit la méditation en minutes) ; « min » écrit « minutes » ; renvois de page « (p. 135) » remplacés par un lien vers la rubrique *Exécution* de l'exercice (« Vakrāsana, deuxième stade » → *Seconde variante*) (`[Kumbhaka…](16-XIII-pranayama.txt#kumbhaka)`), deux liens pour « Nauli ou trikonāsana » et variantes ; « Méditation » renvoie au *padmāsana* (p. 154 de l'original). | Répétitions manquantes en 17ᵉ semaine ; « Kapālabhāti 3 » (2ᵉ semaine) ; pages de renvoi incohérentes ; signes « idem » (« 3 » ») |
-| 22 | P2 : table alignée sur les titres corrigés ; format `Padmāsana (pose du lotus)` ; graphies du lexique ; « ## HATHA-YOGA PRATIQUE » en capitales ; IV : « nous ne savons pas respirer » ; entrée 5 : « Sukha-pūrvaka (le prānāyāma confortable) » ; entrée 23 éclatée en trois lignes (Bhrū-madhya-drishti, Nāsāgra-drishti, Mouvements latéraux…), +2 lignes. Liste des illustrations déplacée dans le fichier 23. | |
-| 23 | Fichier créé en séparant la liste des illustrations de la table des matières (22). Figures 52 à 56 retirées (images et légendes), car elles prêtaient à confusion ; figures 57 à 65 (« Exercices pour élèves avancés ») éclatées en une ligne par figure, avec le nom de l'exercice. Noms identifiés d'après les photos, l'original ne les donne pas ; 59 (Bhujapīdāsana) incertaine, 62 d'abord en légende descriptive, puis nommée Bakāsana (choix de l'auteur). Colonne « Page » remplacée par « Référence » : fichier (et section, pour le chapitre XIV) où la figure est appelée, « — » si aucun renvoi. Chaque numéro de figure est un lien vers l'image dans le texte (`[9](17-XIV-asanas.txt#figure-9)`). | « # Liste des illustrations » |
+| 00 | P2 : table alignée sur les titres corrigés ; format `Padmāsana (pose du lotus)` ; graphies du lexique ; « ## HATHA-YOGA PRATIQUE » en capitales ; IV : « nous ne savons pas respirer » ; entrée 5 : « Sukha-pūrvaka (le prānāyāma confortable) » ; entrée 23 éclatée en trois lignes (Bhrū-madhya-drishti, Nāsāgra-drishti, Mouvements latéraux…), +2 lignes. Liste des illustrations déplacée dans le fichier 23. | |
+| 01 | | « si l'on ne dépasse pas le minimum de secondes prescrit » |
+| 02 | P2 : Elizabeth → Elisabeth Haich ; par delà → par-delà. | « Soyez conscient » au singulier ; MOI, SUR-MOI déjà en capitales |
+| 04 | P2 : faquir → fakir. | |
+| 05 | P3 : Moi → MOI (×11). | « est : Yoga. » ; « irradier » transitif ; phrase « L'homme porte en soi les caractères de son être qui envoient du positif… » (claire dans son contexte) |
+| 06 | P2 : Hans Holff → Hans Hoff ; Lonavla → Lonavala ; libellé du laboratoire. P3 : Moi → MOI (×19), Sur-Moi → SUR-MOI. | « connue sous le nom d'Ayurvéda » ; « irradier » transitif |
+| 07 | P2 : Lonavla → Lonavala ; guillemet fermant orphelin supprimé (paragraphe « *L'homme civilisé ne sait pas respirer !* »). P3 : volumes pulmonaires en chiffres (« que 0,5 litre d'air », « encore 1,5 litre », « Un autre volume de 1,5 litre passe », « 3,5 litres », « encore 1,5 litre d'air résiduel », « environ 5 litres ») ; « notre Mère, la Nature » → « notre mère la Nature ». | « Sir Natwarsinhji Sahib Bahadur, Maharaja Rana de Porbandar » ; « l'institut Kaivalyadhama, un laboratoire de recherche scientifique sur le yoga » ; « régénérer toute la race » |
+| 08 | P2 : *ākāśa* → *ākāsha* ; titre en `## ` (« ## V. Qu'est-ce que le « prāna » ? »). P3 : Moi → MOI, Sur-Moi → SUR-MOI. | « médium » (personne hypnotisée) |
+| 09 | P2 : apostrophes droites (328) ; « le *Bhastrika* » → « le *sukha-pūrvaka* » (la description est celle d'une respiration alternée) ; « aflachi » → « affaibli » ; Lonavla → Lonavala ; libellé du laboratoire. P3 : Moi → MOI. | Formulations des consignes de la respiration complète (« nous respirons ; en ce faisant », « encore au moins autant qu'on ne l'avait fait ») |
+| 10 | P2 : « le Hatha-yogin Pradipika » → « la *Hatha Yoga Pradīpikā* » ; « John E. Kennedy » → « John Kennedy » ; « le prince hawaïen » → « le champion hawaïen » ; « canaque » → « un surfeur de la plage de Waikiki » ; « Dans l'après-midi, peu après le coucher du soleil » → « En fin de journée, peu après le coucher du soleil » ; règle de natation clarifiée (« nous ne devrions jamais nager plus d'une demi-heure à la fois et, les jours où nous nageons, nous devrions supprimer les exercices de respiration que nous faisons chez nous ») ; titre en `## `. | *Hatha Yoga Pradīpikā* ; « quelques semaines » / « plusieurs mois » à Madras ; poids en lettres (récit) |
+| 11 | P2 : « races primitives » → « peuples primitifs » ; citrons « amers » → « acides » ; titre en `## `. P3 : Moi → MOI. | « régime varié » puis « régime mixte » ; « fruits à noyau » |
+| 12 | P2 : « Dans le premier chapitre » → « Dans le chapitre II » ; noms des chakras et texte alternatif de l'image ; Kundalinī / kundalinī selon le sens (« l'énergie que nous appelons kundalinī », « libère la kundalinī », « le siège de la kundalinī ») ; *nādī* ; « le Dieu Vishnou » → « le dieu Vishnou » ; « Rāja yoga » → « Rāja-yoga » ; « Hatha yoguiques » → « hatha-yoguiques » ; *chela* ; titre en `## `. P3 : Moi → MOI, Sur-Moi → SUR-MOI ; double espace. | « Sahasrāra : c'est Vishnou » ; intitulés des chakras en gras capitales sans diacritiques |
+| 13 | | « ## HATHA-YOGA PRATIQUE » en capitales |
+| 14 | P2 : titre → « X. Le pouvoir constructeur de la conscience » ; *viparīta-karanī* ; côlon ; « gel » → « gelures » ; titre en `## `. P3 : Moi → MOI (×13). | |
+| 15 | P2 : macrons (sarvāngāsana, shīrshāsana, uddīyāna, pādahastāsana, pashchimottānāsana) ; « le nauli » → « la nauli » ; *simha-mudrā* ; « la pituite » → « l'hypophyse » ; « acide carbonique » → « gaz carbonique » ; *uddīyāna*, *nauli*, *jihvā-bandha* appelés « exercices » (« dans les exercices *uddīyāna* et *nauli* », « parmi les exercices les plus difficiles », « Les exercices suivants conviennent… ») ; titre en `## `. Ajout, à la demande de l'auteur, du renvoi *[Fig. 1, 2, 3, 4]* sous le titre. | |
+| 16 | P2 : macrons (sarvāngāsana, shīrshāsana, uddīyāna-bandha, viparīta-karanī). P3 : « ### Le secret de la longévité » (au lieu des capitales). | |
+| 17 | P2 : rubriques techniques (§ 3.4) ; « Sukha Purvak » → « Sukha-pūrvaka » ; kapālabhāti au masculin ; « commençants » → « débutants » ; « etc… » → « etc. » ; « médium » (doigt) → « médius ». P3 : « ### Exercices respiratoires », « ### 1. Respiration yoguique complète » (au lieu des capitales). Ajout, à la demande de l'auteur, des renvois *[Fig. 6]*, *[Fig. 7]*, *[Fig. 8]* sous les titres Respiration abdominale, médiane et supérieure. Ancres `<a id="…"></a>` ajoutées en fin des rubriques *Exécution* des exercices (17 ancres, dont `pranayama-1` à `pranayama-7` pour les sept petits exercices), cibles des liens du 22. | « effet réjuvénateur », « une réjuvénation de l'organisme » (41) |
+| 18 | P2 : rubriques techniques (§ 3.4), dont « *Première variante — Exécution* » ; ardha-matsyendrāsana : « le *matsyendrāsana* » → « le *matsyāsana* » (flexions arrière), et « avec la main gauche saisir la cheville gauche » → « passer le bras gauche derrière le dos et, avec la main gauche, saisir la cuisse droite » ; trikonāsana : « fléchir de même le tronc vers la gauche en expirant » ajouté ; bhrū-madhya-drishti : description de la *nāsāgra-drishti* ajoutée (+2 lignes) ; shīrshāsana : la fin du passage devient « Voir, à ce sujet, les effets thérapeutiques du sarvāngāsana, similaires au shīrshāsana que les yogins appellent « roi des āsanas ». » ; *karanī* : « signifie « action », « pratique » ou « ce qui est fait » » ; Shrīmāth, Shrīmad → Shrīmat Kuvalayānanda ; « au chapitre I sur la colonne vertébrale » → « au chapitre II » ; « (cf. *viparītā-karanī*.) » → « (voir *viparīta-karanī*.) » ; « pour le viparītā-karanī » → « pour la viparīta-karanī » ; colon → côlon ; goître → goitre ; au delà → au-delà ; par dessus → par-dessus ; « aux Indes » → « en Inde » ; Occidentaux, Orientaux (noms) ; Lonavla → Lonavala ; « muscles rectaux » → « grands droits (de l'abdomen) » ; « enfants attardés » → « enfants en retard de développement ». P3 : « ### Postures du corps » (au lieu des capitales) ; Moi → MOI.  Ajout, à la demande de l'auteur, du § « 25. Exercices pour élèves avancés » (figures 57 à 65), rédigé d'après les photos ; Shavāsana renuméroté 26. Renvois de figures recalés sur la liste des illustrations (aujourd'hui 23) : § 10 → Fig. 23 en tête et Fig. 24, 25 après la phrase sur le *padmāsana* ; § 11 → 26 à 29 ; § 12 → 30 ; § 13 → 31 ; § 14 → 32, 33 ; § 19 → 39, 40. Renvois ajoutés : § 5 → Fig. 16, 17 ; § 22 → Fig. 49, 50, 51. Ancres `<a id="…"></a>` ajoutées en fin des rubriques *Exécution* des āsanas cités au 22 (24 ancres, dont `vakrasana-2` sur *Seconde variante — Exécution*). | |
+| 19 | P2 : psyché, psychée → miroir ; *Indian crawling* ; « encore qu'il nous faille voir sous des formes musculaires parfaites » → « encore qu'il nous faille alors imaginer des formes musculaires parfaites » ; « Il n'y a pas de poumons » → « Il n'y a pas de muscles » ; « la pose désaxée du boxeur » → « la garde du boxeur » ; titre en `## `. P3 : 14 rubriques sur leur propre ligne (§ 3.4, +28 lignes). Ajout, à la demande de l'auteur, du renvoi *[Fig. 69, p. 233]* avant *Poids et haltères*. | *dhandal*, *bhasky* |
+| 20 | P2 : Sandow → « l'athlète d'origine prussienne Eugène Sandow, vedette des années 1890 » ; « Université de Yale » → « université de Yale » ; « Jnāna-Yoga » → « Jnāna-yoga » ; « qu'un seul mental » → « que le mental » ; mesures de l'expérience Anderson en chiffres (55 kilos, 3 kilos, 3,5 kilos) ; titre en `## `. P3 : Moi → MOI. | |
+| 21 | P2 : « Shrī Rāmana Maharshi » → « Shrī Ramana Maharshi ». P3 : Moi → MOI. Attributions des citations (Bouddha ×2, Pestalozzi, A. Rukmini Devi, Shrī Ramana Maharshi) sans point final et alignées à droite, au format des signatures de 01 et 02 : `<div style="text-align: right; margin-right: 40px">Bouddha</div>`. | Deux espaces de fin de ligne (sauts de ligne markdown) |
+| 22 | P2 : « Ardha-Matsyendrāsana » → « Ardha-matsyendrāsana » ; « āsanas accompagnées » → « accompagnés » ; Sukha-pūrvaka, Uddīyāna, Pashchimottānāsana, Pādahastāsana, Viparīta-karanī ; « N° » → « n° » ; sous-titres « ### Première semaine »… (au lieu de « Première Semaine ») ; souffle « HA » ; « 10 - 20 secondes » → « 10 à 20 secondes » ; « secondes » ajouté en 21ᵉ semaine ; « min. » → « min » ; « Vakrāsana, premier stade ». P3 : Moi → MOI ; semaine 1 : « rétention du souffle, 10 à 20 secondes » → « rétention du souffle — 10 à 20 secondes ». Tableaux d'exercices : signe de répétition « » » remplacé par l'unité qu'il répète (145 « fois », 21 « minutes » pour le *shavāsana*, qui suit la méditation en minutes) ; « min » écrit « minutes » ; renvois de page « (p. 135) » remplacés par un lien vers la rubrique *Exécution* de l'exercice (« Vakrāsana, deuxième stade » → *Seconde variante*) (`[Kumbhaka…](17-XIII-pranayama.txt#kumbhaka)`), deux liens pour « Nauli ou trikonāsana » et variantes ; « Méditation » renvoie au *padmāsana* (p. 154 de l'original). | Répétitions manquantes en 17ᵉ semaine ; « Kapālabhāti 3 » (2ᵉ semaine) ; pages de renvoi incohérentes ; signes « idem » (« 3 » ») |
+| 23 | Fichier créé en séparant la liste des illustrations de la table des matières (00). Figures 52 à 56 retirées (images et légendes), car elles prêtaient à confusion ; figures 57 à 65 (« Exercices pour élèves avancés ») éclatées en une ligne par figure, avec le nom de l'exercice. Noms identifiés d'après les photos, l'original ne les donne pas ; 59 (Bhujapīdāsana) incertaine, 62 d'abord en légende descriptive, puis nommée Bakāsana (choix de l'auteur). Colonne « Page » remplacée par « Référence » : fichier (et section, pour le chapitre XIV) où la figure est appelée, « — » si aucun renvoi. Chaque numéro de figure est un lien vers l'image dans le texte (`[9](18-XIV-asanas.txt#figure-9)`). | « # Liste des illustrations » |
 | Tous | P3 : ponctuation sortie des italiques (94 cas, § 1). | |
 
 ---
@@ -366,20 +366,20 @@ Corrections non triviales appliquées (P2 = passe 2, P3 = passe 3) et formes lai
 
 Ils ont été signalés à l'auteur, qui a choisi de ne pas les corriger. Aucun point ne reste ouvert.
 
-- **04** : l'étoile à six pointes « dans toutes les religions ».
-- **05** : les « 6 000 ans » de connaissance des microbes ; le café noir administré au malade.
-- **06** : les volumes d'air « jusqu'à deux fois et demie [… dix, vingt fois] la capacité des poumons ».
-- **08** : la tuberculose définie comme un manque de vitalité ; la masturbation « dangereuse » menant à la tuberculose ; l'oxydation de la nourriture « avant » la digestion ; « ni asthmatiques ni sclérotiques ».
-- **09** : la thyroïde qui règle le poids ; la natation qui fait maigrir ou grossir selon les cas.
-- **10** : le froid et le chaud qui « préparent » au cancer ; l'ail meilleur préventif du cancer ; la grippe réservée à ceux qui mangent trop ; la citation attribuée à Épicure.
-- **11** : le courant électrique dans la colonne vertébrale ; la « catalepsie ».
-- **13** : le cyanure qui traverse « intact » le tube digestif ; le lièvre et la girafe (vision lamarckienne) ; les bacilles qui « triomphent » des pieds froids.
-- **14** : la guérison des varices par les āsanas ; les 84 000 postures montrées par le dieu Shiva.
-- **16** : la guérison de cardiopathies « incurables », de l'asthme, des maladies chroniques ; la thyroïde guérie par la respiration ; les pieds plats à l'origine de l'hypertension.
-- **17** : la terre qui émet des courants négatifs ; le *sarvāngāsana* qui guérit varices et diabète ; la thyroïde « organe du sens du temps » ; les facultés occultes ; les conseils sur le soleil ; les plages d'« Europe centrale » ; « l'apanage de nos futurs enfants ».
-- **18** : la conscience qui transforme la structure osseuse ; le « cœur d'athlète ».
-- **19** : les expériences d'Anderson ; Sandow et Anderson « premiers » à appliquer le système indien.
-- **20** : la position cosmique de la terre avant minuit ; les rayonnements terrestres absorbés par les pieds ; le lavage du nez au bicarbonate ; le brossage à la branche de chêne.
+- **05** : l'étoile à six pointes « dans toutes les religions ».
+- **06** : les « 6 000 ans » de connaissance des microbes ; le café noir administré au malade.
+- **07** : les volumes d'air « jusqu'à deux fois et demie [… dix, vingt fois] la capacité des poumons ».
+- **09** : la tuberculose définie comme un manque de vitalité ; la masturbation « dangereuse » menant à la tuberculose ; l'oxydation de la nourriture « avant » la digestion ; « ni asthmatiques ni sclérotiques ».
+- **10** : la thyroïde qui règle le poids ; la natation qui fait maigrir ou grossir selon les cas.
+- **11** : le froid et le chaud qui « préparent » au cancer ; l'ail meilleur préventif du cancer ; la grippe réservée à ceux qui mangent trop ; la citation attribuée à Épicure.
+- **12** : le courant électrique dans la colonne vertébrale ; la « catalepsie ».
+- **14** : le cyanure qui traverse « intact » le tube digestif ; le lièvre et la girafe (vision lamarckienne) ; les bacilles qui « triomphent » des pieds froids.
+- **15** : la guérison des varices par les āsanas ; les 84 000 postures montrées par le dieu Shiva.
+- **17** : la guérison de cardiopathies « incurables », de l'asthme, des maladies chroniques ; la thyroïde guérie par la respiration ; les pieds plats à l'origine de l'hypertension.
+- **18** : la terre qui émet des courants négatifs ; le *sarvāngāsana* qui guérit varices et diabète ; la thyroïde « organe du sens du temps » ; les facultés occultes ; les conseils sur le soleil ; les plages d'« Europe centrale » ; « l'apanage de nos futurs enfants ».
+- **19** : la conscience qui transforme la structure osseuse ; le « cœur d'athlète ».
+- **20** : les expériences d'Anderson ; Sandow et Anderson « premiers » à appliquer le système indien.
+- **21** : la position cosmique de la terre avant minuit ; les rayonnements terrestres absorbés par les pieds ; le lavage du nez au bicarbonate ; le brossage à la branche de chêne.
 
 ---
 
@@ -401,7 +401,7 @@ Ne passer `--final-newline` que si le fichier se termine déjà par un saut de l
 - Corriger directement dans `chapters/`, puis passer le script.
 - Contrôler chaque fichier :
   - `git diff --word-diff=plain FICHIER` : aucune suppression involontaire ;
-  - nombre de lignes inchangé, sauf exceptions attendues (16 et 17 : rubriques ; 17 : +2 ; 18 : +28 ; 22 : +2). Comparer à l'état courant, pas à l'original.
+  - nombre de lignes inchangé, sauf exceptions attendues (17 et 18 : rubriques ; 18 : +2 ; 19 : +28 ; 00 : +2). Comparer à l'état courant, pas à l'original.
 - Livrer à l'auteur :
   - un journal des changements non triviaux (tableau Ancien / Nouveau / Raison) et un résumé chiffré par catégorie et par fichier ;
   - les questions numérotées pour tout ce qui n'est pas sûr.
@@ -410,7 +410,7 @@ Ne passer `--final-newline` que si le fichier se termine déjà par un saut de l
 
 ### 8.3 Avancement
 
-- **Passe 2** (correction fichier par fichier, lots 1 à 8 : 00–02, 03–05, 06–08, 09–11, 12–14, 15–17, 18–20, 21–22) : terminée. Le fichier 23 a été créé ensuite à partir du 22.
+- **Passe 2** (correction fichier par fichier, lots 1 à 8 : 01–03, 04–06, 07–09, 10–12, 13–15, 16–18, 19–21, 22 et 00, dans la numérotation actuelle) : terminée. Le fichier 23 a été créé ensuite à partir de la table des matières (00), puis la table des matières est passée en tête (00) et les autres fichiers ont été décalés d'un rang.
 - **Passe 3** (vérification transversale : variantes du lexique, typographie, structure markdown, nombres, concordance avec la table des matières, majuscules, genres) : terminée.
-- **Placement des images** : terminé. Les 69 images de `images/figures` sont insérées une fois chacune, à l'emplacement des anciens renvois *[Fig. …]* (11, 14, 16, 17, 18) ; chemin de l'image du chapitre IX corrigé.
+- **Placement des images** : terminé. Les 69 images de `images/figures` sont insérées une fois chacune, à l'emplacement des anciens renvois *[Fig. …]* (12, 15, 17, 18, 19) ; chemin de l'image du chapitre IX corrigé.
 - Étape suivante : aucune prévue.
