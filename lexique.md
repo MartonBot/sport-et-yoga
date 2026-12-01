@@ -29,6 +29,10 @@ Numérotation des fichiers : 00 Préface · 01 Avant-propos · 02 Première part
 | Vocabulaire d'époque (07) | « médium » (personne hypnotisée) est gardé. |
 | Consignes techniques (08) | Les formulations des consignes de la respiration complète restent celles de l'auteur (« nous respirons ; en ce faisant », « encore au moins autant qu'on ne l'avait fait »). |
 | « la race » (06) | « régénérer toute la race » est gardé (voix de l'auteur). |
+| Niveaux de titres | Titres de chapitre en `## ` (« ## IX. … ») ; titres de partie en `# ` (« # PREMIÈRE PARTIE »). Dans les chapitres, les sous-titres descendent d'un niveau : `## ` → `### `, `### ` → `#### ` (appliqué en 15–17 ; à appliquer aux chapitres 18 à 21). |
+| Nombres dans les mesures | Les mesures d'expérience ou chiffrées (poids, forces) s'écrivent en chiffres (19 : « 55 kilos », « 3,5 kilos ») ; les poids racontés dans un récit ou un dialogue (09) restent en lettres. À vérifier en passe 3. |
+| « races primitives » (10) | → « peuples primitifs ». |
+| « canaque » (09) | → « surfeur » (« un surfeur de la plage de Waikiki »). |
 
 ---
 
@@ -155,7 +159,7 @@ Même traitement pour *Exécution*, *Effet psychique*, *Description* et *Variant
 | Romain | Termes génériques ou entrés en français : yoga, yogin, āsana, prānāyāma, prāna, chakra, gourou, ashram, fakir, brahmane, karma, rishi, Hatha-yoga. Romain aussi dans les titres, les tableaux, la table des matières et les légendes. |
 | Majuscules | Minuscule dans le texte courant (« le *padmāsana* »). Majuscule initiale en début de titre, de cellule de tableau ou de ligne de table des matières. Second élément d'un composé toujours en minuscule (*Ardha-matsyendrāsana*). Majuscule aux noms propres : divinités, chakras, personnes, lieux. |
 | Pluriel | -s à la française : āsanas, chakras, yogins, mudrās, prānāyāmas. |
-| Genre | Masculin : āsana, prānāyāma, bandha, chakra, kumbhaka, kapālabhāti, yoga-mudrā, uddīyāna. Féminin : nauli, bhastrikā, viparīta-karanī, nādī, kundalinī, *Hatha-yoga-pradīpikā*. |
+| Genre | Masculin : āsana, prānāyāma, bandha, chakra, kumbhaka, kapālabhāti, yoga-mudrā, simha-mudrā, uddīyāna. Féminin : nauli, bhastrikā, viparīta-karanī, nādī, kundalinī, *Hatha-yoga-pradīpikā*. |
 | Sanskrit + traduction | Titres et table des matières : `Padmāsana (pose du lotus)`, avec la traduction en minuscules. Dans le texte courant, le sanskrit seul, comme l'auteur, sans ajouter de traduction là où il n'y en a pas. |
 
 ---
@@ -281,8 +285,8 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 | Vishnou (« le dieu Vishnou ») | « le Dieu Vishnou » 11 |
 | Bouddha, Allah, Dieu, Jésus-Christ, Salomon, Adam, Éden, Paradis, le Seigneur | |
 | Homme-Dieu | |
-| Moi | MOI (08, 13 et partout) |
-| Sur-Moi | SUR-MOI (07), Sur-moi |
+| MOI | Moi (partout ou approprie) |
+| SUR-MOI | SUR-MOI (07), Sur-moi |
 
 ### 5.8 Textes et ouvrages
 
@@ -330,7 +334,7 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 
 | Fichier | Correction | État |
 |---|---|---|
-| 00–08 | Lots 1 à 3 corrigés. | ✅ |
+| 00–22 | Lots 1 à 8 corrigés (passe 2 terminée). | ✅ |
 | 06 | Remplacer « grâce à l'aide financière de Sir Natawarsinhaji Bahadur, Maharaja, et de Rana Sahib de Porbandar » par « grâce à l'aide financière de Sir Natwarsinhji, maharaja Rana Sahib de Porbandar » (une seule personne). | ✅ |
 | 06 | Lonavla → Lonavala ; laboratoire (§ 5.10). | ✅ |
 | 06 | Guillemet fermant orphelin (fin du paragraphe « *L'homme civilisé ne sait pas respirer !* ») supprimé. | ✅ |
@@ -338,27 +342,39 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
 | 07 | *ākāśa* → *ākāsha*. | ✅ |
 | 07 | Titre : ajout de la marque `## ` manquante (« ## V. Qu'est-ce que le « prāna » ? »). | ✅ |
 | 08 | Apostrophes droites (328) ; « le *Bhastrika* » → « le *sukha-pūrvaka* » (confirmé, § 7.1). « aflachi » → « affaibli ». | ✅ |
-| 09 | « le Hatha-yogin Pradipika » → « la *Hatha-yoga-pradīpikā* » ; « John E. Kennedy » → « John Kennedy » ; « le prince hawaïen Kahanamoku » → « le champion hawaïen Kahanamoku ». | ⏳ |
-| 11 | « Dans le premier chapitre » → « Dans le chapitre II » ; noms des chakras et texte alternatif de l'image (§ 5.5) ; Kundalinī / kundalinī selon le sens ; *nādī* ; « le Dieu Vishnou » → « le dieu Vishnou » ; « Rāja yoga » → « Rāja-yoga » ; « Hatha yoguiques » → « hatha-yoguiques » ; *chela*. On garde « Sahasrāra : c'est Vishnou ». | ⏳ |
-| 12 | Titre en capitales gardé : « ## HATHA-YOGA PRATIQUE ». | ⏳ |
-| 13 | Titre → « X. Le pouvoir constructeur de la conscience » ; *viparīta-karanī* ; côlon. | ⏳ |
-| 14 | Macrons (sarvāngāsana, shīrshāsana, uddīyāna, pādahastāsana, pashchimottānāsana) ; « le nauli » → « la nauli » ; *simha-mudrā* ; une apostrophe droite. | ⏳ |
-| 15 | Macrons (sarvāngāsana, shīrshāsana, uddīyāna-bandha, viparīta-karanī). | ⏳ |
-| 16 | Rubriques techniques (§ 3.4) ; « Sukha Purvak » → « Sukha-pūrvaka » ; kapālabhāti au masculin ; « commençants » → « débutants » ; « etc… » → « etc. » ; *réjuvénation* et *réjuvénateur* → *rajeunissement*, *rajeunissant*. | ⏳ |
-| 17 | Rubriques techniques (§ 3.4). | ⏳ |
-| 17 | Effet thérapeutique de l'ardha-matsyendrāsana : dans la liste des flexions arrière, « le *matsyendrāsana* » → « le *matsyāsana* ». | ⏳ |
-| 17 | Shīrshāsana : la fin du passage appelle le *sarvāngāsana* « roi des āsanas ». Dans la tradition, le roi est le *shīrshāsana* et le sarvāngāsana la reine. **Correction décidée, forme à confirmer** (§ 7). | ⏳ |
-| 17 | « Shrīmāth Kuvalayānanda » et « Shrīmad Kuvalayānanda » → « Shrīmat Kuvalayānanda ». | ⏳ |
-| 17 | « au chapitre I sur la colonne vertébrale » → « au chapitre II ». | ⏳ |
-| 17 | « (cf. *viparītā-karanī*.) » → « (voir *viparīta-karanī*.) » ; « pour le viparītā-karanī » → « pour la viparīta-karanī » ; colon → côlon ; goître → goitre ; au delà → au-delà ; par dessus → par-dessus ; « aux Indes » → « en Inde » ; occidentaux / orientaux → Occidentaux / Orientaux (noms) ; Lonavla → Lonavala. | ⏳ |
+| 09 | « le Hatha-yogin Pradipika » → « la *Hatha-yoga-pradīpikā* » ; « John E. Kennedy » → « John Kennedy » ; « le prince hawaïen Kahanamoku » → « le champion hawaïen Kahanamoku ». | ✅ |
+| 09 | « Dans l'après-midi, peu après le coucher du soleil » → « En fin de journée, peu après le coucher du soleil ». Règle de natation clarifiée : « nous ne devrions jamais nager plus d'une demi-heure à la fois et, les jours où nous nageons, nous devrions supprimer les exercices de respiration que nous faisons chez nous ». Titre en `## `. | ✅ |
+| 09 | Laissés tels quels : « quelques semaines » / « plusieurs mois » à Madras (John Kennedy). | — |
+| 10 | « races primitives » → « peuples primitifs » ; citrons « amers » → « acides » ; titre en `## `. Laissés tels quels : « régime varié » puis « régime mixte » ; « fruits à noyau ». | ✅ |
+| 11 | « Dans le premier chapitre » → « Dans le chapitre II » ; noms des chakras et texte alternatif de l'image (§ 5.5) ; Kundalinī / kundalinī selon le sens ; *nādī* ; « le Dieu Vishnou » → « le dieu Vishnou » ; « Rāja yoga » → « Rāja-yoga » ; « Hatha yoguiques » → « hatha-yoguiques » ; *chela*. On garde « Sahasrāra : c'est Vishnou ». | ✅ |
+| 11 | Kundalinī en majuscule pour la déesse et sa « montée » personnifiée ; kundalinī en minuscule pour l'énergie (« l'énergie que nous appelons kundalinī », « libère la kundalinī », « le siège de la kundalinī »). Titre en `## `. | ✅ |
+| 12 | Titre en capitales gardé : « ## HATHA-YOGA PRATIQUE ». Aucun changement. | ✅ |
+| 13 | Titre → « X. Le pouvoir constructeur de la conscience » ; *viparīta-karanī* ; côlon. Titre en `## `. « gel » → « gelures ». | ✅ |
+| 14 | Macrons (sarvāngāsana, shīrshāsana, uddīyāna, pādahastāsana, pashchimottānāsana) ; « le nauli » → « la nauli » ; *simha-mudrā* ; une apostrophe droite. | ✅ |
+| 14 | Titre en `## `. « la pituite » → « l'hypophyse ». *uddīyāna*, *nauli* et *jihvā-bandha* ne sont pas appelés āsanas : « dans les exercices *uddīyāna* et *nauli* », « parmi les exercices les plus difficiles », « Les exercices suivants conviennent… » (thyroïde). « acide carbonique » → « gaz carbonique ». | ✅ |
+| 15 | Macrons (sarvāngāsana, shīrshāsana, uddīyāna-bandha, viparīta-karanī). | ✅ |
+| 16 | Rubriques techniques (§ 3.4) ; « Sukha Purvak » → « Sukha-pūrvaka » ; kapālabhāti au masculin ; « commençants » → « débutants » ; « etc… » → « etc. » ; *réjuvénation* et *réjuvénateur* → *rajeunissement*, *rajeunissant*. | ✅ |
+| 17 | Rubriques techniques (§ 3.4). | ✅ |
+| 17 | Effet thérapeutique de l'ardha-matsyendrāsana : dans la liste des flexions arrière, « le *matsyendrāsana* » → « le *matsyāsana* ». | ✅ |
+| 17 | Shīrshāsana : la fin du passage appelle le *sarvāngāsana* « roi des āsanas ». Dans la tradition, le roi est le *shīrshāsana* et le sarvāngāsana la reine. **Correction décidée, forme à confirmer** (§ 7). | ✅ |
+| 17 | « Shrīmāth Kuvalayānanda » et « Shrīmad Kuvalayānanda » → « Shrīmat Kuvalayānanda ». | ✅ |
+| 17 | « au chapitre I sur la colonne vertébrale » → « au chapitre II ». | ✅ |
+| 17 | « (cf. *viparītā-karanī*.) » → « (voir *viparīta-karanī*.) » ; « pour le viparītā-karanī » → « pour la viparīta-karanī » ; colon → côlon ; goître → goitre ; au delà → au-delà ; par dessus → par-dessus ; « aux Indes » → « en Inde » ; occidentaux / orientaux → Occidentaux / Orientaux (noms) ; Lonavla → Lonavala. | ✅ |
+| 17 | « muscles rectaux » / « muscle rectal » → « grands droits (de l'abdomen) » ; *rectus abdominis* gardé en latin. « enfants attardés » → « enfants en retard de développement ». Rubriques composées : « *Première variante — Exécution* ». *uddīyāna* et *nauli* appelés « exercices ». | ✅ |
+| 17 | Ardha-matsyendrāsana : « avec la main gauche saisir la cheville gauche » → « passer le bras gauche derrière le dos et, avec la main gauche, saisir la cuisse droite ». Trikonāsana : flexion à gauche ajoutée (« fléchir de même le tronc vers la gauche en expirant »). Bhrū-madhya-drishti : description de la *nāsāgra-drishti* ajoutée (2 lignes de plus). | ✅ |
+| 16 | « médium » (doigt) → « médius ». | ✅ |
 | 17 | Renvois de figures décalés par rapport à la liste (22) : **ne pas corriger**, ils seront traités au placement des images. | — |
-| 18 | psyché, psychée → miroir ; *Indian crawling* ; *dhandal* et *bhasky* inchangés. | ⏳ |
-| 19 | Sandow, « l'athlète allemand, la vedette de 1880 » : **à nuancer** (né en 1867, prussien, célèbre dans les années 1890). Formulation proposée : « l'athlète d'origine prussienne Eugène Sandow, vedette des années 1890 ». | ⏳ |
-| 19 | « Université de Yale » → « université de Yale » ; « Jnāna-Yoga » → « Jnāna-yoga ». | ⏳ |
-| 20 | « Shrī Rāmana Maharshi » → « Shrī Ramana Maharshi ». | ⏳ |
-| 21 | « Ardha-Matsyendrāsana » → « Ardha-matsyendrāsana » ; « āsanas accompagnées » → « accompagnés » ; Sukha-pūrvaka ; Uddīyāna ; Pashchimottānāsana ; Pādahastāsana ; Viparīta-karanī ; « N° » → « n° » ; « Première Semaine » → « Première semaine » (et suivants) ; souffle « HA ». | ⏳ |
+| 18 | psyché, psychée → miroir ; *Indian crawling* ; *dhandal* et *bhasky* inchangés. | ✅ |
+| 19 | Sandow, « l'athlète allemand, la vedette de 1880 » : **à nuancer** (né en 1867, prussien, célèbre dans les années 1890). Formulation proposée : « l'athlète d'origine prussienne Eugène Sandow, vedette des années 1890 ». | ✅ |
+| 19 | « Université de Yale » → « université de Yale » ; « Jnāna-Yoga » → « Jnāna-yoga ». | ✅ |
+| 20 | « Shrī Rāmana Maharshi » → « Shrī Ramana Maharshi ». | ✅ |
+| 18 | « encore qu'il nous faille voir sous des formes musculaires parfaites » → « encore qu'il nous faille alors imaginer des formes musculaires parfaites » ; « Il n'y a pas de poumons » → « Il n'y a pas de muscles » ; « la pose désaxée du boxeur » → « la garde du boxeur ». Titre en `## `. | ✅ |
+| 19 | « qu'un seul mental » → « que le mental » ; mesures de l'expérience Anderson en chiffres (55 kilos, 3 kilos, 3,5 kilos). Titre en `## `. | ✅ |
+| 21 | « Ardha-Matsyendrāsana » → « Ardha-matsyendrāsana » ; « āsanas accompagnées » → « accompagnés » ; Sukha-pūrvaka ; Uddīyāna ; Pashchimottānāsana ; Pādahastāsana ; Viparīta-karanī ; « N° » → « n° » ; « Première Semaine » → « Première semaine » (et suivants) ; souffle « HA ». | ✅ |
 | 21 | Ne pas corriger : le nombre de répétitions manquant en 17e semaine, le « Kapālabhāti 3 » de la 2e semaine et les pages de renvoi incohérentes. | — |
-| 22 | Aligner la table des matières sur les titres corrigés (majuscule au premier mot, pas de point final) ; format `Padmāsana (pose du lotus)` ; graphies du lexique ; légendes « a. ? » des figures 53 et 55 laissées telles quelles. | ⏳ |
+| 22 | Aligner la table des matières sur les titres corrigés (majuscule au premier mot, pas de point final) ; format `Padmāsana (pose du lotus)` ; graphies du lexique ; légendes « a. ? » des figures 53 et 55 laissées telles quelles. | ✅ |
+| 21 | Sous-titres « ### Première semaine » … ; « 10 - 20 secondes » → « 10 à 20 secondes » ; « secondes » ajouté en 21ᵉ semaine ; « min. » → « min » ; « Vakrāsana, premier stade ». | ✅ |
+| 22 | « ## HATHA-YOGA PRATIQUE » en capitales (comme le 12) ; IV : « nous ne savons pas respirer » (aligné sur le chapitre) ; entrée 5 : « Sukha-pūrvaka (le prānāyāma confortable) » ; entrée 23 éclatée en trois lignes (Bhrū-madhya-drishti, Nāsāgra-drishti, Mouvements latéraux…), d'où 2 lignes de plus. | ✅ |
 
 ---
 
@@ -376,6 +392,17 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
    - 06 : les volumes d'air « jusqu'à deux fois et demie [… vingt fois] la capacité des poumons » ;
    - 08 : la tuberculose définie comme un manque de vitalité ; la masturbation « dangereuse » menant à la tuberculose ; l'oxydation de la nourriture « avant » la digestion ; « ni asthmatiques ni sclérotiques » ;
    - 17 : *karanī* traduit par « effet ». Corrige par : signifie « action », « pratique » ou « ce qui est fait ».
+   - 09 : la thyroïde qui règle le poids ; la natation qui fait maigrir ou grossir selon les cas ;
+   - 10 : le froid et le chaud qui « préparent » au cancer ; l'ail meilleur préventif du cancer ; la grippe réservée à ceux qui mangent trop ; la citation attribuée à Épicure ;
+   - 11 : le courant électrique dans la colonne vertébrale ; la « catalepsie ».
+   - 13 : le cyanure qui traverse « intact » le tube digestif ; le lièvre et la girafe (vision lamarckienne) ; les bacilles qui « triomphent » des pieds froids ;
+   - 14 : la guérison des varices par les āsanas ; les 84 000 postures montrées par le dieu Shiva.
+   - 16 : guérison de cardiopathies « incurables », de l'asthme, des maladies chroniques ; thyroïde guérie par la respiration ; pieds plats à l'origine de l'hypertension ;
+   - 17 : la terre qui émet des courants négatifs ; le *sarvāngāsana* qui guérit varices et diabète ; la thyroïde « organe du sens du temps » ; les facultés occultes ; les conseils sur le soleil ; les plages d'« Europe centrale » ; « l'apanage de nos futurs enfants ».
+   - 18 : la conscience qui transforme la structure osseuse ; le « cœur d'athlète » ;
+   - 19 : les expériences d'Anderson ; Sandow et Anderson « premiers » à appliquer le système indien ;
+   - 20 : la position cosmique de la terre avant minuit ; les rayonnements terrestres absorbés par les pieds ; le lavage du nez au bicarbonate ; le brossage à la branche de chêne.
+7. **Sous-titres des chapitres 13 à 21** : décidé (lot 6) : descendre d'un niveau (`## ` → `### `, `### ` → `#### `). Voir § 1.
 
 ---
 
@@ -386,7 +413,7 @@ Colonne « Variantes » : formes à rechercher et à remplacer (fichiers concern
   - `git diff --word-diff=plain FICHIER`, pour vérifier qu'aucune suppression n'est involontaire ;
   - le nombre de lignes doit être inchangé, sauf pour les rubriques techniques (§ 3.4).
 - **Avancement** :
-  - lots 1 (00–02), 2 (03–05) et 3 (06–08) corrigés ;
-  - prochain lot : **09, 10, 11** ;
-  - lots suivants : 12–14, 15–17, 18–20, 21–22 ;
+  - lots 1 (00–02), 2 (03–05), 3 (06–08), 4 (09–11), 5 (12–14), 6 (15–17), 7 (18–20) et 8 (21–22) corrigés ;
+  - prochaine étape : **passe 3** ;
+  - lots suivants : aucun ;
   - puis passe 3 : vérification transversale de tout le corpus (variantes résiduelles du lexique, typographie, structure markdown).
