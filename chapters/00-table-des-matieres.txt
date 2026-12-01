@@ -1,67 +1,68 @@
 # TABLE DES MATIÈRES
  
-- Préface de Jean Herbert
-- Avant-propos de l’auteur
-- PREMIÈRE PARTIE
-  - I. L’histoire véridique d’un enfant souffreteux
-  - II. Qu’est-ce que le Hatha-yoga ?
-  - III. Toute maladie a des causes mentales
-  - IV. Notre erreur la plus grave : nous ne savons pas respirer !
-  - V. Qu’est-ce que le « prāna » ?
-  - VI. La respiration complète
-  - VII. Moyen d’obtenir une respiration parfaitement réglée : la natation
-  - VIII. L’appétit chez le « civilisé »
-  - IX. Kundalinī et les sept chakras
-- DEUXIÈME PARTIE — HATHA-YOGA PRATIQUE
-  - X. Le pouvoir constructeur de la conscience
-  - XI. Effets thérapeutiques des anciens āsanas
-  - XII. Prānāyāma et āsanas — Le secret de la longévité
-  - XIII. Prānāyāma — Exercices respiratoires
-    - Respiration abdominale
-    - Respiration médiane
-    - Respiration supérieure
-    - 1\. Respiration yoguique complète
-    - 2\. Kumbhaka
-    - 3\. Ujjāyī
-    - 4\. Kapālabhāti
-    - 5\. Sukha-pūrvaka (le prānāyāma confortable)
-    - 6\. Bhastrikā
-    - 7\. Le souffle qui nettoie
-    - 8\. La respiration qui renforce les nerfs
-    - 9\. Le souffle « HA » exécuté debout
-    - 10\. Le souffle « HA » exécuté couché
-    - 11\. Sept petits exercices de prānāyāma
-  - XIV. Āsanas — Postures du corps
-    - 1\. Padmāsana (pose du lotus)
-    - 2\. Siddhāsana (pose de méditation)
-    - 3\. Yoga-mudrā
-    - 4\. Supta-vajrāsana
-    - 5\. Ardha-matsyendrāsana
-    - 6\. Vakrāsanas I et II (posture tordue)
-    - 7\. Matsyāsana (pose du poisson)
-    - 8\. Pashchimottānāsana
-    - 9\. Pādahastāsana (pose de la cigogne)
-    - 10\. Uddīyāna-bandha (retrait de l’abdomen)
-    - 11\. Nauli
-    - 12\. Trikonāsana (pose triangulaire)
-    - 13\. Bhujangāsana (pose du cobra)
-    - 14\. Ardha-bhujangāsana
-    - 15\. Shalabhāsana (pose de la sauterelle)
-    - 16\. Ardha-shalabhāsana
-    - 17\. Dhanurāsana (pose de l’arc)
-    - 18\. Mayūrāsana (pose du paon)
-    - 19\. Sarvāngāsana (pose du corps tout entier)
-    - 20\. Viparīta-karanī
-    - 21\. Shīrshāsana
-    - 22\. Halāsana
-    - 23\. Exercices des yeux
-      - Bhrū-madhya-drishti (concentration entre les sourcils)
-      - Nāsāgra-drishti (concentration sur le bout du nez)
-      - Mouvements latéraux et rotatoires du globe de l’œil
-    - 24\. Simhāsana (pose du lion)
-    - 25\. Exercices pour élèves avancés
-    - 26\. Shavāsana (pose du cadavre)
-  - XV. Les miracles de la gymnastique au ralenti
-  - XVI. Nécessité absolue de l’élément mental
-  - XVII. Conseils aux débutants
-  - XVIII. Programme d’exercices pratiques
+- [Préface de Jean Herbert](01-preface.txt)
+- [Avant-propos de l’auteur](02-avant-propos-de-l-auteur.txt)
+- [PREMIÈRE PARTIE](03-premiere-partie.txt)
+  - [I. L’histoire véridique d’un enfant souffreteux](04-I-l-histoire-veridique-d-un-enfant-souffreteux.txt)
+  - [II. Qu’est-ce que le Hatha-yoga ?](05-II-qu-est-ce-que-le-hatha-yoga.txt)
+  - [III. Toute maladie a des causes mentales](06-III-toute-maladie-a-des-causes-mentales.txt)
+  - [IV. Notre erreur la plus grave : nous ne savons pas respirer !](07-IV-notre-erreur-la-plus-grave-nous-ne-savons-pas-respirer.txt)
+  - [V. Qu’est-ce que le « prāna » ?](08-V-qu-est-ce-que-le-prana.txt)
+  - [VI. La respiration complète](09-VI-la-respiration-complete.txt)
+  - [VII. Moyen d’obtenir une respiration parfaitement réglée : la natation](10-VII-moyen-d-obtenir-une-respiration-parfaitement-reglee-la-natation.txt)
+  - [VIII. L’appétit chez le « civilisé »](11-VIII-l-appetit-chez-le-civilise.txt)
+  - [IX. Kundalinī et les sept chakras](12-IX-kundalini-et-les-sept-chakras.txt)
+- [DEUXIÈME PARTIE — HATHA-YOGA PRATIQUE](13-deuxieme-partie-hatha-yoga-pratique.txt)
+  - [X. Le pouvoir constructeur de la conscience](14-X-le-pouvoir-constructeur-de-la-conscience.txt)
+  - [XI. Effets thérapeutiques des anciens āsanas](15-XI-effets-therapeutiques-des-anciens-asanas.txt)
+  - [XII. Prānāyāma et āsanas — Le secret de la longévité](16-XII-pranayama-et-asanas.txt)
+  - [XIII. Prānāyāma — Exercices respiratoires](17-XIII-pranayama.txt)
+    - [Respiration abdominale](17-XIII-pranayama.txt#section-respiration-abdominale)
+    - [Respiration médiane](17-XIII-pranayama.txt#section-respiration-mediane)
+    - [Respiration supérieure](17-XIII-pranayama.txt#section-respiration-superieure)
+    - [1. Respiration yoguique complète](17-XIII-pranayama.txt#section-respiration-yoguique-complete)
+    - [2. Kumbhaka](17-XIII-pranayama.txt#section-kumbhaka)
+    - [3. Ujjāyī](17-XIII-pranayama.txt#section-ujjayi)
+    - [4. Kapālabhāti](17-XIII-pranayama.txt#section-kapalabhati)
+    - [5. Sukha-pūrvaka (le prānāyāma confortable)](17-XIII-pranayama.txt#section-sukha-purvaka)
+    - [6. Bhastrikā](17-XIII-pranayama.txt#section-bhastrika)
+    - [7. Le souffle qui nettoie](17-XIII-pranayama.txt#section-le-souffle-qui-nettoie)
+    - [8. La respiration qui renforce les nerfs](17-XIII-pranayama.txt#section-la-respiration-qui-renforce-les-nerfs)
+    - [9. Le souffle « HA » exécuté debout](17-XIII-pranayama.txt#section-le-souffle-ha-execute-debout)
+    - [10. Le souffle « HA » exécuté couché](17-XIII-pranayama.txt#section-le-souffle-ha-execute-couche)
+    - [11. Sept petits exercices de prānāyāma](17-XIII-pranayama.txt#section-sept-petits-exercices-de-pranayama)
+  - [XIV. Āsanas — Postures du corps](18-XIV-asanas.txt)
+    - [1. Padmāsana (pose du lotus)](18-XIV-asanas.txt#section-padmasana)
+    - [2. Siddhāsana (pose de méditation)](18-XIV-asanas.txt#section-siddhasana)
+    - [3. Yoga-mudrā](18-XIV-asanas.txt#section-yoga-mudra)
+    - [4. Supta-vajrāsana](18-XIV-asanas.txt#section-supta-vajrasana)
+    - [5. Ardha-matsyendrāsana](18-XIV-asanas.txt#section-ardha-matsyendrasana)
+    - [6. Vakrāsanas I et II (posture tordue)](18-XIV-asanas.txt#section-vakrasanas-i-et-ii)
+    - [7. Matsyāsana (pose du poisson)](18-XIV-asanas.txt#section-matsyasana)
+    - [8. Pashchimottānāsana](18-XIV-asanas.txt#section-pashchimottanasana)
+    - [9. Pādahastāsana (pose de la cigogne)](18-XIV-asanas.txt#section-padahastasana)
+    - [10. Uddīyāna-bandha (retrait de l’abdomen)](18-XIV-asanas.txt#section-uddiyana-bandha)
+    - [11. Nauli](18-XIV-asanas.txt#section-nauli)
+    - [12. Trikonāsana (pose triangulaire)](18-XIV-asanas.txt#section-trikonasana)
+    - [13. Bhujangāsana (pose du cobra)](18-XIV-asanas.txt#section-bhujangasana)
+    - [14. Ardha-bhujangāsana](18-XIV-asanas.txt#section-ardha-bhujangasana)
+    - [15. Shalabhāsana (pose de la sauterelle)](18-XIV-asanas.txt#section-shalabhasana)
+    - [16. Ardha-shalabhāsana](18-XIV-asanas.txt#section-ardha-shalabhasana)
+    - [17. Dhanurāsana (pose de l’arc)](18-XIV-asanas.txt#section-dhanurasana)
+    - [18. Mayūrāsana (pose du paon)](18-XIV-asanas.txt#section-mayurasana)
+    - [19. Sarvāngāsana (pose du corps tout entier)](18-XIV-asanas.txt#section-sarvangasana)
+    - [20. Viparīta-karanī](18-XIV-asanas.txt#section-viparita-karani)
+    - [21. Shīrshāsana](18-XIV-asanas.txt#section-shirshasana)
+    - [22. Halāsana](18-XIV-asanas.txt#section-halasana)
+    - [23. Exercices des yeux](18-XIV-asanas.txt#section-exercices-des-yeux)
+      - [Bhrū-madhya-drishti (concentration entre les sourcils)](18-XIV-asanas.txt#section-bhru-madhya-drishti)
+      - [Nāsāgra-drishti (concentration sur le bout du nez)](18-XIV-asanas.txt#section-nasagra-drishti)
+      - [Mouvements latéraux et rotatoires du globe de l’œil](18-XIV-asanas.txt#section-mouvements-lateraux-et-rotatoires-du-globe-de-l-oeil)
+    - [24. Simhāsana (pose du lion)](18-XIV-asanas.txt#section-simhasana)
+    - [25. Exercices pour élèves avancés](18-XIV-asanas.txt#section-exercices-pour-eleves-avances)
+    - [26. Shavāsana (pose du cadavre)](18-XIV-asanas.txt#section-shavasana)
+  - [XV. Les miracles de la gymnastique au ralenti](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt)
+  - [XVI. Nécessité absolue de l’élément mental](20-XVI-necessite-absolue-de-l-element-mental.txt)
+  - [XVII. Conseils aux débutants](21-XVII-conseils-aux-debutants.txt)
+  - [XVIII. Programme d’exercices pratiques](22-XVIII-programme-d-exercices-pratiques.txt)
+- [Liste des illustrations](23-liste-des-illustrations.txt)

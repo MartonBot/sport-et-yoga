@@ -5,7 +5,7 @@ La condition préalable la plus importante pour diriger sa respiration est d’�
 
 La base des exercices respiratoires est la respiration yoguique complète, qui comporte trois parties : les respirations abdominale, médiane et supérieure.
 
-### Respiration abdominale
+### Respiration abdominale <a id="section-respiration-abdominale"></a>
 
 *Description*
 
@@ -19,7 +19,7 @@ Se pratique debout, assis ou couché. Notre conscience est dirigée vers la rég
 
 Magnifique détente pour le cœur. Réduit l’hypertension artérielle, stimule la digestion, règle l’activité des intestins, donne un splendide massage interne à tous les organes abdominaux.
 
-### Respiration médiane
+### Respiration médiane <a id="section-respiration-mediane"></a>
 
 *Description*
 
@@ -33,7 +33,7 @@ Se pratique debout, assis ou couché. Notre conscience est dirigée vers les cô
 
 Diminue la pression sur le cœur, rafraîchit la circulation sanguine vers le foie, la rate, l’estomac, la vésicule biliaire et les reins.
 
-### Respiration supérieure
+### Respiration supérieure <a id="section-respiration-superieure"></a>
 
 *Description*
 
@@ -47,7 +47,7 @@ Se pratique debout, assis ou couché. Notre conscience est dirigée vers le somm
 
 Renforce les ganglions lymphatiques hilaires des poumons, aère complètement le sommet des poumons.
 
-### Respiration yoguique complète
+### Respiration yoguique complète <a id="section-respiration-yoguique-complete"></a>
 
 Sur les effets thérapeutiques de la respiration yoguique complète, on pourrait écrire des volumes. Par son action sur les poumons et sur la circulation du sang, elle emplit tout le corps d’oxygène et de prāna. Il serait oiseux d’énumérer tous les organes, du cerveau jusqu’aux orteils, qui en sont renforcés, rajeunis et tonifiés, et d’expliquer en détail comment et pourquoi cela s’opère. Il n’est pas une seule partie du corps, si petite soit-elle, qui ne tire profit de cette respiration. Ses effets salutaires atteignent même notre mental, en ce sens que tout notre être s’emplit d’une force nouvelle. L’esprit y puise paix, assurance et confiance en soi. La respiration yoguique débarrasse le sang de ses impuretés, accroît notre force de résistance, stimule le métabolisme et a un effet réjuvénateur particulièrement marqué sur les glandes endocrines. Il en résulte une réjuvénation de l’organisme tout entier. Il arrive souvent dans les écoles yoguiques que des élèves, qui ne sont pas parmi les plus jeunes, signalent avec joie, au bout d’un mois ou deux de pratique, la disparition de symptômes tels que la pyorrhée, des débuts d’hypermétropie, etc., qu’ils avaient considérés comme des signes de vieillissement et qu’ils n’avaient pas mentionnés auparavant parce qu’ils n’attendaient à cet égard aucune amélioration.
 
@@ -75,7 +75,7 @@ Nous éprouvons un grand sentiment de paix. Cet exercice aère complètement les
 
 L’apaisement du système nerveux influe sur notre état mental. Nous sommes emplis d’un sentiment de paix, de calme et de sécurité.
 
-### 2. Kumbhaka
+### 2. Kumbhaka <a id="section-kumbhaka"></a>
 
 *Exécution* <a id="kumbhaka"></a>
 
@@ -89,7 +89,7 @@ Se pratique debout, assis ou couché. La conscience est concentrée sur le cœur
 
 Développe le pouvoir de volonté et de décision.
 
-### 3. Ujjāyī
+### 3. Ujjāyī <a id="section-ujjayi"></a>
 
 *Exécution* <a id="ujjayi"></a>
 
@@ -103,7 +103,7 @@ Grâce à l’induction d’un fort courant positif, les glandes endocrines reç
 
 Augmente la vivacité d’esprit.
 
-### 4. Kapālabhāti
+### 4. Kapālabhāti <a id="section-kapalabhati"></a>
 
 *Exécution* <a id="kapalabhati"></a>
 
@@ -121,7 +121,7 @@ Développe la faculté de concentration.
 
 *Kapālabhāti par chaque narine séparément.* Appuyer sur le centre du front l’index de la main droite et fermer la narine gauche avec le médius de la même main ; dans cette position, pratiquer un *kapālabhāti* en chassant l’air par la narine droite. L’inspiration se fait toujours par les deux narines simultanément. Puis, en fermant la narine droite avec le pouce, faire un *kapālabhāti* par la narine gauche. Le *kapālabhāti*, ainsi pratiqué alternativement par l’une et l’autre narine, a d’excellents effets quand les deux passages du nez ne sont pas également propres.
 
-### 5. Sukha-pūrvaka (le prānāyāma confortable)
+### 5. Sukha-pūrvaka (le prānāyāma confortable) <a id="section-sukha-purvaka"></a>
 
 
 
@@ -137,7 +137,7 @@ Les courants positif et négatif sont mis en puissant équilibre. Cet exercice d
 
 Extraordinairement fort. Les facultés mentales et notre vivacité en sont beaucoup accrues. C’est dans le yoga mental (Rāja-yoga) un des exercices les plus importants ; il facilite l’obtention des états d’extase.
 
-### 6. Bhastrikā
+### 6. Bhastrikā <a id="section-bhastrika"></a>
 
 *Bhastrikā* signifie « soufflet », et les mouvements des poumons sont comparés à un soufflet de forge.
 
@@ -151,7 +151,7 @@ La *bhastrikā* est un exercice très puissant avec lequel il ne faut pas exagé
 
 Certains de ces exercices doivent être modifiés pour les Européens qui s’exercent au yoga.
 
-### 7. Le souffle qui nettoie
+### 7. Le souffle qui nettoie <a id="section-le-souffle-qui-nettoie"></a>
 
 *Exécution* <a id="souffle-qui-nettoie"></a>
 
@@ -165,7 +165,7 @@ Chasse les toxines qui sont dans le sang, guérit les maladies chroniques, renfo
 
 Accroît la confiance, triomphe de l’hypocondrie.
 
-### 8. La respiration qui renforce les nerfs
+### 8. La respiration qui renforce les nerfs <a id="section-la-respiration-qui-renforce-les-nerfs"></a>
 
 *Exécution* <a id="respiration-qui-renforce-les-nerfs"></a>
 
@@ -179,7 +179,7 @@ Accroît la force de résistance du système nerveux. Bon remède contre les tre
 
 Nous donne de l’assurance dans nos rapports avec autrui et développe nos facultés mentales. Nous nous sentons capables d’engager n’importe quelle bataille.
 
-### 9. Le souffle « HA » exécuté debout
+### 9. Le souffle « HA » exécuté debout <a id="section-le-souffle-ha-execute-debout"></a>
 
 *Exécution* <a id="souffle-ha-debout"></a>
 
@@ -193,7 +193,7 @@ Rafraîchit la circulation du sang, nettoie complètement les voies respiratoire
 
 On se sent propre. Lorsqu’on est dans un milieu sordide, l’ambiance malpropre s’attache à nous et provoque chez nous, quand nous en sommes sortis, un état de dépression et une sorte de nausée mentale. Dans ce cas, le souffle « HA » élimine effectivement les toxines mentales et chasse rapidement le sentiment de dépression. *Pour les policiers, les détectives, les médecins spécialistes des maladies mentales, et tous ceux dont le métier les met en contact avec des gens déséquilibrés ou de basse moralité, cet exercice est une véritable bénédiction, car il protège leur santé mentale et leur permet de résister aux influences extérieures.*
 
-### 10. Le souffle « HA » exécuté couché
+### 10. Le souffle « HA » exécuté couché <a id="section-le-souffle-ha-execute-couche"></a>
 
 *Exécution* <a id="souffle-ha-couche"></a>
 
@@ -203,7 +203,7 @@ Couché à plat sur le dos, inspirer comme dans la respiration yoguique complèt
 
 Le même que pour le souffle « HA » exécuté debout.
 
-### 11. Sept petits exercices de prānāyāma
+### 11. Sept petits exercices de prānāyāma <a id="section-sept-petits-exercices-de-pranayama"></a>
 
 #### I
 
