@@ -82,10 +82,9 @@
 |---|---|---|
 | 1, 2, 3, 4 | Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an | 129 |
 | 5 | La kundalinī et les sept chakras | 111 |
-| 6, 7, 8 | La respiration yoguique complète | 135 |
-| | Respiration abdominale, premier stade, 6 | 130 |
-| | Respiration médiane, deuxième stade, 7 | 130 |
-| | Respiration supérieure, troisième stade, 8 | 130 |
+| 6 | Respiration abdominale, premier stade, 6 | 130 |
+| 7 | Respiration médiane, deuxième stade, 7 | 130 |
+| 8 | Respiration supérieure, troisième stade, 8 | 130 |
 | 9 | Padmāsana | 147 |
 | 10 | Padmāsana, variante | 147 |
 | 11 | Yoga-mudrā | 148 |
@@ -130,10 +129,10 @@
 | 50 | Halāsana, deuxième stade | 210 |
 | 51 | Halāsana, troisième stade | 210 |
 | 52 | Poses appropriées et non appropriées | 211 |
-| 53 | a. ? | 212 |
-| 54 | b. Fig. 53, continuation | 212 |
-| 55 | a. ? | 213 |
-| 56 | b. Fig. 55, continuation | 213 |
+| 53 | Utthita-hasta-pādāngushthāsana | 212 |
+| 54 | Utthita-hasta-pādāngushthāsana, continuation | 212 |
+| 55 | Uttānāsana | 213 |
+| 56 | Uttānāsana, continuation | 213 |
 | 57, 58 | Exercices pour élèves avancés | 213 |
 | 59, 60, 61, 62 | Exercices pour élèves avancés | 214 |
 | 63, 64 | Exercices pour élèves avancés | 231 |
