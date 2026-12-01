@@ -94,29 +94,29 @@
 | 14 | Supta-vajrāsana | `17-XIV-asanas.txt` (4. Supta-vajrāsana) |
 | 15 | Supta-vajrāsana, variante | `17-XIV-asanas.txt` (4. Supta-vajrāsana) |
 | 16 | Ardha-matsyendrāsana | `17-XIV-asanas.txt` (5. Ardha-matsyendrāsana) |
-| 17 | Ardha-matsyendrāsana, deuxième stade | — |
+| 17 | Ardha-matsyendrāsana, deuxième stade | `17-XIV-asanas.txt` (5. Ardha-matsyendrāsana) |
 | 18 | Vakrāsana | `17-XIV-asanas.txt` (6. Vakrāsanas I et II (posture tordue)) |
 | 19 | Vakrāsana, deuxième stade | `17-XIV-asanas.txt` (6. Vakrāsanas I et II (posture tordue)) |
 | 20 | Matsyāsana | `17-XIV-asanas.txt` (7. Matsyāsana (pose du poisson)) |
 | 21 | Pashchimottānāsana | `17-XIV-asanas.txt` (8. Pashchimottānāsana) |
 | 22 | Pādahastāsana | `17-XIV-asanas.txt` (9. Pādahastāsana (pose de la cigogne)) |
-| 23 | Uddīyāna-bandha | — |
+| 23 | Uddīyāna-bandha | `17-XIV-asanas.txt` (10. Uddīyāna-bandha (retrait de l’abdomen)) |
 | 24 | Uddīyāna-bandha, assis | `17-XIV-asanas.txt` (10. Uddīyāna-bandha (retrait de l’abdomen)) |
 | 25 | Uddīyāna-bandha, assis | `17-XIV-asanas.txt` (10. Uddīyāna-bandha (retrait de l’abdomen)) |
-| 26 | Nauli | `17-XIV-asanas.txt` (10. Uddīyāna-bandha (retrait de l’abdomen)) |
+| 26 | Nauli | `17-XIV-asanas.txt` (11. Nauli) |
 | 27 | Nauli | `17-XIV-asanas.txt` (11. Nauli) |
 | 28 | Dakshina-nauli | `17-XIV-asanas.txt` (11. Nauli) |
 | 29 | Vāma-nauli | `17-XIV-asanas.txt` (11. Nauli) |
-| 30 | Trikonāsana | — |
-| 31 | Bhujangāsana | `17-XIV-asanas.txt` (12. Trikonāsana (pose triangulaire)) |
-| 32 | Ardha-bhujangāsana | `17-XIV-asanas.txt` (13. Bhujangāsana (pose du cobra)) |
+| 30 | Trikonāsana | `17-XIV-asanas.txt` (12. Trikonāsana (pose triangulaire)) |
+| 31 | Bhujangāsana | `17-XIV-asanas.txt` (13. Bhujangāsana (pose du cobra)) |
+| 32 | Ardha-bhujangāsana | `17-XIV-asanas.txt` (14. Ardha-bhujangāsana) |
 | 33 | Ardha-bhujangāsana, variante | `17-XIV-asanas.txt` (14. Ardha-bhujangāsana) |
-| 34 | Shalabhāsana | `17-XIV-asanas.txt` (14. Ardha-bhujangāsana) ; `17-XIV-asanas.txt` (15. Shalabhāsana (pose de la sauterelle)) |
+| 34 | Shalabhāsana | `17-XIV-asanas.txt` (15. Shalabhāsana (pose de la sauterelle)) |
 | 35 | Ardha-shalabhāsana | `17-XIV-asanas.txt` (16. Ardha-shalabhāsana) |
 | 36 | Dhanurāsana | `17-XIV-asanas.txt` (17. Dhanurāsana (pose de l’arc)) |
 | 37 | Mayūrāsana | `17-XIV-asanas.txt` (18. Mayūrāsana (pose du paon)) |
 | 38 | Mayūrāsana | `17-XIV-asanas.txt` (18. Mayūrāsana (pose du paon)) |
-| 39 | Sarvāngāsana | — |
+| 39 | Sarvāngāsana | `17-XIV-asanas.txt` (19. Sarvāngāsana (pose du corps tout entier)) |
 | 40 | Sarvāngāsana | `17-XIV-asanas.txt` (19. Sarvāngāsana (pose du corps tout entier)) |
 | 41 | Viparīta-karanī | `17-XIV-asanas.txt` (20. Viparīta-karanī) |
 | 42 | Shīrshāsana | `17-XIV-asanas.txt` (21. Shīrshāsana) |
@@ -127,8 +127,8 @@
 | 47 | Shīrshāsana, variante | `17-XIV-asanas.txt` (21. Shīrshāsana) |
 | 48 | Shīrshāsana, variante II | `17-XIV-asanas.txt` (21. Shīrshāsana) |
 | 49 | Halāsana, premier stade | `17-XIV-asanas.txt` (22. Halāsana) |
-| 50 | Halāsana, deuxième stade | — |
-| 51 | Halāsana, troisième stade | — |
+| 50 | Halāsana, deuxième stade | `17-XIV-asanas.txt` (22. Halāsana) |
+| 51 | Halāsana, troisième stade | `17-XIV-asanas.txt` (22. Halāsana) |
 | 57 | Eka-hasta-bhujāsana, préparation | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
 | 58 | Eka-hasta-bhujāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
 | 59 | Bhujapīdāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
@@ -141,7 +141,7 @@
 | 66 | Shavāsana | `17-XIV-asanas.txt` (26. Shavāsana (pose du cadavre)) |
 | 67 | Lancement du javelot | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
 | 68 | Tir à l’arc | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
-| 69 | Poids et haltères | — |
+| 69 | Poids et haltères | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
 | 70 | Course | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
 | 71 | Se hisser à la force des bras | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
 | 72 | Puiser de l’eau | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
