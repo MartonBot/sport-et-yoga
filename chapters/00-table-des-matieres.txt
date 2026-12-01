@@ -1,78 +1,67 @@
 # TABLE DES MATIÈRES
  
-| | Pages |
-|---|---|
-| Préface de Jean Herbert | 7 |
-| Avant-propos de l’auteur | 9 |
- 
-# PREMIÈRE PARTIE
- 
-| | Pages |
-|---|---|
-| I. L’histoire véridique d’un enfant souffreteux | 13 |
-| II. Qu’est-ce que le Hatha-yoga ? | 18 |
-| III. Toute maladie a des causes mentales | 28 |
-| IV. Notre erreur la plus grave : nous ne savons pas respirer ! | 52 |
-| V. Qu’est-ce que le « prāna » ? | 58 |
-| VI. La respiration complète | 64 |
-| VII. Moyen d’obtenir une respiration parfaitement réglée : la natation | 81 |
-| VIII. L’appétit chez le « civilisé » | 93 |
-| IX. Kundalinī et les sept chakras | 108 |
- 
-# DEUXIÈME PARTIE
- 
-## HATHA-YOGA PRATIQUE
- 
-| | Pages |
-|---|---|
-| X. Le pouvoir constructeur de la conscience | 113 |
-| XI. Effets thérapeutiques des anciens āsanas | 121 |
-| XII. Prānāyāma et āsanas — Le secret de la longévité | 131 |
-| XIII. Prānāyāma — Exercices respiratoires | 134 |
-| Respiration abdominale | 134 |
-| Respiration médiane | 135 |
-| Respiration supérieure | 135 |
-| 1. Respiration yoguique complète | 135 |
-| 2. Kumbhaka | 139 |
-| 3. Ujjāyī | 140 |
-| 4. Kapālabhāti | 141 |
-| 5. Sukha-pūrvaka (le prānāyāma confortable) | 142 |
-| 6. Bhastrikā | 143 |
-| 7. Le souffle qui nettoie | 144 |
-| 8. La respiration qui renforce les nerfs | 144 |
-| 9. Le souffle « HA » exécuté debout | 145 |
-| 10. Le souffle « HA » exécuté couché | 146 |
-| 11. Sept petits exercices de prānāyāma | 146, 151, 152 |
-| XIV. Āsanas — Postures du corps | 154 |
-| 1. Padmāsana (pose du lotus) | 154 |
-| 2. Siddhāsana (pose de méditation) | 155 |
-| 3. Yoga-mudrā | 155 |
-| 4. Supta-vajrāsana | 156 |
-| 5. Ardha-matsyendrāsana | 157 |
-| 6. Vakrāsanas I et II (posture tordue) | 158 |
-| 7. Matsyāsana (pose du poisson) | 159 |
-| 8. Pashchimottānāsana | 160 |
-| 9. Pādahastāsana (pose de la cigogne) | 161 |
-| 10. Uddīyāna-bandha (retrait de l’abdomen) | 161 |
-| 11. Nauli | 162 |
-| 12. Trikonāsana (pose triangulaire) | 164 |
-| 13. Bhujangāsana (pose du cobra) | 165 |
-| 14. Ardha-bhujangāsana | 166 |
-| 15. Shalabhāsana (pose de la sauterelle) | 171 |
-| 16. Ardha-shalabhāsana | 172 |
-| 17. Dhanurāsana (pose de l’arc) | 172 |
-| 18. Mayūrāsana (pose du paon) | 173 |
-| 19. Sarvāngāsana (pose du corps tout entier) | 174 |
-| 20. Viparīta-karanī | 179 |
-| 21. Shīrshāsana | 180 |
-| 22. Halāsana | 186 |
-| 23. Bhrū-madhya-drishti (concentration entre les sourcils) | 192 |
-| Nāsāgra-drishti (concentration sur le bout du nez) | 192 |
-| Mouvements latéraux et rotatoires du globe de l’œil | 192 |
-| 24. Simhāsana (pose du lion) | 193 |
-| 25. Exercices pour élèves avancés | — |
-| 26. Shavāsana (pose du cadavre) | 194 |
-| XV. Les miracles de la gymnastique au ralenti | 205 |
-| XVI. Nécessité absolue de l’élément mental | 222 |
-| XVII. Conseils aux débutants | 228 |
-| XVIII. Programme d’exercices pratiques | 241 |
+- Préface de Jean Herbert
+- Avant-propos de l’auteur
+- PREMIÈRE PARTIE
+  - I. L’histoire véridique d’un enfant souffreteux
+  - II. Qu’est-ce que le Hatha-yoga ?
+  - III. Toute maladie a des causes mentales
+  - IV. Notre erreur la plus grave : nous ne savons pas respirer !
+  - V. Qu’est-ce que le « prāna » ?
+  - VI. La respiration complète
+  - VII. Moyen d’obtenir une respiration parfaitement réglée : la natation
+  - VIII. L’appétit chez le « civilisé »
+  - IX. Kundalinī et les sept chakras
+- DEUXIÈME PARTIE — HATHA-YOGA PRATIQUE
+  - X. Le pouvoir constructeur de la conscience
+  - XI. Effets thérapeutiques des anciens āsanas
+  - XII. Prānāyāma et āsanas — Le secret de la longévité
+  - XIII. Prānāyāma — Exercices respiratoires
+    - Respiration abdominale
+    - Respiration médiane
+    - Respiration supérieure
+    - 1\. Respiration yoguique complète
+    - 2\. Kumbhaka
+    - 3\. Ujjāyī
+    - 4\. Kapālabhāti
+    - 5\. Sukha-pūrvaka (le prānāyāma confortable)
+    - 6\. Bhastrikā
+    - 7\. Le souffle qui nettoie
+    - 8\. La respiration qui renforce les nerfs
+    - 9\. Le souffle « HA » exécuté debout
+    - 10\. Le souffle « HA » exécuté couché
+    - 11\. Sept petits exercices de prānāyāma
+  - XIV. Āsanas — Postures du corps
+    - 1\. Padmāsana (pose du lotus)
+    - 2\. Siddhāsana (pose de méditation)
+    - 3\. Yoga-mudrā
+    - 4\. Supta-vajrāsana
+    - 5\. Ardha-matsyendrāsana
+    - 6\. Vakrāsanas I et II (posture tordue)
+    - 7\. Matsyāsana (pose du poisson)
+    - 8\. Pashchimottānāsana
+    - 9\. Pādahastāsana (pose de la cigogne)
+    - 10\. Uddīyāna-bandha (retrait de l’abdomen)
+    - 11\. Nauli
+    - 12\. Trikonāsana (pose triangulaire)
+    - 13\. Bhujangāsana (pose du cobra)
+    - 14\. Ardha-bhujangāsana
+    - 15\. Shalabhāsana (pose de la sauterelle)
+    - 16\. Ardha-shalabhāsana
+    - 17\. Dhanurāsana (pose de l’arc)
+    - 18\. Mayūrāsana (pose du paon)
+    - 19\. Sarvāngāsana (pose du corps tout entier)
+    - 20\. Viparīta-karanī
+    - 21\. Shīrshāsana
+    - 22\. Halāsana
+    - 23\. Exercices des yeux
+      - Bhrū-madhya-drishti (concentration entre les sourcils)
+      - Nāsāgra-drishti (concentration sur le bout du nez)
+      - Mouvements latéraux et rotatoires du globe de l’œil
+    - 24\. Simhāsana (pose du lion)
+    - 25\. Exercices pour élèves avancés
+    - 26\. Shavāsana (pose du cadavre)
+  - XV. Les miracles de la gymnastique au ralenti
+  - XVI. Nécessité absolue de l’élément mental
+  - XVII. Conseils aux débutants
+  - XVIII. Programme d’exercices pratiques

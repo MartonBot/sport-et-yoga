@@ -335,7 +335,7 @@ Corrections non triviales appliquées (P2 = passe 2, P3 = passe 3) et formes lai
 
 | Fichier | Corrections appliquées | Laissé tel quel |
 |---|---|---|
-| 00 | P2 : table alignée sur les titres corrigés ; format `Padmāsana (pose du lotus)` ; graphies du lexique ; « ## HATHA-YOGA PRATIQUE » en capitales ; IV : « nous ne savons pas respirer » ; entrée 5 : « Sukha-pūrvaka (le prānāyāma confortable) » ; entrée 23 éclatée en trois lignes (Bhrū-madhya-drishti, Nāsāgra-drishti, Mouvements latéraux…), +2 lignes. Liste des illustrations déplacée dans le fichier 23. | |
+| 00 | P2 : table alignée sur les titres corrigés ; format `Padmāsana (pose du lotus)` ; graphies du lexique ; « ## HATHA-YOGA PRATIQUE » en capitales ; IV : « nous ne savons pas respirer » ; entrée 5 : « Sukha-pūrvaka (le prānāyāma confortable) » ; entrée 23 éclatée en trois lignes (Bhrū-madhya-drishti, Nāsāgra-drishti, Mouvements latéraux…), +2 lignes. Liste des illustrations déplacée dans le fichier 23. Tableaux remplacés par une liste imbriquée (parties, chapitres, sections ; numéros de section échappés, `1\. Respiration yoguique complète`) ; colonne des pages supprimée ; « # PREMIÈRE PARTIE », « # DEUXIÈME PARTIE » et « ## HATHA-YOGA PRATIQUE » deviennent des entrées de premier niveau (« DEUXIÈME PARTIE — HATHA-YOGA PRATIQUE ») ; entrée 23 renommée « Exercices des yeux » comme dans le 18, avec ses trois sous-entrées. | |
 | 01 | | « si l'on ne dépasse pas le minimum de secondes prescrit » |
 | 02 | P2 : Elizabeth → Elisabeth Haich ; par delà → par-delà. | « Soyez conscient » au singulier ; MOI, SUR-MOI déjà en capitales |
 | 04 | P2 : faquir → fakir. | |
