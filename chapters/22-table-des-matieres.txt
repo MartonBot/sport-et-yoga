@@ -81,11 +81,11 @@
  
 | Figure | Légende | Référence |
 |---|---|---|
-| 1, 2, 3, 4 | Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an | — |
+| 1, 2, 3, 4 | Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an | `14-XI-effets-therapeutiques-des-anciens-asanas.txt` |
 | 5 | La kundalinī et les sept chakras | `11-IX-kundalini-et-les-sept-chakras.txt` |
-| 6 | Respiration abdominale, premier stade, 6 | — |
-| 7 | Respiration médiane, deuxième stade, 7 | — |
-| 8 | Respiration supérieure, troisième stade, 8 | — |
+| 6 | Respiration abdominale, premier stade, 6 | `16-XIII-pranayama.txt` (Respiration abdominale) |
+| 7 | Respiration médiane, deuxième stade, 7 | `16-XIII-pranayama.txt` (Respiration médiane) |
+| 8 | Respiration supérieure, troisième stade, 8 | `16-XIII-pranayama.txt` (Respiration supérieure) |
 | 9 | Padmāsana | `17-XIV-asanas.txt` (1. Padmāsana (pose du lotus)) |
 | 10 | Padmāsana, variante | `17-XIV-asanas.txt` (1. Padmāsana (pose du lotus)) |
 | 11 | Yoga-mudrā | `17-XIV-asanas.txt` (3. Yoga-mudrā) |
