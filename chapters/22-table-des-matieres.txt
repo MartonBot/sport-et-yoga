@@ -70,7 +70,8 @@
 | Nāsāgra-drishti (concentration sur le bout du nez) | 192 |
 | Mouvements latéraux et rotatoires du globe de l’œil | 192 |
 | 24. Simhāsana (pose du lion) | 193 |
-| 25. Shavāsana (pose du cadavre) | 194 |
+| 25. Exercices pour élèves avancés | — |
+| 26. Shavāsana (pose du cadavre) | 194 |
 | XV. Les miracles de la gymnastique au ralenti | 205 |
 | XVI. Nécessité absolue de l’élément mental | 222 |
 | XVII. Conseils aux débutants | 228 |
@@ -128,16 +129,16 @@
 | 49 | Halāsana, premier stade | `17-XIV-asanas.txt` (22. Halāsana) |
 | 50 | Halāsana, deuxième stade | — |
 | 51 | Halāsana, troisième stade | — |
-| 57 | Eka-hasta-bhujāsana, préparation | — |
-| 58 | Eka-hasta-bhujāsana | — |
-| 59 | Bhujapīdāsana | — |
-| 60 | Nāvāsana | — |
-| 61 | Bhekāsana | — |
-| 62 | Préparation à l’équilibre sur les mains | — |
-| 63 | Kukkutāsana | — |
-| 64 | Pādāngushthāsana | — |
-| 65 | Vrikshāsana | — |
-| 66 | Shavāsana | `17-XIV-asanas.txt` (25. Shavāsana (pose du cadavre)) |
+| 57 | Eka-hasta-bhujāsana, préparation | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
+| 58 | Eka-hasta-bhujāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
+| 59 | Bhujapīdāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
+| 60 | Nāvāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
+| 61 | Bhekāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
+| 62 | Préparation à l’équilibre sur les mains | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
+| 63 | Kukkutāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
+| 64 | Pādāngushthāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
+| 65 | Vrikshāsana | `17-XIV-asanas.txt` (25. Exercices pour élèves avancés) |
+| 66 | Shavāsana | `17-XIV-asanas.txt` (26. Shavāsana (pose du cadavre)) |
 | 67 | Lancement du javelot | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
 | 68 | Tir à l’arc | `18-XV-les-miracles-de-la-gymnastique-au-ralenti.txt` |
 | 69 | Poids et haltères | — |
