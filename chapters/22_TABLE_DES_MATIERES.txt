@@ -9,26 +9,26 @@
  
 | | Pages |
 |---|---|
-| I. L’Histoire véridique d’un enfant souffreteux | 13 |
-| II. Qu’est-ce que le Hatha-yoga ? | 18 |
+| I. L’histoire véridique d’un enfant souffreteux | 13 |
+| II. Qu’est-ce que le Hatha-yoga ? | 18 |
 | III. Toute maladie a des causes mentales | 28 |
-| IV. Notre erreur la plus grave : Nous ne pouvons pas respirer ! | 52 |
-| V. Qu’est-ce que le « Prāna » ? | 58 |
+| IV. Notre erreur la plus grave : nous ne savons pas respirer ! | 52 |
+| V. Qu’est-ce que le « prāna » ? | 58 |
 | VI. La respiration complète | 64 |
-| VII. Moyen d’obtenir une respiration parfaitement réglée : La Natation | 81 |
-| VIII. L’appétit chez le « Civilisé » | 93 |
+| VII. Moyen d’obtenir une respiration parfaitement réglée : la natation | 81 |
+| VIII. L’appétit chez le « civilisé » | 93 |
 | IX. Kundalinī et les sept chakras | 108 |
  
 # DEUXIÈME PARTIE
  
-## Hatha-yoga Pratique
+## HATHA-YOGA PRATIQUE
  
 | | Pages |
 |---|---|
-| X. Le Pouvoir constructeur de la conscience | 113 |
+| X. Le pouvoir constructeur de la conscience | 113 |
 | XI. Effets thérapeutiques des anciens āsanas | 121 |
-| XII. Prānāyāma et āsanas. — Le secret de la longévité | 131 |
-| XIII. Prānāyāma. — Exercices respiratoires | 134 |
+| XII. Prānāyāma et āsanas — Le secret de la longévité | 131 |
+| XIII. Prānāyāma — Exercices respiratoires | 134 |
 | Respiration abdominale | 134 |
 | Respiration médiane | 135 |
 | Respiration supérieure | 135 |
@@ -36,45 +36,47 @@
 | 2. Kumbhaka | 139 |
 | 3. Ujjāyī | 140 |
 | 4. Kapālabhāti | 141 |
-| 5. Sukha Pūrvak | 142 |
+| 5. Sukha-pūrvaka (le prānāyāma confortable) | 142 |
 | 6. Bhastrikā | 143 |
 | 7. Le souffle qui nettoie | 144 |
 | 8. La respiration qui renforce les nerfs | 144 |
-| 9. Le souffle « HA » exécuté debout | 145 |
-| 10. Le souffle « HA » exécuté couché | 146 |
+| 9. Le souffle « HA » exécuté debout | 145 |
+| 10. Le souffle « HA » exécuté couché | 146 |
 | 11. Sept petits exercices de prānāyāma | 146, 151, 152 |
-| XIV. Āsanas. — Postures du Corps | 154 |
-| 1. Padmāsana. — Pose du Lotus | 154 |
-| 2. Siddhāsana. — Pose de Méditation | 155 |
-| 3. Yoga-mudra | 155 |
+| XIV. Āsanas — Postures du corps | 154 |
+| 1. Padmāsana (pose du lotus) | 154 |
+| 2. Siddhāsana (pose de méditation) | 155 |
+| 3. Yoga-mudrā | 155 |
 | 4. Supta-vajrāsana | 156 |
 | 5. Ardha-matsyendrāsana | 157 |
-| 6. Vakrāsanas I et II. — Posture tordue | 158 |
-| 7. Matsyāsana. — Pose du Poisson | 159 |
-| 8. Pashchimatāna | 160 |
-| 9. Padahastāsana. — Pose de la Cigogne | 161 |
-| 10. Uddiyāna-bandha (retrait de l’abdomen) | 161 |
+| 6. Vakrāsanas I et II (posture tordue) | 158 |
+| 7. Matsyāsana (pose du poisson) | 159 |
+| 8. Pashchimottānāsana | 160 |
+| 9. Pādahastāsana (pose de la cigogne) | 161 |
+| 10. Uddīyāna-bandha (retrait de l’abdomen) | 161 |
 | 11. Nauli | 162 |
-| 12. Trikonāsana. — Pose triangulaire | 164 |
-| 13. Bhujangāsana. — Pose du Cobra | 165 |
+| 12. Trikonāsana (pose triangulaire) | 164 |
+| 13. Bhujangāsana (pose du cobra) | 165 |
 | 14. Ardha-bhujangāsana | 166 |
-| 15. Shalabhāsana. — Pose de la Sauterelle | 171 |
+| 15. Shalabhāsana (pose de la sauterelle) | 171 |
 | 16. Ardha-shalabhāsana | 172 |
-| 17. Dhanurāsana. — Pose de l’Arc | 172 |
-| 18. Mayūrāsana. — Pose du Paon | 173 |
-| 19. Sarvāngāsana. — Pose du corps tout entier | 174 |
-| 20. Viparītā-karanī | 179 |
+| 17. Dhanurāsana (pose de l’arc) | 172 |
+| 18. Mayūrāsana (pose du paon) | 173 |
+| 19. Sarvāngāsana (pose du corps tout entier) | 174 |
+| 20. Viparīta-karanī | 179 |
 | 21. Shīrshāsana | 180 |
 | 22. Halāsana | 186 |
-| 23. Bhrū-madhya-drishti — concentration entre les sourcils. — Nāsāgra-drishti — concentration sur le bout du nez. Mouvements latéraux et rotatoires du globe de l’œil | 192 |
-| 24. Simhāsana. — Pose du Lion | 193 |
-| 25. Shavāsana. — Pose du cadavre | 194 |
+| 23. Bhrū-madhya-drishti (concentration entre les sourcils) | 192 |
+| Nāsāgra-drishti (concentration sur le bout du nez) | 192 |
+| Mouvements latéraux et rotatoires du globe de l’œil | 192 |
+| 24. Simhāsana (pose du lion) | 193 |
+| 25. Shavāsana (pose du cadavre) | 194 |
 | XV. Les miracles de la gymnastique au ralenti | 205 |
 | XVI. Nécessité absolue de l’élément mental | 222 |
 | XVII. Conseils aux débutants | 228 |
 | XVIII. Programme d’exercices pratiques | 241 |
  
-# Liste des illustrations.
+# Liste des illustrations
  
 | Figure | Légende | Page |
 |---|---|---|
@@ -86,9 +88,9 @@
 | | Respiration supérieure, troisième stade, 8 | 130 |
 | 9 | Padmāsana | 147 |
 | 10 | Padmāsana, variante | 147 |
-| 11 | Yoga-mudra | 148 |
-| 12 | Yoga-mudra, continuation | 148 |
-| 13 | Yoga-mudra, variante | 148 |
+| 11 | Yoga-mudrā | 148 |
+| 12 | Yoga-mudrā, continuation | 148 |
+| 13 | Yoga-mudrā, variante | 148 |
 | 14 | Supta-vajrāsana | 149 |
 | 15 | Supta-vajrāsana, variante | 149 |
 | 16 | Ardha-matsyendrāsana | 150 |
@@ -96,11 +98,11 @@
 | 18 | Vakrāsana | 167 |
 | 19 | Vakrāsana, deuxième stade | 167 |
 | 20 | Matsyāsana | 167 |
-| 21 | Pashchimatāna | 167 |
-| 22 | Padahastāsana | 168 |
-| 23 | Uddiyāna-bandha | 168 |
-| 24 | Uddiyāna-bandha, assis | 168 |
-| 25 | Uddiyāna-bandha, assis | 168 |
+| 21 | Pashchimottānāsana | 167 |
+| 22 | Pādahastāsana | 168 |
+| 23 | Uddīyāna-bandha | 168 |
+| 24 | Uddīyāna-bandha, assis | 168 |
+| 25 | Uddīyāna-bandha, assis | 168 |
 | 26 | Nauli | 169 |
 | 27 | Nauli | 169 |
 | 28 | Dakshina-nauli | 169 |
@@ -116,7 +118,7 @@
 | 38 | Mayūrāsana | 189 |
 | 39 | Sarvāngāsana | 190 |
 | 40 | Sarvāngāsana | 190 |
-| 41 | Viparītā-karanī | 190 |
+| 41 | Viparīta-karanī | 190 |
 | 42 | Shīrshāsana | 199 |
 | 43 | Shīrshāsana, continuation | 199 |
 | 44 | Shīrshāsana, continuation | 199 |
@@ -127,17 +129,17 @@
 | 49 | Halāsana, premier stade | 210 |
 | 50 | Halāsana, deuxième stade | 210 |
 | 51 | Halāsana, troisième stade | 210 |
-| 52 | Poses appropriées et non-appropriées | 211 |
-| 53 | a. ? | 212 |
+| 52 | Poses appropriées et non appropriées | 211 |
+| 53 | a. ? | 212 |
 | 54 | b. Fig. 53, continuation | 212 |
-| 55 | a. ? | 213 |
+| 55 | a. ? | 213 |
 | 56 | b. Fig. 55, continuation | 213 |
 | 57, 58 | Exercices pour élèves avancés | 213 |
 | 59, 60, 61, 62 | Exercices pour élèves avancés | 214 |
 | 63, 64 | Exercices pour élèves avancés | 231 |
 | 65 | Exercices pour élèves avancés | 232 |
 | 66 | Shavāsana | 232 |
-| 67 | Lancement de javelot | 234 |
+| 67 | Lancement du javelot | 234 |
 | 68 | Tir à l’arc | 233 |
 | 69 | Poids et haltères | 233 |
 | 70 | Course | 233 |
