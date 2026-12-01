@@ -128,11 +128,6 @@
 | 49 | Halāsana, premier stade | 210 |
 | 50 | Halāsana, deuxième stade | 210 |
 | 51 | Halāsana, troisième stade | 210 |
-| 52 | Poses appropriées et non appropriées | 211 |
-| 53 | Utthita-hasta-pādāngushthāsana | 212 |
-| 54 | Utthita-hasta-pādāngushthāsana, continuation | 212 |
-| 55 | Uttānāsana | 213 |
-| 56 | Uttānāsana, continuation | 213 |
 | 57 | Eka-hasta-bhujāsana, préparation | 213 |
 | 58 | Eka-hasta-bhujāsana | 213 |
 | 59 | Bhujapīdāsana | 214 |

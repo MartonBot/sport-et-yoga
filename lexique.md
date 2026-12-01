@@ -206,8 +206,6 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 | halāsana ; *hala* | pose de la charrue | |
 | simhāsana | pose du lion | |
 | shavāsana ; *shava* | pose du cadavre | |
-| utthita-hasta-pādāngushthāsana | — | légende des figures 53-54 seulement |
-| uttānāsana | — | légende des figures 55-56 seulement |
 | eka-hasta-bhujāsana | — | légende des figures 57-58 seulement |
 | bhujapīdāsana | — | légende de la figure 59 seulement |
 | nāvāsana | — | légende de la figure 60 seulement |
@@ -354,7 +352,7 @@ Corrections non triviales appliquées (P2 = passe 2, P3 = passe 3) et formes lai
 | 19 | P2 : Sandow → « l'athlète d'origine prussienne Eugène Sandow, vedette des années 1890 » ; « Université de Yale » → « université de Yale » ; « Jnāna-Yoga » → « Jnāna-yoga » ; « qu'un seul mental » → « que le mental » ; mesures de l'expérience Anderson en chiffres (55 kilos, 3 kilos, 3,5 kilos) ; titre en `## `. P3 : Moi → MOI. | |
 | 20 | P2 : « Shrī Rāmana Maharshi » → « Shrī Ramana Maharshi ». P3 : Moi → MOI. | Deux espaces de fin de ligne (sauts de ligne markdown) |
 | 21 | P2 : « Ardha-Matsyendrāsana » → « Ardha-matsyendrāsana » ; « āsanas accompagnées » → « accompagnés » ; Sukha-pūrvaka, Uddīyāna, Pashchimottānāsana, Pādahastāsana, Viparīta-karanī ; « N° » → « n° » ; sous-titres « ### Première semaine »… (au lieu de « Première Semaine ») ; souffle « HA » ; « 10 - 20 secondes » → « 10 à 20 secondes » ; « secondes » ajouté en 21ᵉ semaine ; « min. » → « min » ; « Vakrāsana, premier stade ». P3 : Moi → MOI ; semaine 1 : « rétention du souffle, 10 à 20 secondes » → « rétention du souffle — 10 à 20 secondes ». | Répétitions manquantes en 17ᵉ semaine ; « Kapālabhāti 3 » (2ᵉ semaine) ; pages de renvoi incohérentes ; signes « idem » (« 3 » ») |
-| 22 | P2 : table alignée sur les titres corrigés ; format `Padmāsana (pose du lotus)` ; graphies du lexique ; « ## HATHA-YOGA PRATIQUE » en capitales ; IV : « nous ne savons pas respirer » ; entrée 5 : « Sukha-pūrvaka (le prānāyāma confortable) » ; entrée 23 éclatée en trois lignes (Bhrū-madhya-drishti, Nāsāgra-drishti, Mouvements latéraux…), +2 lignes. Liste des illustrations : légendes des figures 53 à 56 (« a. ? », « b. Fig. 53, continuation »…) remplacées par le nom de l'exercice (Utthita-hasta-pādāngushthāsana, Uttānāsana) ; figures 57 à 65 (« Exercices pour élèves avancés ») éclatées en une ligne par figure, avec le nom de l'exercice. Noms identifiés d'après les photos, l'original ne les donne pas ; 59 (Bhujapīdāsana) incertaine, 62 en légende descriptive faute d'identification. | « # Liste des illustrations » |
+| 22 | P2 : table alignée sur les titres corrigés ; format `Padmāsana (pose du lotus)` ; graphies du lexique ; « ## HATHA-YOGA PRATIQUE » en capitales ; IV : « nous ne savons pas respirer » ; entrée 5 : « Sukha-pūrvaka (le prānāyāma confortable) » ; entrée 23 éclatée en trois lignes (Bhrū-madhya-drishti, Nāsāgra-drishti, Mouvements latéraux…), +2 lignes. Liste des illustrations : figures 52 à 56 retirées (images et légendes), car elles prêtaient à confusion ; figures 57 à 65 (« Exercices pour élèves avancés ») éclatées en une ligne par figure, avec le nom de l'exercice. Noms identifiés d'après les photos, l'original ne les donne pas ; 59 (Bhujapīdāsana) incertaine, 62 en légende descriptive faute d'identification. | « # Liste des illustrations » |
 | Tous | P3 : ponctuation sortie des italiques (94 cas, § 1). | |
 
 ---
