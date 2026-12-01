@@ -133,10 +133,15 @@
 | 54 | Utthita-hasta-pādāngushthāsana, continuation | 212 |
 | 55 | Uttānāsana | 213 |
 | 56 | Uttānāsana, continuation | 213 |
-| 57, 58 | Exercices pour élèves avancés | 213 |
-| 59, 60, 61, 62 | Exercices pour élèves avancés | 214 |
-| 63, 64 | Exercices pour élèves avancés | 231 |
-| 65 | Exercices pour élèves avancés | 232 |
+| 57 | Eka-hasta-bhujāsana, préparation | 213 |
+| 58 | Eka-hasta-bhujāsana | 213 |
+| 59 | Bhujapīdāsana | 214 |
+| 60 | Nāvāsana | 214 |
+| 61 | Bhekāsana | 214 |
+| 62 | Préparation à l’équilibre sur les mains | 214 |
+| 63 | Kukkutāsana | 231 |
+| 64 | Pādāngushthāsana | 231 |
+| 65 | Vrikshāsana | 232 |
 | 66 | Shavāsana | 232 |
 | 67 | Lancement du javelot | 234 |
 | 68 | Tir à l’arc | 233 |
