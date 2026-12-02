@@ -50,15 +50,15 @@
 | 49 | [Halāsana, premier stade](18-XIV-asanas.txt#figure-49) |
 | 50 | [Halāsana, deuxième stade](18-XIV-asanas.txt#figure-50) |
 | 51 | [Halāsana, troisième stade](18-XIV-asanas.txt#figure-51) |
-| 57 | [Eka-hasta-bhujāsana, préparation](18-XIV-asanas.txt#figure-57) |
-| 58 | [Eka-hasta-bhujāsana](18-XIV-asanas.txt#figure-58) |
-| 59 | [Bhujapīdāsana](18-XIV-asanas.txt#figure-59) |
-| 60 | [Nāvāsana](18-XIV-asanas.txt#figure-60) |
-| 61 | [Bhekāsana](18-XIV-asanas.txt#figure-61) |
-| 62 | [Bakāsana](18-XIV-asanas.txt#figure-62) |
-| 63 | [Kukkutāsana](18-XIV-asanas.txt#figure-63) |
-| 64 | [Pādāngushthāsana](18-XIV-asanas.txt#figure-64) |
-| 65 | [Vrikshāsana](18-XIV-asanas.txt#figure-65) |
+| 57 | [Eka-hasta-bhujāsana, préparation](23-appendice-exercices-pour-eleves-avances.txt#figure-57) |
+| 58 | [Eka-hasta-bhujāsana](23-appendice-exercices-pour-eleves-avances.txt#figure-58) |
+| 59 | [Bhujapīdāsana](23-appendice-exercices-pour-eleves-avances.txt#figure-59) |
+| 60 | [Nāvāsana](23-appendice-exercices-pour-eleves-avances.txt#figure-60) |
+| 61 | [Bhekāsana](23-appendice-exercices-pour-eleves-avances.txt#figure-61) |
+| 62 | [Bakāsana](23-appendice-exercices-pour-eleves-avances.txt#figure-62) |
+| 63 | [Kukkutāsana](23-appendice-exercices-pour-eleves-avances.txt#figure-63) |
+| 64 | [Pādāngushthāsana](23-appendice-exercices-pour-eleves-avances.txt#figure-64) |
+| 65 | [Vrikshāsana](23-appendice-exercices-pour-eleves-avances.txt#figure-65) |
 | 66 | [Shavāsana](18-XIV-asanas.txt#figure-66) |
 | 67 | [Lancement du javelot](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-67) |
 | 68 | [Tir à l’arc](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-68) |

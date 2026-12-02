@@ -1,6 +1,6 @@
 # Lexique et règles de correction — *Sport et Yoga*
 
-Document de référence pour la correction du livre (fichiers `chapters/00-table-des-matieres.txt` à `chapters/23-liste-des-illustrations.txt`, nommés `xx-[yy-]titre-du-chapitre-ou-partie.txt`, où `yy` est le numéro romain du chapitre : `04-I-l-histoire-veridique-d-un-enfant-souffreteux.txt`). Il remplace toute consigne antérieure.
+Document de référence pour la correction du livre (fichiers `chapters/00-table-des-matieres.txt` à `chapters/24-liste-des-illustrations.txt`, nommés `xx-[yy-]titre-du-chapitre-ou-partie.txt`, où `yy` est le numéro romain du chapitre : `04-I-l-histoire-veridique-d-un-enfant-souffreteux.txt`). Il remplace toute consigne antérieure.
 
 **Ordre de priorité en cas de doute :** § 1 (décisions de l'auteur) > § 6 (décisions par fichier) > § 2 à 4 (règles et conventions) > § 5 (lexique).
 
@@ -219,14 +219,14 @@ Colonne « Variantes » : formes à rechercher et à corriger.
 | halāsana ; *hala* | pose de la charrue | |
 | simhāsana | pose du lion | |
 | shavāsana ; *shava* | pose du cadavre | |
-| eka-hasta-bhujāsana | — | 17, § 25 (exercices pour élèves avancés) ; figures 57-58 |
-| bhujapīdāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 59 |
-| nāvāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 60 |
-| bhekāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 61 |
-| bakāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 62 |
-| kukkutāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 63 |
-| pādāngushthāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 64 |
-| vrikshāsana | — | 17, § 25 (exercices pour élèves avancés) ; figure 65 |
+| eka-hasta-bhujāsana | — | 17, appendice (exercices pour élèves avancés) ; figures 57-58 |
+| bhujapīdāsana | — | 17, appendice (exercices pour élèves avancés) ; figure 59 |
+| nāvāsana | — | 17, appendice (exercices pour élèves avancés) ; figure 60 |
+| bhekāsana | — | 17, appendice (exercices pour élèves avancés) ; figure 61 |
+| bakāsana | — | 17, appendice (exercices pour élèves avancés) ; figure 62 |
+| kukkutāsana | — | 17, appendice (exercices pour élèves avancés) ; figure 63 |
+| pādāngushthāsana | — | 17, appendice (exercices pour élèves avancés) ; figure 64 |
+| vrikshāsana | — | 17, appendice (exercices pour élèves avancés) ; figure 65 |
 | *prānāyāma-āsana* | — | autre nom du shalabhāsana (15) |
 
 ### 5.3 Prānāyāma et respiration
@@ -367,7 +367,8 @@ Corrections non triviales appliquées (P2 = passe 2, P3 = passe 3) et formes lai
 | 20 | P2 : Sandow → « l'athlète d'origine prussienne Eugène Sandow, vedette des années 1890 » ; « Université de Yale » → « université de Yale » ; « Jnāna-Yoga » → « Jnāna-yoga » ; « qu'un seul mental » → « que le mental » ; mesures de l'expérience Anderson en chiffres (55 kilos, 3 kilos, 3,5 kilos) ; titre en `## `. P3 : Moi → MOI. | |
 | 21 | P2 : « Shrī Rāmana Maharshi » → « Shrī Ramana Maharshi ». P3 : Moi → MOI. Attributions des citations (Bouddha ×2, Pestalozzi, A. Rukmini Devi, Shrī Ramana Maharshi) sans point final et alignées à droite, au format des signatures de 01 et 02 : `<div class="attribution">Bouddha</div>`. | Deux espaces de fin de ligne (sauts de ligne markdown) |
 | 22 | P2 : « Ardha-Matsyendrāsana » → « Ardha-matsyendrāsana » ; « āsanas accompagnées » → « accompagnés » ; Sukha-pūrvaka, Uddīyāna, Pashchimottānāsana, Pādahastāsana, Viparīta-karanī ; « N° » → « n° » ; sous-titres « ### Première semaine »… (au lieu de « Première Semaine ») ; souffle « HA » ; « 10 - 20 secondes » → « 10 à 20 secondes » ; « secondes » ajouté en 21ᵉ semaine ; « min. » → « min » ; « Vakrāsana, premier stade ». P3 : Moi → MOI ; semaine 1 : « rétention du souffle, 10 à 20 secondes » → « rétention du souffle — 10 à 20 secondes ». Tableaux d'exercices : signe de répétition « » » remplacé par l'unité qu'il répète (145 « fois », 21 « minutes » pour le *shavāsana*, qui suit la méditation en minutes) ; « min » écrit « minutes » ; renvois de page « (p. 135) » remplacés par un lien vers la rubrique *Exécution* de l'exercice (« Vakrāsana, deuxième stade » → *Seconde variante*) (`[Kumbhaka…](17-XIII-pranayama.txt#kumbhaka)`), deux liens pour « Nauli ou trikonāsana » et variantes ; « Méditation » renvoie au *padmāsana* (p. 154 de l'original). | Répétitions manquantes en 17ᵉ semaine ; « Kapālabhāti 3 » (2ᵉ semaine) ; pages de renvoi incohérentes ; signes « idem » (« 3 » ») |
-| 23 | Fichier créé en séparant la liste des illustrations de la table des matières (00). Figures 52 à 56 retirées (images et légendes), car elles prêtaient à confusion ; figures 57 à 65 (« Exercices pour élèves avancés ») éclatées en une ligne par figure, avec le nom de l'exercice. Noms identifiés d'après les photos, l'original ne les donne pas ; 59 (Bhujapīdāsana) incertaine, 62 d'abord en légende descriptive, puis nommée Bakāsana (choix de l'auteur). Colonne « Page » remplacée par « Référence » : fichier (et section, pour le chapitre XIV) où la figure est appelée, « — » si aucun renvoi. Chaque numéro de figure est un lien vers l'image dans le texte (`[9](18-XIV-asanas.txt#figure-9)`). Colonne « Référence » supprimée (la liste n'a plus que « Figure » et « Légende »). | « # Liste des illustrations » |
+| 23 | Appendice « Exercices pour élèves avancés » (figures 57 à 65), sorti du § 25 du chapitre XIV (18) ; titre en `# `, exercices en `### `. Shavāsana renuméroté 25 dans le 18 et la table des matières (00). | |
+| 24 | (ancien 23) Fichier créé en séparant la liste des illustrations de la table des matières (00). Figures 52 à 56 retirées (images et légendes), car elles prêtaient à confusion ; figures 57 à 65 (« Exercices pour élèves avancés ») éclatées en une ligne par figure, avec le nom de l'exercice. Noms identifiés d'après les photos, l'original ne les donne pas ; 59 (Bhujapīdāsana) incertaine, 62 d'abord en légende descriptive, puis nommée Bakāsana (choix de l'auteur). Colonne « Page » remplacée par « Référence » : fichier (et section, pour le chapitre XIV) où la figure est appelée, « — » si aucun renvoi. Chaque numéro de figure est un lien vers l'image dans le texte (`[9](18-XIV-asanas.txt#figure-9)`). Colonne « Référence » supprimée (la liste n'a plus que « Figure » et « Légende »). | « # Liste des illustrations » |
 | Tous | P3 : ponctuation sortie des italiques (94 cas, § 1). | |
 
 ---
