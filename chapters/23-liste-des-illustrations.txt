@@ -2,69 +2,69 @@
  
 | Figure | Légende |
 |---|---|
-| [1](15-XI-effets-therapeutiques-des-anciens-asanas.txt#figure-1), [2](15-XI-effets-therapeutiques-des-anciens-asanas.txt#figure-2), [3](15-XI-effets-therapeutiques-des-anciens-asanas.txt#figure-3), [4](15-XI-effets-therapeutiques-des-anciens-asanas.txt#figure-4) | Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an |
-| [5](12-IX-kundalini-et-les-sept-chakras.txt#figure-5) | La kundalinī et les sept chakras |
-| [6](17-XIII-pranayama.txt#figure-6) | Respiration abdominale, premier stade, 6 |
-| [7](17-XIII-pranayama.txt#figure-7) | Respiration médiane, deuxième stade, 7 |
-| [8](17-XIII-pranayama.txt#figure-8) | Respiration supérieure, troisième stade, 8 |
-| [9](18-XIV-asanas.txt#figure-9) | Padmāsana |
-| [10](18-XIV-asanas.txt#figure-10) | Padmāsana, variante |
-| [11](18-XIV-asanas.txt#figure-11) | Yoga-mudrā |
-| [12](18-XIV-asanas.txt#figure-12) | Yoga-mudrā, continuation |
-| [13](18-XIV-asanas.txt#figure-13) | Yoga-mudrā, variante |
-| [14](18-XIV-asanas.txt#figure-14) | Supta-vajrāsana |
-| [15](18-XIV-asanas.txt#figure-15) | Supta-vajrāsana, variante |
-| [16](18-XIV-asanas.txt#figure-16) | Ardha-matsyendrāsana |
-| [17](18-XIV-asanas.txt#figure-17) | Ardha-matsyendrāsana, deuxième stade |
-| [18](18-XIV-asanas.txt#figure-18) | Vakrāsana |
-| [19](18-XIV-asanas.txt#figure-19) | Vakrāsana, deuxième stade |
-| [20](18-XIV-asanas.txt#figure-20) | Matsyāsana |
-| [21](18-XIV-asanas.txt#figure-21) | Pashchimottānāsana |
-| [22](18-XIV-asanas.txt#figure-22) | Pādahastāsana |
-| [23](18-XIV-asanas.txt#figure-23) | Uddīyāna-bandha |
-| [24](18-XIV-asanas.txt#figure-24) | Uddīyāna-bandha, assis |
-| [25](18-XIV-asanas.txt#figure-25) | Uddīyāna-bandha, assis |
-| [26](18-XIV-asanas.txt#figure-26) | Nauli |
-| [27](18-XIV-asanas.txt#figure-27) | Nauli |
-| [28](18-XIV-asanas.txt#figure-28) | Dakshina-nauli |
-| [29](18-XIV-asanas.txt#figure-29) | Vāma-nauli |
-| [30](18-XIV-asanas.txt#figure-30) | Trikonāsana |
-| [31](18-XIV-asanas.txt#figure-31) | Bhujangāsana |
-| [32](18-XIV-asanas.txt#figure-32) | Ardha-bhujangāsana |
-| [33](18-XIV-asanas.txt#figure-33) | Ardha-bhujangāsana, variante |
-| [34](18-XIV-asanas.txt#figure-34) | Shalabhāsana |
-| [35](18-XIV-asanas.txt#figure-35) | Ardha-shalabhāsana |
-| [36](18-XIV-asanas.txt#figure-36) | Dhanurāsana |
-| [37](18-XIV-asanas.txt#figure-37) | Mayūrāsana |
-| [38](18-XIV-asanas.txt#figure-38) | Mayūrāsana |
-| [39](18-XIV-asanas.txt#figure-39) | Sarvāngāsana |
-| [40](18-XIV-asanas.txt#figure-40) | Sarvāngāsana |
-| [41](18-XIV-asanas.txt#figure-41) | Viparīta-karanī |
-| [42](18-XIV-asanas.txt#figure-42) | Shīrshāsana |
-| [43](18-XIV-asanas.txt#figure-43) | Shīrshāsana, continuation |
-| [44](18-XIV-asanas.txt#figure-44) | Shīrshāsana, continuation |
-| [45](18-XIV-asanas.txt#figure-45) | Shīrshāsana, fin |
-| [46](18-XIV-asanas.txt#figure-46) | Shīrshāsana, fin |
-| [47](18-XIV-asanas.txt#figure-47) | Shīrshāsana, variante |
-| [48](18-XIV-asanas.txt#figure-48) | Shīrshāsana, variante II |
-| [49](18-XIV-asanas.txt#figure-49) | Halāsana, premier stade |
-| [50](18-XIV-asanas.txt#figure-50) | Halāsana, deuxième stade |
-| [51](18-XIV-asanas.txt#figure-51) | Halāsana, troisième stade |
-| [57](18-XIV-asanas.txt#figure-57) | Eka-hasta-bhujāsana, préparation |
-| [58](18-XIV-asanas.txt#figure-58) | Eka-hasta-bhujāsana |
-| [59](18-XIV-asanas.txt#figure-59) | Bhujapīdāsana |
-| [60](18-XIV-asanas.txt#figure-60) | Nāvāsana |
-| [61](18-XIV-asanas.txt#figure-61) | Bhekāsana |
-| [62](18-XIV-asanas.txt#figure-62) | Bakāsana |
-| [63](18-XIV-asanas.txt#figure-63) | Kukkutāsana |
-| [64](18-XIV-asanas.txt#figure-64) | Pādāngushthāsana |
-| [65](18-XIV-asanas.txt#figure-65) | Vrikshāsana |
-| [66](18-XIV-asanas.txt#figure-66) | Shavāsana |
-| [67](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-67) | Lancement du javelot |
-| [68](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-68) | Tir à l’arc |
-| [69](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-69) | Poids et haltères |
-| [70](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-70) | Course |
-| [71](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-71) | Se hisser à la force des bras |
-| [72](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-72) | Puiser de l’eau |
-| [73](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-73) | Tirer sur une corde |
-| [74](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-74) | Lutte |
+| 1, 2, 3, 4 | [Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an](15-XI-effets-therapeutiques-des-anciens-asanas.txt#figure-1) |
+| 5 | [La kundalinī et les sept chakras](12-IX-kundalini-et-les-sept-chakras.txt#figure-5) |
+| 6 | [Respiration abdominale, premier stade, 6](17-XIII-pranayama.txt#figure-6) |
+| 7 | [Respiration médiane, deuxième stade, 7](17-XIII-pranayama.txt#figure-7) |
+| 8 | [Respiration supérieure, troisième stade, 8](17-XIII-pranayama.txt#figure-8) |
+| 9 | [Padmāsana](18-XIV-asanas.txt#figure-9) |
+| 10 | [Padmāsana, variante](18-XIV-asanas.txt#figure-10) |
+| 11 | [Yoga-mudrā](18-XIV-asanas.txt#figure-11) |
+| 12 | [Yoga-mudrā, continuation](18-XIV-asanas.txt#figure-12) |
+| 13 | [Yoga-mudrā, variante](18-XIV-asanas.txt#figure-13) |
+| 14 | [Supta-vajrāsana](18-XIV-asanas.txt#figure-14) |
+| 15 | [Supta-vajrāsana, variante](18-XIV-asanas.txt#figure-15) |
+| 16 | [Ardha-matsyendrāsana](18-XIV-asanas.txt#figure-16) |
+| 17 | [Ardha-matsyendrāsana, deuxième stade](18-XIV-asanas.txt#figure-17) |
+| 18 | [Vakrāsana](18-XIV-asanas.txt#figure-18) |
+| 19 | [Vakrāsana, deuxième stade](18-XIV-asanas.txt#figure-19) |
+| 20 | [Matsyāsana](18-XIV-asanas.txt#figure-20) |
+| 21 | [Pashchimottānāsana](18-XIV-asanas.txt#figure-21) |
+| 22 | [Pādahastāsana](18-XIV-asanas.txt#figure-22) |
+| 23 | [Uddīyāna-bandha](18-XIV-asanas.txt#figure-23) |
+| 24 | [Uddīyāna-bandha, assis](18-XIV-asanas.txt#figure-24) |
+| 25 | [Uddīyāna-bandha, assis](18-XIV-asanas.txt#figure-25) |
+| 26 | [Nauli](18-XIV-asanas.txt#figure-26) |
+| 27 | [Nauli](18-XIV-asanas.txt#figure-27) |
+| 28 | [Dakshina-nauli](18-XIV-asanas.txt#figure-28) |
+| 29 | [Vāma-nauli](18-XIV-asanas.txt#figure-29) |
+| 30 | [Trikonāsana](18-XIV-asanas.txt#figure-30) |
+| 31 | [Bhujangāsana](18-XIV-asanas.txt#figure-31) |
+| 32 | [Ardha-bhujangāsana](18-XIV-asanas.txt#figure-32) |
+| 33 | [Ardha-bhujangāsana, variante](18-XIV-asanas.txt#figure-33) |
+| 34 | [Shalabhāsana](18-XIV-asanas.txt#figure-34) |
+| 35 | [Ardha-shalabhāsana](18-XIV-asanas.txt#figure-35) |
+| 36 | [Dhanurāsana](18-XIV-asanas.txt#figure-36) |
+| 37 | [Mayūrāsana](18-XIV-asanas.txt#figure-37) |
+| 38 | [Mayūrāsana](18-XIV-asanas.txt#figure-38) |
+| 39 | [Sarvāngāsana](18-XIV-asanas.txt#figure-39) |
+| 40 | [Sarvāngāsana](18-XIV-asanas.txt#figure-40) |
+| 41 | [Viparīta-karanī](18-XIV-asanas.txt#figure-41) |
+| 42 | [Shīrshāsana](18-XIV-asanas.txt#figure-42) |
+| 43 | [Shīrshāsana, continuation](18-XIV-asanas.txt#figure-43) |
+| 44 | [Shīrshāsana, continuation](18-XIV-asanas.txt#figure-44) |
+| 45 | [Shīrshāsana, fin](18-XIV-asanas.txt#figure-45) |
+| 46 | [Shīrshāsana, fin](18-XIV-asanas.txt#figure-46) |
+| 47 | [Shīrshāsana, variante](18-XIV-asanas.txt#figure-47) |
+| 48 | [Shīrshāsana, variante II](18-XIV-asanas.txt#figure-48) |
+| 49 | [Halāsana, premier stade](18-XIV-asanas.txt#figure-49) |
+| 50 | [Halāsana, deuxième stade](18-XIV-asanas.txt#figure-50) |
+| 51 | [Halāsana, troisième stade](18-XIV-asanas.txt#figure-51) |
+| 57 | [Eka-hasta-bhujāsana, préparation](18-XIV-asanas.txt#figure-57) |
+| 58 | [Eka-hasta-bhujāsana](18-XIV-asanas.txt#figure-58) |
+| 59 | [Bhujapīdāsana](18-XIV-asanas.txt#figure-59) |
+| 60 | [Nāvāsana](18-XIV-asanas.txt#figure-60) |
+| 61 | [Bhekāsana](18-XIV-asanas.txt#figure-61) |
+| 62 | [Bakāsana](18-XIV-asanas.txt#figure-62) |
+| 63 | [Kukkutāsana](18-XIV-asanas.txt#figure-63) |
+| 64 | [Pādāngushthāsana](18-XIV-asanas.txt#figure-64) |
+| 65 | [Vrikshāsana](18-XIV-asanas.txt#figure-65) |
+| 66 | [Shavāsana](18-XIV-asanas.txt#figure-66) |
+| 67 | [Lancement du javelot](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-67) |
+| 68 | [Tir à l’arc](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-68) |
+| 69 | [Poids et haltères](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-69) |
+| 70 | [Course](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-70) |
+| 71 | [Se hisser à la force des bras](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-71) |
+| 72 | [Puiser de l’eau](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-72) |
+| 73 | [Tirer sur une corde](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-73) |
+| 74 | [Lutte](19-XV-les-miracles-de-la-gymnastique-au-ralenti.txt#figure-74) |
