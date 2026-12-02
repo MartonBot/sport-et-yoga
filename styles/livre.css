@@ -1,6 +1,32 @@
 /* Feuille de style du livre *Sport et Yoga* pour la conversion EPUB.
-   Exemple : pandoc -f markdown-implicit_figures chapters/*.txt --css styles/livre.css -o sport-et-yoga.epub
+   Déclarée dans metadata.yaml ; commande de conversion : voir README.md, « Générer l'EPUB ».
    Voir lexique.md, § 2.3 (Titres, Sous-titres). */
+
+/* Paragraphes : alinéa en début de paragraphe, sans blanc entre les
+   paragraphes, à la française (y compris après un titre). Sans cette règle,
+   les liseuses (Kindle) n'affichent pas d'alinéa. */
+p {
+  text-indent: 1.5em;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* Page de titre générée par pandoc (titre, auteurs) : centrée, sans alinéa. */
+.titlepage h1,
+.titlepage p {
+  text-align: center;
+  text-indent: 0;
+}
+
+.titlepage p {
+  margin-top: 0.5em;
+}
+
+/* Astérisme (⁂) séparant deux passages : centré, avec un blanc autour. */
+.asterisme {
+  text-align: center;
+  margin: 1em 0;
+}
 
 /* Titres de niveaux 1 et 2 : table des matières, parties, préface,
    avant-propos, chapitres, liste des illustrations. */
