@@ -28,6 +28,13 @@ p {
   margin: 1em 0;
 }
 
+/* Poèmes et citations en vers (line blocks pandoc « | ») : décalés vers
+   la droite, avec un blanc au-dessus et au-dessous. Pas d'alinéa : un
+   line block n'est pas un <p>. */
+.line-block {
+  margin: 1em 0 1em 3em;
+}
+
 /* Titres de niveaux 1 et 2 : table des matières, parties, préface,
    avant-propos, chapitres, liste des illustrations. */
 h1,
