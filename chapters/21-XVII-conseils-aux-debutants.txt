@@ -40,15 +40,15 @@ Que votre attention soit fixée sur la libération mentale. Luttez inlassablemen
  
 Dans les citations suivantes, celles qui ne portent pas de nom d’auteur sont de Vivekānanda :
  
-Il s’agit d’éviter deux choses :  
-Les mauvais désirs et la mortification du corps !
+| Il s’agit d’éviter deux choses :
+| Les mauvais désirs et la mortification du corps !
  
 <div class="attribution">Bouddha</div>
  
 <div class="asterisme">⁂</div>
  
-Le plaisir ne dure que l’espace d’un éclair  
-Pourquoi donc désirerais-je les plaisirs ?
+| Le plaisir ne dure que l’espace d’un éclair
+| Pourquoi donc désirerais-je les plaisirs ?
  
 <div class="attribution">Bouddha</div>
  
@@ -58,8 +58,8 @@ L’avenir, infini, s’étend devant vous et vous devez vous souvenir que toute
  
 <div class="asterisme">⁂</div>
  
-Le sublime, je dois le manifester.  
-Me satisfaire de moins ? Jamais !
+| Le sublime, je dois le manifester.
+| Me satisfaire de moins ? Jamais !
  
 <div class="asterisme">⁂</div>
  
@@ -71,19 +71,19 @@ Le corps est ce que la pensée en fait.
  
 <div class="asterisme">⁂</div>
  
-En la force des individus réside  
-La force de la nation entière.
+| En la force des individus réside
+| La force de la nation entière.
  
 <div class="asterisme">⁂</div>
  
-Ce que nous voulons, c’est une religion  
-Qui nous donne des Hommes. Nous voulons des HOMMES !  
-Des HOMMES avec des muscles de fer et des nerfs d’acier !
+| Ce que nous voulons, c’est une religion
+| Qui nous donne des Hommes. Nous voulons des HOMMES !
+| Des HOMMES avec des muscles de fer et des nerfs d’acier !
  
 <div class="asterisme">⁂</div>
  
-Que faire pour apaiser les souffrances  
-De ceux qui m’entourent ? Les aimer !
+| Que faire pour apaiser les souffrances
+| De ceux qui m’entourent ? Les aimer !
  
 <div class="asterisme">⁂</div>
  
@@ -91,14 +91,14 @@ Les pouvoirs de l’esprit sont comme des rayons de lumière qui s’éparpillen
  
 <div class="asterisme">⁂</div>
  
-Debout ! Réveillez-vous ! Pas de relâche  
-Tant que le but n’est atteint !
+| Debout ! Réveillez-vous ! Pas de relâche
+| Tant que le but n’est atteint !
  
 <div class="asterisme">⁂</div>
  
-N’importe qui peut montrer où est le mal,  
-Mais l’ami des hommes, c’est celui qui trouve  
-Un moyen d’en sortir.
+| N’importe qui peut montrer où est le mal,
+| Mais l’ami des hommes, c’est celui qui trouve
+| Un moyen d’en sortir.
  
 <div class="asterisme">⁂</div>
  
@@ -114,9 +114,9 @@ Le mal est une chaîne de fer, le bien une chaîne d’or : tous deux sont cha�
  
 <div class="asterisme">⁂</div>
  
-Ô dieux descendus sur terre ! Vous, des pécheurs ?  
-Le péché, c’est de désigner l’homme comme tel !  
-C’est diffamer la nature humaine ! — Dressez-vous, lions ! Défaites-vous de l’illusion que vous êtes moutons. Vous êtes des âmes immortelles, des esprits libres, bénis et éternels ; vous n’êtes pas matière, vous n’êtes pas corps ! La matière est votre esclave — vous n’êtes pas celui de la matière !
+| Ô dieux descendus sur terre ! Vous, des pécheurs ?  
+| Le péché, c’est de désigner l’homme comme tel !  
+| C’est diffamer la nature humaine ! — Dressez-vous, lions ! Défaites-vous de l’illusion que vous êtes moutons. Vous êtes des âmes immortelles, des esprits libres, bénis et éternels ; vous n’êtes pas matière, vous n’êtes pas corps ! La matière est votre esclave — vous n’êtes pas celui de la matière !
  
 <div class="asterisme">⁂</div>
  
@@ -156,13 +156,10 @@ Si la matière est puissante, la pensée est Toute-Puissante !
  
 <div class="asterisme">⁂</div>
  
-On ne parvient pas à la perfection, elle est déjà en nous.
- 
-On n’acquiert pas l’immortalité et la béatitude, on les possède déjà ; nous ne nous en sommes jamais départis.
- 
-Si vous vous dites limité, limité vous resterez.
- 
-Si vous osez vous déclarer libre, libre vous êtes sur-le-champ.
+| On ne parvient pas à la perfection, elle est déjà en nous.
+| On n’acquiert pas l’immortalité et la béatitude, on les possède déjà ; nous ne nous en sommes jamais départis.
+| Si vous vous dites limité, limité vous resterez.
+| Si vous osez vous déclarer libre, libre vous êtes sur-le-champ.
  
 <div class="asterisme">⁂</div>
  
