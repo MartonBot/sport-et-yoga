@@ -51,8 +51,7 @@ Se pratique debout, assis ou couché. Notre conscience est dirigée vers le somm
 Renforce les ganglions lymphatiques hilaires des poumons, aère complètement le sommet des poumons.
 
 <a id="respiration-yoguique-complete"></a>
-
-### Respiration yoguique complète
+### Respiration yoguique complète <a id="section-respiration-yoguique-complete"></a>
 
 Sur les effets thérapeutiques de la respiration yoguique complète, on pourrait écrire des volumes. Par son action sur les poumons et sur la circulation du sang, elle emplit tout le corps d’oxygène et de prāna. Il serait oiseux d’énumérer tous les organes, du cerveau jusqu’aux orteils, qui en sont renforcés, rajeunis et tonifiés, et d’expliquer en détail comment et pourquoi cela s’opère. Il n’est pas une seule partie du corps, si petite soit-elle, qui ne tire profit de cette respiration. Ses effets salutaires atteignent même notre mental, en ce sens que tout notre être s’emplit d’une force nouvelle. L’esprit y puise paix, assurance et confiance en soi. La respiration yoguique débarrasse le sang de ses impuretés, accroît notre force de résistance, stimule le métabolisme et a un effet réjuvénateur particulièrement marqué sur les glandes endocrines. Il en résulte une réjuvénation de l’organisme tout entier. Il arrive souvent dans les écoles yoguiques que des élèves, qui ne sont pas parmi les plus jeunes, signalent avec joie, au bout d’un mois ou deux de pratique, la disparition de symptômes tels que la pyorrhée, des débuts d’hypermétropie, etc., qu’ils avaient considérés comme des signes de vieillissement et qu’ils n’avaient pas mentionnés auparavant parce qu’ils n’attendaient à cet égard aucune amélioration.
 
@@ -81,8 +80,7 @@ Nous éprouvons un grand sentiment de paix. Cet exercice aère complètement les
 L’apaisement du système nerveux influe sur notre état mental. Nous sommes emplis d’un sentiment de paix, de calme et de sécurité.
 
 <a id="kumbhaka"></a>
-
-### 2. Kumbhaka
+### 2. Kumbhaka <a id="section-kumbhaka"></a>
 
 *Exécution*
 
@@ -98,7 +96,7 @@ Développe le pouvoir de volonté et de décision.
 
 <a id="ujjayi"></a>
 
-### 3. Ujjāyī
+### 3. Ujjāyī <a id="section-ujjayi"></a>
 
 *Exécution*
 
@@ -114,7 +112,7 @@ Augmente la vivacité d’esprit.
 
 <a id="kapalabhati"></a>
 
-### 4. Kapālabhāti
+### 4. Kapālabhāti <a id="section-kapalabhati"></a>
 
 *Exécution*
 
@@ -134,7 +132,7 @@ Développe la faculté de concentration.
 
 <a id="sukha-purvaka"></a>
 
-### 5. Sukha-pūrvaka (le prānāyāma confortable)
+### 5. Sukha-pūrvaka (le prānāyāma confortable) <a id="section-sukha-purvaka"></a>
 
 
 
@@ -152,7 +150,7 @@ Extraordinairement fort. Les facultés mentales et notre vivacité en sont beauc
 
 <a id="bhastrika"></a>
 
-### 6. Bhastrikā
+### 6. Bhastrikā <a id="section-bhastrika"></a>
 
 *Bhastrikā* signifie « soufflet », et les mouvements des poumons sont comparés à un soufflet de forge.
 
@@ -168,7 +166,7 @@ Certains de ces exercices doivent être modifiés pour les Européens qui s’ex
 
 <a id="souffle-qui-nettoie"></a>
 
-### 7. Le souffle qui nettoie
+### 7. Le souffle qui nettoie <a id="section-le-souffle-qui-nettoie"></a>
 
 *Exécution*
 
@@ -184,7 +182,7 @@ Accroît la confiance, triomphe de l’hypocondrie.
 
 <a id="respiration-qui-renforce-les-nerfs"></a>
 
-### 8. La respiration qui renforce les nerfs
+### 8. La respiration qui renforce les nerfs <a id="section-la-respiration-qui-renforce-les-nerfs"></a>
 
 *Exécution*
 
@@ -200,7 +198,7 @@ Nous donne de l’assurance dans nos rapports avec autrui et développe nos facu
 
 <a id="souffle-ha-debout"></a>
 
-### 9. Le souffle « HA » exécuté debout
+### 9. Le souffle « HA » exécuté debout <a id="section-le-souffle-ha-execute-debout"></a>
 
 *Exécution*
 
@@ -216,7 +214,7 @@ On se sent propre. Lorsqu’on est dans un milieu sordide, l’ambiance malpropr
 
 <a id="souffle-ha-couche"></a>
 
-### 10. Le souffle « HA » exécuté couché
+### 10. Le souffle « HA » exécuté couché <a id="section-le-souffle-ha-execute-couche"></a>
 
 *Exécution*
 
