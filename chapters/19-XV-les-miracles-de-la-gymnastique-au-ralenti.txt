@@ -31,6 +31,7 @@ Le mouvement complet se fait comme suit : devant le miroir, se mettre en positi
 <a id="figure-67"></a>
  
 ![Figure 67 — Lancement du javelot](../images/figures/fig-67-lancement-de-javelot.png)
+<div class="legende">Lancement du javelot</div>
  
 Beaucoup de sportifs et d’entraîneurs se moqueront de ce système. Mais avant d’émettre une opinion quelconque, ils devraient se soumettre eux-mêmes à ces exercices lents *pendant au moins une semaine* — et ils en constateraient alors les résultats surprenants. La conscience « décrit » ou « dessine », selon notre désir, la forme puissante qu’il s’agit de donner aux muscles lorsque, consciemment et avec une attention soutenue, nous chargeons notre corps d’énergie. Il n’y a pas de muscles, si faibles soient-ils, qui n’obéissent au pouvoir de la conscience et qui ne montrent des signes de développement même chez les adultes. Tout dépend de notre imagination, de notre volonté et de la foi que nous avons. Tout ce en quoi nous avons foi réussit. *Croyons en ce qui n’est pas afin que ce soit !* L’imagination est la puissance de création dont nous disposons.
  
@@ -41,6 +42,7 @@ Debout, pieds écartés, se tourner légèrement de côté comme si l’on tenai
 <a id="figure-68"></a>
  
 ![Figure 68 — Tir à l’arc](../images/figures/fig-68-tir-a-l-arc.png)
+<div class="legende">Tir à l’arc</div>
  
 *Escrime*
  
@@ -53,6 +55,7 @@ Se pencher en avant, saisir des deux mains un poids lourd imaginaire et, d’un 
 <a id="figure-69"></a>
  
 ![Figure 69 — Poids et haltères](../images/figures/fig-69-poids-et-halteres.png)
+<div class="legende">Poids et haltères</div>
  
 *Refente des bûches*
  
@@ -65,6 +68,7 @@ La course aussi est un sport naturel chez les tribus primitives. Devant le miroi
 <a id="figure-70"></a>
  
 ![Figure 70 — Course](../images/figures/fig-70-course.png)
+<div class="legende">Course</div>
  
 *Boxe*
  
@@ -85,6 +89,7 @@ Exercice très important pour le développement et qui peut être exécuté de d
 <a id="figure-71"></a>
  
 ![Figure 71 — Se hisser à la force des bras](../images/figures/fig-71-se-hisser-a-la-force-des-bras.png)
+<div class="legende">Se hisser à la force des bras</div>
  
 *Marche à quatre pattes*
  
@@ -97,6 +102,7 @@ Debout devant le miroir et jambes écartées, on se penche légèrement en avant
 <a id="figure-72"></a>
  
 ![Figure 72 — Puiser de l’eau](../images/figures/fig-72-puiser-de-l-eau.png)
+<div class="legende">Puiser de l’eau</div>
  
 *Tirer sur une corde*
  
@@ -105,6 +111,7 @@ Debout devant le miroir et jambes écartées, on étend le bras droit et on sais
 <a id="figure-73"></a>
  
 ![Figure 73 — Tirer sur une corde](../images/figures/fig-73-tirer-sur-une-corde.png)
+<div class="legende">Tirer sur une corde</div>
  
 *Grimper à la corde*
  
@@ -117,6 +124,7 @@ Devant le miroir, on lutte contre un adversaire imaginaire. Pendant cet exercice
 <a id="figure-74"></a>
  
 ![Figure 74 — Lutte](../images/figures/fig-74-lutte.png)
+<div class="legende">Lutte</div>
  
 Les mouvements du football, du patinage, du tennis, du ski, etc., peuvent aussi être exécutés lentement.
  

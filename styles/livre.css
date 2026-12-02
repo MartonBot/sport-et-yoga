@@ -1,5 +1,5 @@
 /* Feuille de style du livre *Sport et Yoga* pour la conversion EPUB.
-   Exemple : pandoc chapters/*.txt --css styles/livre.css -o sport-et-yoga.epub
+   Exemple : pandoc -f markdown-implicit_figures chapters/*.txt --css styles/livre.css -o sport-et-yoga.epub
    Voir lexique.md, § 2.3 (Titres, Sous-titres). */
 
 /* Titres de niveaux 1 et 2 : table des matières, parties, préface,
@@ -13,6 +13,16 @@ h2 {
    (« Postures du corps » sous « XIV. Āsanas »). */
 .sous-titre {
   text-align: center;
+}
+
+/* Légende placée sous chaque illustration (« Figure 9 — Padmāsana »).
+   Convertir avec pandoc -f markdown-implicit_figures pour que le texte
+   alternatif de l'image ne soit pas affiché une seconde fois en légende. */
+.legende {
+  text-align: center;
+  font-style: italic;
+  font-size: 0.9em;
+  margin-bottom: 1em;
 }
 
 /* Signature d'un texte liminaire (préface, avant-propos) ou attribution
