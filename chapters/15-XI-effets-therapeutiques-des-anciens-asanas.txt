@@ -46,17 +46,25 @@ Le chapitre XIV contiendra une description complète des āsanas et une introduc
 
 <a id="figure-1"></a>
  
+<div class="illustration">
 ![Figure 1 — Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an](../images/figures/fig-01-yesudian-seize-ans.png)
 <div class="legende">Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an</div>
+</div>
  
 <a id="figure-2"></a>
  
+<div class="illustration">
 ![Figure 2 — Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an](../images/figures/fig-02-yesudian-seize-ans.png)
+</div>
  
 <a id="figure-3"></a>
  
+<div class="illustration">
 ![Figure 3 — Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an](../images/figures/fig-03-yesudian-seize-ans.png)
+</div>
  
 <a id="figure-4"></a>
  
+<div class="illustration">
 ![Figure 4 — Selvarajan Yesudian à l’âge de seize ans, après avoir pratiqué le prānāyāma et les āsanas pendant un an](../images/figures/fig-04-yesudian-seize-ans.png)
+</div>

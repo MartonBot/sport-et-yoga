@@ -13,8 +13,10 @@ Se pratique debout, assis ou couché. Notre conscience est dirigée vers la rég
 
 <a id="figure-6"></a>
 
+<div class="illustration">
 ![Figure 6 — Respiration abdominale, premier stade, 6](../images/figures/fig-06-respiration-yoguique-complete-abdominale.png)
 <div class="legende">Respiration abdominale, premier stade</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -28,8 +30,10 @@ Se pratique debout, assis ou couché. Notre conscience est dirigée vers les cô
 
 <a id="figure-7"></a>
 
+<div class="illustration">
 ![Figure 7 — Respiration médiane, deuxième stade, 7](../images/figures/fig-07-respiration-yoguique-complete-mediane.png)
 <div class="legende">Respiration médiane, deuxième stade</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -43,8 +47,10 @@ Se pratique debout, assis ou couché. Notre conscience est dirigée vers le somm
 
 <a id="figure-8"></a>
 
+<div class="illustration">
 ![Figure 8 — Respiration supérieure, troisième stade, 8](../images/figures/fig-08-respiration-yoguique-complete-superieure.png)
 <div class="legende">Respiration supérieure, troisième stade</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 

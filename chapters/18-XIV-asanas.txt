@@ -15,13 +15,17 @@ Assis sur le sol, ramener le pied droit sur la cuisse gauche et le pied gauche, 
 
 <a id="figure-9"></a>
 
+<div class="illustration">
 ![Figure 9 — Padmāsana](../images/figures/fig-09-padmasana.png)
 <div class="legende">Padmāsana</div>
+</div>
 
 <a id="figure-10"></a>
 
+<div class="illustration">
 ![Figure 10 — Padmāsana, variante](../images/figures/fig-10-padmasana-variante.png)
 <div class="legende">Padmāsana, variante</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -49,18 +53,24 @@ Assis les jambes croisées en *padmāsana* ou assis sur les talons. En *padmāsa
 
 <a id="figure-11"></a>
 
+<div class="illustration">
 ![Figure 11 — Yoga-mudrā](../images/figures/fig-11-yoga-mudra.png)
 <div class="legende">Yoga-mudrā</div>
+</div>
 
 <a id="figure-12"></a>
 
+<div class="illustration">
 ![Figure 12 — Yoga-mudrā, continuation](../images/figures/fig-12-yoga-mudra-continuation.png)
 <div class="legende">Yoga-mudrā, continuation</div>
+</div>
 
 <a id="figure-13"></a>
 
+<div class="illustration">
 ![Figure 13 — Yoga-mudrā, variante](../images/figures/fig-13-yoga-mudra-variante.png)
 <div class="legende">Yoga-mudrā, variante</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -76,13 +86,17 @@ Pour prendre cette position, commencer par s’agenouiller sur le sol, les pieds
 
 <a id="figure-14"></a>
 
+<div class="illustration">
 ![Figure 14 — Supta-vajrāsana](../images/figures/fig-14-supta-vajrasana.png)
 <div class="legende">Supta-vajrāsana</div>
+</div>
 
 <a id="figure-15"></a>
 
+<div class="illustration">
 ![Figure 15 — Supta-vajrāsana, variante](../images/figures/fig-15-supta-vajrasana-variante.png)
 <div class="legende">Supta-vajrāsana, variante</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -100,13 +114,17 @@ Placer le talon droit sous la cuisse gauche, la jambe droite appuyée horizontal
 
 <a id="figure-16"></a>
 
+<div class="illustration">
 ![Figure 16 — Ardha-matsyendrāsana](../images/figures/fig-16-ardha-matsyendrasana.png)
 <div class="legende">Ardha-matsyendrāsana</div>
+</div>
 
 <a id="figure-17"></a>
 
+<div class="illustration">
 ![Figure 17 — Ardha-matsyendrāsana, deuxième stade](../images/figures/fig-17-ardha-matsyendrasana-2e-stade.png)
 <div class="legende">Ardha-matsyendrāsana, deuxième stade</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -130,8 +148,10 @@ Assis sur le sol, les jambes étendues, ramener à soi la jambe droite de telle 
 
 <a id="figure-18"></a><a id="figure-19"></a>
 
+<div class="illustration">
 ![Figure 18 — Vakrāsana. Figure 19 — Vakrāsana, deuxième stade](../images/figures/fig-18-19-vakrasana-et-2e-stade.png)
 <div class="legende">Vakrāsana<br>Vakrāsana, deuxième stade</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -155,8 +175,10 @@ En partant du *padmāsana* et en s’aidant des coudes, renverser le tronc en ar
 
 <a id="figure-20"></a>
 
+<div class="illustration">
 ![Figure 20 — Matsyāsana](../images/figures/fig-20-matsyasana.png)
 <div class="legende">Matsyāsana</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -172,8 +194,10 @@ Fait disparaître toute raideur dans la nuque, tandis que la tension en sens opp
 
 <a id="figure-21"></a>
 
+<div class="illustration">
 ![Figure 21 — Pashchimottānāsana](../images/figures/fig-21-pashchimatana.png)
 <div class="legende">Pashchimottānāsana</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -189,8 +213,10 @@ Exactement comme le *pashchimottānāsana*, mais debout.
 
 <a id="figure-22"></a>
 
+<div class="illustration">
 ![Figure 22 — Pādahastāsana](../images/figures/fig-22-padahastasana.png)
 <div class="legende">Pādahastāsana</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -208,8 +234,10 @@ Debout, les jambes écartées, le tronc légèrement penché en avant, tenir les
 
 <a id="figure-23"></a>
 
+<div class="illustration">
 ![Figure 23 — Uddīyāna-bandha](../images/figures/fig-23-uddiyana-bandha.png)
 <div class="legende">Uddīyāna-bandha</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -219,13 +247,17 @@ L’*uddīyāna* peut aussi se pratiquer en *padmāsana*.
 
 <a id="figure-24"></a>
 
+<div class="illustration">
 ![Figure 24 — Uddīyāna-bandha, assis](../images/figures/fig-24-uddiyana-bandha-assis.png)
 <div class="legende">Uddīyāna-bandha, assis</div>
+</div>
 
 <a id="figure-25"></a>
 
+<div class="illustration">
 ![Figure 25 — Uddīyāna-bandha, assis](../images/figures/fig-25-uddiyana-bandha-assis.png)
 <div class="legende">Uddīyāna-bandha, assis</div>
+</div>
 
 <a id="nauli"></a>
 
@@ -241,23 +273,31 @@ Debout, dans la même position que pour l’*uddīyāna*. Expirer vigoureusement
 
 <a id="figure-26"></a>
 
+<div class="illustration">
 ![Figure 26 — Nauli](../images/figures/fig-26-nauli.png)
 <div class="legende">Nauli</div>
+</div>
 
 <a id="figure-27"></a>
 
+<div class="illustration">
 ![Figure 27 — Nauli](../images/figures/fig-27-nauli.png)
 <div class="legende">Nauli</div>
+</div>
 
 <a id="figure-28"></a>
 
+<div class="illustration">
 ![Figure 28 — Dakshina-nauli](../images/figures/fig-28-dakshina-nauli.png)
 <div class="legende">Dakshina-nauli</div>
+</div>
 
 <a id="figure-29"></a>
 
+<div class="illustration">
 ![Figure 29 — Vāma-nauli](../images/figures/fig-29-vama-nauli.png)
 <div class="legende">Vāma-nauli</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -273,8 +313,10 @@ Debout, les jambes écartées, élever latéralement les bras jusqu’à l’hor
 
 <a id="figure-30"></a>
 
+<div class="illustration">
 ![Figure 30 — Trikonāsana](../images/figures/fig-30-trikonasana.png)
 <div class="legende">Trikonāsana</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -292,8 +334,10 @@ Couché à plat ventre sur le sol, placer les deux paumes des mains sur le sol, 
 
 <a id="figure-31"></a>
 
+<div class="illustration">
 ![Figure 31 — Bhujangāsana](../images/figures/fig-31-bhujangasana.png)
 <div class="legende">Bhujangāsana</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -311,8 +355,10 @@ Agenouillé sur le genou gauche, poser le pied droit en avant de telle sorte que
 
 <a id="figure-32"></a>
 
+<div class="illustration">
 ![Figure 32 — Ardha-bhujangāsana](../images/figures/fig-32-ardha-bhujangasana.png)
 <div class="legende">Ardha-bhujangāsana</div>
+</div>
 
 <div class="rubrique">*Variante*</div>
 
@@ -320,8 +366,10 @@ Comme ci-dessus, mais, au moment où le poids du corps est transféré sur le pi
 
 <a id="figure-33"></a>
 
+<div class="illustration">
 ![Figure 33 — Ardha-bhujangāsana, variante](../images/figures/fig-33-ardha-bhujangasana-variante.png)
 <div class="legende">Ardha-bhujangāsana, variante</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -339,8 +387,10 @@ Couché à plat ventre, le nez et le front touchant le sol, placer les poings su
 
 <a id="figure-34"></a>
 
+<div class="illustration">
 ![Figure 34 — Shalabhāsana](../images/figures/fig-34-shalabhasana.png)
 <div class="legende">Shalabhāsana</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -358,8 +408,10 @@ Comme pour le *shalabhāsana*, mais en élevant les jambes alternativement au li
 
 <a id="figure-35"></a>
 
+<div class="illustration">
 ![Figure 35 — Ardha-shalabhāsana](../images/figures/fig-35-ardha-shalabhasana.png)
 <div class="legende">Ardha-shalabhāsana</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -377,8 +429,10 @@ Couché à plat ventre sur le sol, inspirer lentement, tendre les bras en arriè
 
 <a id="figure-36"></a>
 
+<div class="illustration">
 ![Figure 36 — Dhanurāsana](../images/figures/fig-36-dhanurasana.png)
 <div class="legende">Dhanurāsana</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -396,13 +450,17 @@ S’agenouiller sur le sol, les genoux écartés, les paumes appuyées sur le so
 
 <a id="figure-37"></a>
 
+<div class="illustration">
 ![Figure 37 — Mayūrāsana](../images/figures/fig-37-mayurasana.png)
 <div class="legende">Mayūrāsana</div>
+</div>
 
 <a id="figure-38"></a>
 
+<div class="illustration">
 ![Figure 38 — Mayūrāsana](../images/figures/fig-38-mayurasana.png)
 <div class="legende">Mayūrāsana</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -420,13 +478,17 @@ Couché sur le dos, les bras étendus le long du corps, les paumes sur le sol, i
 
 <a id="figure-39"></a>
 
+<div class="illustration">
 ![Figure 39 — Sarvāngāsana](../images/figures/fig-39-sarvangasana.png)
 <div class="legende">Sarvāngāsana</div>
+</div>
 
 <a id="figure-40"></a>
 
+<div class="illustration">
 ![Figure 40 — Sarvāngāsana](../images/figures/fig-40-sarvangasana.png)
 <div class="legende">Sarvāngāsana</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -456,8 +518,10 @@ On ne connaît pas d’effets nocifs au *sarvāngāsana*. La jeunesse disparue d
 
 <a id="figure-41"></a>
 
+<div class="illustration">
 ![Figure 41 — Viparīta-karanī](../images/figures/fig-41-viparita-karani.png)
 <div class="legende">Viparīta-karanī</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -475,38 +539,52 @@ Agenouillé, entrelacer les doigts et mettre les mains par terre devant soi. Se 
 
 <a id="figure-42"></a>
 
+<div class="illustration">
 ![Figure 42 — Shīrshāsana](../images/figures/fig-42-shirshasana.png)
 <div class="legende">Shīrshāsana</div>
+</div>
 
 <a id="figure-43"></a>
 
+<div class="illustration">
 ![Figure 43 — Shīrshāsana, continuation](../images/figures/fig-43-shirshasana-continuation.png)
 <div class="legende">Shīrshāsana, continuation</div>
+</div>
 
 <a id="figure-44"></a>
 
+<div class="illustration">
 ![Figure 44 — Shīrshāsana, continuation](../images/figures/fig-44-shirshasana-continuation.png)
 <div class="legende">Shīrshāsana, continuation</div>
+</div>
 
 <a id="figure-45"></a>
 
+<div class="illustration">
 ![Figure 45 — Shīrshāsana, fin](../images/figures/fig-45-shirshasana-fin.png)
 <div class="legende">Shīrshāsana, fin</div>
+</div>
 
 <a id="figure-46"></a>
 
+<div class="illustration">
 ![Figure 46 — Shīrshāsana, fin](../images/figures/fig-46-shirshasana-fin.png)
 <div class="legende">Shīrshāsana, fin</div>
+</div>
 
 <a id="figure-47"></a>
 
+<div class="illustration">
 ![Figure 47 — Shīrshāsana, variante](../images/figures/fig-47-shirshasana-variante.png)
 <div class="legende">Shīrshāsana, variante</div>
+</div>
 
 <a id="figure-48"></a>
 
+<div class="illustration">
 ![Figure 48 — Shīrshāsana, variante II](../images/figures/fig-48-shirshasana-variante-ii.png)
 <div class="legende">Shīrshāsana, variante II</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -544,18 +622,24 @@ Couché sur le dos, bras étendus, paumes appuyées sur le sol le long des cuiss
 
 <a id="figure-49"></a>
 
+<div class="illustration">
 ![Figure 49 — Halāsana, premier stade](../images/figures/fig-49-halasana-1er-stade.png)
 <div class="legende">Halāsana, premier stade</div>
+</div>
 
 <a id="figure-50"></a>
 
+<div class="illustration">
 ![Figure 50 — Halāsana, deuxième stade](../images/figures/fig-50-halasana-2e-stade.png)
 <div class="legende">Halāsana, deuxième stade</div>
+</div>
 
 <a id="figure-51"></a>
 
+<div class="illustration">
 ![Figure 51 — Halāsana, troisième stade](../images/figures/fig-51-halasana-3e-stade.png)
 <div class="legende">Halāsana, troisième stade</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 
@@ -605,7 +689,7 @@ Replier la langue vers l’arrière en appuyant sa pointe contre le palais ; i
 
 Une fois grand, l’Occidental civilisé ne « tire » plus jamais « la langue » — sauf lorsque le docteur lui fait dire « ah ». C’est une erreur ! De même que se promener ne suffit pas à développer les muscles des cuisses et des jarrets, la langue a besoin de plus d’exercice qu’elle n’en fait lorsque nous parlons ou mastiquons — cela, si nous voulons nous maintenir en bonne santé. Les travaux de recherche effectués par Shrīmat Kuvalayānanda à Lonavala ont démontré les effets thérapeutiques suivants : c’est un bon exercice par lequel les muscles du cou sont mieux alimentés en sang. Les nerfs et les glandes du cou deviennent plus robustes. La gorge et le larynx bénéficient d’un massage spécial. La thyroïde et ses glandes auxiliaires sont renforcées. L’ouïe s’améliore et la sécrétion salivaire devient plus complète. La gorge est nettoyée et des amygdalites naissantes sont enrayées.
 
-On appelle *jihvā-bandha*, ou « contraction de la langue », la première étape du *simhāsana*, c’est-à-dire le moment où la langue est repliée vers l’arrière et appuyée contre le palais. On combine cet exercice avec la *viparīta-karanī*. (Voir *viparīta-karanī*.)
+On appelle *jihvā-bandha*, ou « contraction de la langue », la première étape du *simhāsana*, c’est-à-dire le moment où la langue est repliée vers l’arrière et appuyée contre le palais. On combine cet exercice avec la *viparīta-karanī*.
 
 ### 25. Exercices pour élèves avancés <a id="section-exercices-pour-eleves-avances"></a>
 
@@ -615,57 +699,73 @@ Les exercices illustrés par les figures qui suivent s’adressent aux élèves 
 
 <a id="figure-57"></a><a id="figure-58"></a>
 
+<div class="illustration">
 ![Figure 57 — Eka-hasta-bhujāsana, préparation. Figure 58 — Eka-hasta-bhujāsana](../images/figures/fig-57-58-eka-hasta-bhujasana.png)
 <div class="legende">Eka-hasta-bhujāsana, préparation<br>Eka-hasta-bhujāsana</div>
+</div>
 
 #### *Bhujapīdāsana*
 
 <a id="figure-59"></a>
 
+<div class="illustration">
 ![Figure 59 — Bhujapīdāsana](../images/figures/fig-59-bhujapidasana.png)
 <div class="legende">Bhujapīdāsana</div>
+</div>
 
 #### *Nāvāsana*
 
 <a id="figure-60"></a>
 
+<div class="illustration">
 ![Figure 60 — Nāvāsana](../images/figures/fig-60-navasana.png)
 <div class="legende">Nāvāsana</div>
+</div>
 
 #### *Bhekāsana*
 
 <a id="figure-61"></a>
 
+<div class="illustration">
 ![Figure 61 — Bhekāsana](../images/figures/fig-61-bhekasana.png)
 <div class="legende">Bhekāsana</div>
+</div>
 
 #### *Bakāsana*
 
 <a id="figure-62"></a>
 
+<div class="illustration">
 ![Figure 62 — Bakāsana](../images/figures/fig-62-bakasana.png)
 <div class="legende">Bakāsana</div>
+</div>
 
 #### *Kukkutāsana*
 
 <a id="figure-63"></a>
 
+<div class="illustration">
 ![Figure 63 — Kukkutāsana](../images/figures/fig-63-kukkutasana.png)
 <div class="legende">Kukkutāsana</div>
+</div>
 
 #### *Pādāngushthāsana*
 
 <a id="figure-64"></a>
 
+<div class="illustration">
 ![Figure 64 — Pādāngushthāsana](../images/figures/fig-64-padangushthasana.png)
 <div class="legende">Pādāngushthāsana</div>
+</div>
 
 #### *Vrikshāsana*
 
 <a id="figure-65"></a>
 
+<div class="illustration">
 ![Figure 65 — Vrikshāsana](../images/figures/fig-65-vrikshasana.png)
 <div class="legende">Vrikshāsana</div>
+</div>
 
 <a id="shavasana"></a>
 
@@ -679,8 +779,10 @@ En sanskrit, *shava* signifie « cadavre ». On appelle donc cet āsana la «�
 
 <a id="figure-66"></a>
 
+<div class="illustration">
 ![Figure 66 — Shavāsana](../images/figures/fig-66-shavasana.png)
 <div class="legende">Shavāsana</div>
+</div>
 
 <div class="rubrique">*Effet thérapeutique*</div>
 

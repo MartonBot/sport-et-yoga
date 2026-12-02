@@ -57,6 +57,29 @@ h2 {
   margin-bottom: 0.3em;
 }
 
+/* Illustration : l'image et sa légende forment un bloc que la liseuse ne
+   coupe pas entre deux pages (ancienne et nouvelle syntaxe, pour Kobo/Adobe,
+   Kindle et Apple Books). La hauteur de l'image est limitée pour laisser
+   la place à la légende sur la même page ; 20em sert de secours aux
+   liseuses qui ignorent l'unité vh. */
+.illustration {
+  text-align: center;
+  margin: 1em 0;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+/* Image sans légende : pandoc la place dans un <p>, sans alinéa ici. */
+.illustration p {
+  text-indent: 0;
+}
+
+.illustration img {
+  max-width: 100%;
+  max-height: 20em;
+  max-height: 85vh;
+}
+
 /* Légende placée sous chaque illustration (« Figure 9 — Padmāsana »).
    Convertir avec pandoc -f markdown-implicit_figures pour que le texte
    alternatif de l'image ne soit pas affiché une seconde fois en légende. */
