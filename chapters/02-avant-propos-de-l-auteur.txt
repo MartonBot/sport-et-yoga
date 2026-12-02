@@ -21,4 +21,4 @@ Dans mon travail, j’ai été très secondé et soutenu par Elisabeth Haich, qu
 *Vois que le corps humain*
 *Recouvre le Divin en l’Homme.*
 
-<div style="text-align: right; margin-right: 40px">Selvarajan Yesudian</div>
+<div class="attribution">Selvarajan Yesudian</div>

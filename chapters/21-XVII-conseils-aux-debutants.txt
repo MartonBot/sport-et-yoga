@@ -43,14 +43,14 @@ Dans les citations suivantes, celles qui ne portent pas de nom d’auteur sont d
 Il s’agit d’éviter deux choses :  
 Les mauvais désirs et la mortification du corps !
  
-<div style="text-align: right; margin-right: 40px">Bouddha</div>
+<div class="attribution">Bouddha</div>
  
 ⁂
  
 Le plaisir ne dure que l’espace d’un éclair  
 Pourquoi donc désirerais-je les plaisirs ?
  
-<div style="text-align: right; margin-right: 40px">Bouddha</div>
+<div class="attribution">Bouddha</div>
  
 ⁂
  
@@ -168,7 +168,7 @@ Si vous osez vous déclarer libre, libre vous êtes sur-le-champ.
  
 Une humanité cultivée, c’est le salut du monde.
  
-<div style="text-align: right; margin-right: 40px">Pestalozzi</div>
+<div class="attribution">Pestalozzi</div>
  
 ⁂
  
@@ -176,7 +176,7 @@ Si nous voyons ce qui est réellement beau, nous y répondons et nous en faisons
  
 Si la vie de l’individu est inspirée par la beauté, la vie de la nation changera en proportion, **parce que la nation dépend de l’individu.**
  
-<div style="text-align: right; margin-right: 40px">A. Rukmini Devi</div>
+<div class="attribution">A. Rukmini Devi</div>
  
 ⁂
  
@@ -184,7 +184,7 @@ Le MOI n’est pas seulement ce qu’il y a de plus facile à connaître — c�
  
 Tout ce qui nous est demandé pour réaliser notre MOI, c’est **de faire le silence. Quoi de plus facile ?**
  
-<div style="text-align: right; margin-right: 40px">Shrī Ramana Maharshi</div>
+<div class="attribution">Shrī Ramana Maharshi</div>
  
 ⁂
  

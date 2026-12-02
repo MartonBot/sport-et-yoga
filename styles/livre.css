@@ -14,3 +14,10 @@ h2 {
 .sous-titre {
   text-align: center;
 }
+
+/* Signature d'un texte liminaire (préface, avant-propos) ou attribution
+   d'une citation (conseils aux débutants), alignée à droite. */
+.attribution {
+  text-align: right;
+  margin-right: 40px;
+}
