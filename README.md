@@ -1,5 +1,21 @@
 # sport-et-yoga
 
+## Générer l'EPUB
+
+Depuis la racine du dépôt :
+
+```
+pandoc metadata.yaml chapters/*.txt -f markdown-implicit_figures --resource-path=chapters --lua-filter tools/epub-links.lua --split-level=2 -o sport-et-yoga.epub
+```
+
+- `metadata.yaml` : titre, auteurs, langue, couverture (`images/cover-epub.jpg`) et feuille de style (`styles/livre.css`).
+- `-f markdown-implicit_figures` : pas de légende en double tirée du texte alternatif des images (voir lexique.md).
+- `--resource-path=chapters` : les images sont référencées en `../images/…` depuis les chapitres.
+- `tools/epub-links.lua` : rend internes les liens entre chapitres (table des matières, liste des illustrations).
+- `--split-level=2` : un fichier XHTML par chapitre (`##`), et non par partie (`#`).
+
+La couverture se régénère avec `python tools/make_cover.py`.
+
 ##  Todos
 
 - put the text in libreoffice with spell check
@@ -19,3 +35,9 @@
 - verifier les exercices de pranayama et asana, et que leur description correspond bien a leur nom
 - references a des figures cassees (les enlever)
 - enlever les pages dans le tableau d'exercices et mettre des liens vers la description
+
+
+PROBLEMES
+- passages en italiques sur une seule ligne (Ami, toi seul est ton secret)
+- pas d'alineas en debut de paragraphes
+- l'ancre vers l'execution des exercices doit etre placee juste avant le "execution"
