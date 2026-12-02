@@ -1,0 +1,16 @@
+---
+# Métadonnées de l'EPUB (voir README.md, « Générer l'EPUB »).
+title: Sport & Yoga
+creator:
+  - role: author
+    text: Selvarajan Yesudian
+  - role: author
+    text: Elisabeth Haich
+contributor:
+  - role: aui
+    text: Jean Herbert
+lang: fr
+subject: Hatha-yoga
+cover-image: images/cover-epub.jpg
+css: styles/livre.css
+...
