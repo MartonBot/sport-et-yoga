@@ -1,6 +1,39 @@
 ## XIV. Āsanas
 <div class="sous-titre"><em>Postures du corps</em></div>
 
+<div class="sommaire">
+
+- [1. Padmāsana](#padmasana)
+- [2. Siddhāsana](#section-siddhasana)
+- [3. Yoga-mudrā](#yoga-mudra)
+- [4. Supta-vajrāsana](#supta-vajrasana)
+- [5. Ardha-matsyendrāsana](#ardha-matsyendrasana)
+- [6. Vakrāsanas I et II](#vakrasana)
+- [7. Matsyāsana](#matsyasana)
+- [8. Pashchimottānāsana](#pashchimottanasana)
+- [9. Pādahastāsana](#padahastasana)
+- [10. Uddīyāna-bandha](#uddiyana-bandha)
+- [11. Nauli](#nauli)
+- [12. Trikonāsana](#trikonasana)
+- [13. Bhujangāsana](#bhujangasana)
+- [14. Ardha-bhujangāsana](#ardha-bhujangasana)
+- [15. Shalabhāsana](#shalabhasana)
+- [16. Ardha-shalabhāsana](#ardha-shalabhasana)
+- [17. Dhanurāsana](#dhanurasana)
+- [18. Mayūrāsana](#mayurasana)
+- [19. Sarvāngāsana](#sarvangasana)
+- [20. Viparīta-karanī](#viparita-karani)
+- [21. Shīrshāsana](#shirshasana)
+- [22. Halāsana](#halasana)
+- [23. Exercices des yeux](#section-exercices-des-yeux)
+  - [Bhrū-madhya-drishti](#section-bhru-madhya-drishti)
+  - [Nāsāgra-drishti](#section-nasagra-drishti)
+  - [Mouvements latéraux et rotatoires du globe de l’œil](#section-mouvements-lateraux-et-rotatoires-du-globe-de-l-oeil)
+- [24. Simhāsana](#simhasana)
+- [25. Shavāsana](#shavasana)
+
+</div>
+
 La bonne pratique des āsanas yoguiques est inséparable de notre expérience mentale, de la manière dont nous guidons notre conscience et du bon emploi des exercices respiratoires. Si nous suivons strictement les instructions, nous obtiendrons un résultat qui en vaut la peine ; mais si nous pratiquons ces āsanas au petit bonheur, respirant irrégulièrement et sans concentration intérieure, nous ne pourrons en attendre aucun succès. Bien que les exercices hatha-yoguiques aient un effet physiologique, leur but principal est de tirer profit des rapports mutuels entre le corps et l’esprit. Afin d’accroître leur effet mental, il est recommandé de pratiquer la plupart de ces exercices les yeux fermés.
 
 Les exercices hatha-yoguiques doivent se faire sur un sol dur et non sur un matelas ou un divan. Les hindous les font sur une petite natte ou un petit tapis que personne d’autre n’utilise ; ils commencent ces exercices par une méditation.
@@ -650,10 +683,6 @@ Il évite aussi les dépôts de graisse à la taille et aux hanches ; ainsi, t
 Ceux qui ont une échine particulièrement raide devraient faire attention au début. Se replier en arrière lentement et avec précaution — et non brusquement — pour que les muscles se soumettent à cet effort sans fatigue excessive ni danger. Au bout de quelques semaines de pratique assidue, même l’échine la plus réticente commence à s’assouplir.
 
 ### 23. Exercices des yeux <a id="section-exercices-des-yeux"></a>
-
-
-
-
 
 Voici quatre exercices visuels excellents pour conserver une vue normale et développer la faculté de concentration.
 
